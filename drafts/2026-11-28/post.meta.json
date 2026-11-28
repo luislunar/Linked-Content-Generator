@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "pipeline",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Year Two · Client 024",
+    "lead_html": "Two years on the Schedule. <em>Zero federal revenue.</em>",
+    "rows": [
+      {
+        "when": "The mistake",
+        "what_html": "<strong>Got the Schedule, stopped there</strong> <span class='light'>— assumed agencies would reach out</span>"
+      },
+      {
+        "when": "The reality",
+        "what_html": "<strong>Pipeline is an active discipline</strong> <span class='light'>— Sources Sought, Industry Days, recompetes</span>"
+      },
+      {
+        "when": "The shift",
+        "what_html": "<strong>Show up before the RFQ drops</strong> <span class='light'>— that's how consistent winners operate</span>"
+      }
+    ],
+    "closer": "THE SCHEDULE GETS YOU IN. THE PIPELINE KEEPS YOU THERE.",
+    "image_headline": "THE SCHEDULE GETS YOU IN. THE PIPELINE WINS.",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional man reviewing a laptop, SAM.gov dashboard visible on screen. Right side: vertical timeline with 3 milestone icons labeled 'SOURCES SOUGHT', 'INDUSTRY DAY', 'RECOMPETE' with upward arrow connecting each. Bold headline across top: 'THE SCHEDULE GETS YOU IN.' Dark navy banner across middle with white bold text: 'THE PIPELINE KEEPS YOU THERE.' Bottom: confident professional character looking forward. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

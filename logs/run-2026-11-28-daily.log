@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-11-28/`:
+
+**Rotation choices:**
+- `post_type`: `personal_story` (not used in last 3 days ✓)
+- `topic`: `pipeline` (not used in last 5 days ✓; SAM skipped since William used it yesterday)
+- `hook_pattern`: `truth` — "Nobody talks enough about why GSA holders never win contracts" (not contrarian, which was yesterday ✓)
+- `template`: `single-07-story` (cream bg — required because last 2 templates were both dark navy ✓)
+- `format`: prose/story, no bullets (personal_story spec; breaks the prose/checklist/prose pattern with no `→` markers)
+- `word_count`: 247 (within 200–400 range ✓)
+
+**Core idea:** A client anecdote about a 2-year GSA holder with zero federal revenue because they assumed agencies would reach out. The post reframes the failure as a pipeline discipline gap, not a schedule problem — naming a belief the ICP holds privately. Card rows: mistake → reality → shift. Closer: "THE SCHEDULE GETS YOU IN. THE PIPELINE KEEPS YOU THERE."
