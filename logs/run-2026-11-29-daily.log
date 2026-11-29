@@ -1,0 +1,23 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Run complete. Here's the summary:
+
+---
+
+**2026-11-29 · Josh Ladick daily post**
+
+**Type:** `behind_scenes` | **Topic:** `compliance` | **Hook:** `question` | **Template:** `single-07-story` (cream bg) | **136 words**
+
+**Rotation checks passed:**
+- Type not in last 3 days (hot_take / tips_list / milestone) ✓
+- Compliance topic unused for 5+ days ✓
+- No contrarian hook (yesterday's pattern) ✓
+- Under 180 words (last 3 avg: 188) ✓
+- Cream background (last 2 were dark-bg) ✓
+
+**Post angle:** Reveals the 3-step pre-window prep GSA Focus walks clients through inside eMod — price list audit, NAICS review, TAA confirmation — before the annual compliance window opens. Year-end timing makes it urgent. Community question ("when did you last log into eMod?") designed to surface latent anxiety and drive comments.
+
+**Files written:**
+- `drafts/2026-11-29/post.md`
+- `drafts/2026-11-29/post.meta.json`
+- `drafts/2026-11-29/hypothesis.md`
+- `logs/run-2026-11-29.md`

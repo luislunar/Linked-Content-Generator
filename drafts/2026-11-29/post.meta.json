@@ -1,0 +1,21 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "compliance",
+  "hook_pattern": "question",
+  "format": "prose",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Behind the Schedule",
+    "year_client": "Annual Window · Q4 Check",
+    "lead_html": "What we do <em>before</em> the compliance window opens.",
+    "rows": [
+      { "when": "Step 1", "what_html": "<strong>Price list audit</strong> <span class='light'>— compare current rates to Basis of Award</span>" },
+      { "when": "Step 2", "what_html": "<strong>NAICS review</strong> <span class='light'>— flag any codes changed since last mod</span>" },
+      { "when": "Step 3", "what_html": "<strong>TAA confirmation</strong> <span class='light'>— the one that trips people up every time</span>" }
+    ],
+    "closer": "PREP BEFORE THE WINDOW BEATS SCRAMBLING AFTER.",
+    "image_headline": "KNOW YOUR ANNUAL REVIEW WINDOW",
+    "image_prompt": "Infographic story layout. Cream background, dark navy accents. Left side: illustrated professional in blazer seated at laptop, reviewing a government contract portal on screen. Right side: vertical timeline with three steps labeled briefly — '1. PRICE CHECK', '2. NAICS REVIEW', '3. TAA CONFIRM' — each with a small icon. Bold headline top: 'KNOW YOUR ANNUAL REVIEW WINDOW'. Dark navy callout box at bottom: '10 WEEKS → 2 WEEKS'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
