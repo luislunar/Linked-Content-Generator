@@ -1,0 +1,30 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "sam",
+  "hook_pattern": "alert",
+  "format": "prose",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Recent Case · SAM Renewal",
+    "lead_html": "Lapsed 11 days. <em>No warning. No payment.</em>",
+    "rows": [
+      {
+        "when": "Day 11",
+        "what_html": "<strong>SAM expired silently</strong> <span class='light'>— no warning emails, all payments paused</span>"
+      },
+      {
+        "when": "The Check",
+        "what_html": "<strong>Entity Registration tab</strong> <span class='light'>— expiration date hiding in plain sight</span>"
+      },
+      {
+        "when": "The Trap",
+        "what_html": "<strong>Reps & Certifications</strong> <span class='light'>— wrong answers add weeks of manual review</span>"
+      }
+    ],
+    "closer": "YOUR SAM IS YOUR FEDERAL ID. DON'T LET IT LAPSE."
+  },
+  "image_headline": "SAM EXPIRED SILENTLY. CHECK YOURS TODAY.",
+  "image_prompt": "Infographic alert layout. Bold warning headline top: 'SAM EXPIRED SILENTLY. CHECK YOURS.' with red caution clock icon. Left column: illustrated professional in blazer looking alarmed at laptop showing red expiration warning screen. Right column: 3 checklist rows with green icons — '1. CHECK DATE', '2. SET REMINDER', '3. REVIEW REPS'. Bottom: dark navy banner with callout 'NO SAM = NO PAYMENT'. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
