@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "vehicles",
+  "hook_pattern": "myth-bust",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Vehicle Check",
+    "headline_html": "WRONG<br>VEHICLE.<br><span class='accent'>WASTED TIME.</span>",
+    "sub": "Most small businesses already know the answer. They just need to stop overthinking it.",
+    "issue": "No. 031"
+  },
+  "experiment_id": "",
+  "image_headline": "WRONG VEHICLE. WASTED TIME.",
+  "image_prompt": "Bold myth-bust infographic, dark navy background. Bold headline top center: 'WRONG VEHICLE. WASTED TIME.' in white caps. Center: a 2x2 grid of rounded contract-vehicle boxes — 'GSA MAS' in top-left highlighted with bright cyan glow and a green checkmark; 'SEWP', 'OASIS+', 'CIO-SP4' each dimmed in gray with a small red X icon. Left of grid: illustrated professional in dark blazer pointing at the GSA MAS box with a matter-of-fact expression. Bottom strip in cyan: short label 'START HERE' with an arrow pointing up at the GSA MAS box. No full sentences — only vehicle name labels inside the boxes. Footer text: 'Jason · GSA Focus'."
+}

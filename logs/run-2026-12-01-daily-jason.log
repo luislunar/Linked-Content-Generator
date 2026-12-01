@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's a summary of what was produced in `drafts/jason/2026-12-01/`:
+
+**Post type:** `hot_take` · **Topic:** `vehicles` · **Hook:** `myth-bust` · **Template:** `single-01-bold`
+
+**The post** busts the "pick the perfect vehicle first" paralysis by ranking all four options (SEWP, OASIS+, CIO-SP4, GSA MAS) with blunt go/no-go criteria, then closing with the contrarian truth that most callers already know the answer — they just need permission to stop overthinking. 207 words, `→` bullets, community question asks for a specific wrong-vehicle experience.
+
+**Uniqueness check passed:**
+- Topic `vehicles` not used by Jason in last 5 days (myths/gsa_basics/pricing/teaming/myths)
+- Not used by William today (teaming) or Josh today (no draft)
+- Post type `hot_take` not in Jason's last 3 (inspiration/milestone/client_story)
+- Hook `myth-bust` not used since 11-20
