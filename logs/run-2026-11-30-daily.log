@@ -1,10 +1,23 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced in `drafts/2026-11-30/`:
+Done. Here's a summary of what was generated for **2026-11-30**:
 
-**Post type:** `behind_scenes` — not used in any of the last 5 days  
-**Topic:** `sam` — last used 7+ days ago  
-**Hook:** `alert` — breaks the story/blunt/contrarian streak from the last 3 days  
-**Template:** `single-07-story` (cream bg) — appropriate contrast after the dark-navy checklist on 11-26  
-**Word count:** 175 — within the 100–200 range for `behind_scenes`  
+---
 
-The post leads with a real client anecdote (SAM lapsed 11 days silently, payments frozen), walks through the specific fix (Entity Registration tab, Reps & Certifications section), and closes with an honest-check CTA designed to surface comments from Schedule holders who've hit the same problem.
+**Post type:** `client_story`  
+**Topic:** `pricing`  
+**Hook:** `story` — opens mid-action on a client who nearly accepted a 20% rate cut from a CO (breaks the last-3-days pattern of statement hooks)  
+**Format:** prose, 3 paragraphs, ~202 words  
+**Template:** `single-05-beforeafter` (cream/navy split card)
+
+**Before/After card:**
+- Before: No pricing strategy → CO came in 20% below ask → Almost left money behind
+- After: Basis of Award locked in → Countered to 10% reduction → First federal award closed
+
+**CTA:** "What's the biggest pricing mistake you've seen — or made — in federal contracting? Drop it below."
+
+**Rotation choices rationale:**
+- `client_story` not used in last 3 days (last 3: `behind_scenes`, `hot_take`, `tips_list`)
+- `pricing` topic not used in last 5 days
+- `story` hook required because last 3 posts all opened with statements
+- `prose` format, no bullets — appropriate for client story, adds variety
+- `single-05-beforeafter` is cream+navy (not full dark), contrasts with the `single-07-story` card from yesterday
