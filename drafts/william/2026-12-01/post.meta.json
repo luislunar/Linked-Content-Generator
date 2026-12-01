@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "teaming",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "11-Month Path",
+    "case_num": "Case · 019",
+    "headline_html": "What changes when you <span class='accent'>team first.</span>",
+    "before_items": [
+      "No federal history",
+      "Waiting for experience",
+      "Cold outreach stalling"
+    ],
+    "after_items": [
+      "Teaming agreement signed",
+      "GSA Schedule approved",
+      "First award month 11"
+    ],
+    "footer_left": "One Real Entry Point",
+    "footer_right": "Field Case Series"
+  },
+  "experiment_id": "",
+  "image_headline": "TEAM FIRST. WIN FIRST.",
+  "image_prompt": "Split-panel infographic, cream background overall. Bold headline top center: 'TEAM FIRST. WIN FIRST.' Left panel labeled 'BEFORE' with muted rose-tint zone: illustrated professional in blazer looking uncertain in front of a wall, three short labels stacked below: 'NO HISTORY', 'NO BIDS', 'STUCK'. Center: thick right-pointing arrow in forest-green. Right panel labeled 'AFTER' with forest-green accent zone: same professional now shaking hands with another figure, three short labels stacked: 'TEAMED UP', 'SCHEDULE IN', 'FIRST AWARD'. Bottom dark navy banner, 1-line callout text: 'One teaming agreement breaks the cycle.' Footer text: 'William Hill · GSA Focus'."
+}

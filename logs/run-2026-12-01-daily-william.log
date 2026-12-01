@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William Hill today:
+
+---
+
+**2026-12-01 — William Hill**
+
+**Post type:** `client_story` | **Topic:** `teaming` | **Hook:** `story` | **Template:** `single-05-beforeafter`
+
+**Post opens with:**
+> "A question I hear on almost every first call from businesses without federal history: 'We don't have any past performance. Does that disqualify us?'"
+
+**Key decisions:**
+
+- **Topic:** `teaming` — the only remaining William priority topic outside his last 5 run days. Josh's most recent post (11-30) was about SAM.gov expiry, so no overlap.
+- **Post type:** `client_story` — blocked types (tips_list, personal_story, inspiration) ruled out the last 3 run days. Client story fits the before/after arc naturally.
+- **Hook:** `story` — `truth` was consecutive with yesterday (11-27), so blocked. Story opens with the classic call-pattern line, grounding it in William's daily work.
+- **Template:** `single-05-beforeafter` — Before (No federal history / Waiting for experience / Cold outreach stalling) → After (Teaming agreement signed / GSA Schedule approved / First award month 11).
+- **Length:** 215 words — within 200–300 range; no forced constraint since last 3 avg was 176.7.
+- **No data figure used** — the past-performance catch-22 story is stronger as pure call-pattern narrative; construction/consulting figures from govcon-data-11-30 didn't strengthen the angle.
+- **CTA:** "If you landed your first federal contract without prior past performance — what was your entry point?" — targets a specific decision memory, not a generic opinion.
