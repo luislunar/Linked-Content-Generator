@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-02/`:
+
+**Post type:** `client_story` · **Topic:** `pipeline` · **Hook:** `story` · **Template:** `single-05-beforeafter`
+
+**The post** opens with a story beat — a Virginia IT firm, two years in, zero awards — which satisfies the cadence rule (last 3 Josh posts all opened with statements; today must open with a question or story). It walks through the pivot: sources sought responses, industry days, recompete mapping. Month 11: first award. Closes with a specific CTA asking which pipeline activity has actually moved the needle. 213 words, within the 200–300 `client_story` range. Three `→` bullets (the allowed max for this type), which breaks the last two prose-only posts.
+
+**Decisions:**
+- `client_story` adds the 4th unique type to the 7-day window (tips_list, hot_take, behind_scenes + this)
+- `pipeline` not touched in 5+ days (last used topics: sam, certifications, teaming)
+- `story` hook pattern satisfies the must-use-question-or-story cadence rule
+- `single-05-beforeafter` chosen over `single-07-story` (which was just used 11-30) for template freshness

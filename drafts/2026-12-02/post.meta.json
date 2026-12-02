@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "pipeline",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "12-Month Shift",
+    "case_num": "Case · 019",
+    "headline_html": "What pipeline work <span class='accent'>actually looks like.</span>",
+    "before_items": [
+      "No sources sought responses",
+      "Zero agency relationships",
+      "Waiting for RFPs to drop"
+    ],
+    "after_items": [
+      "COs know their name",
+      "2 recompetes on calendar",
+      "First award month 11"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series"
+  },
+  "image_headline": "PIPELINE IS WORK. NOT A WAIT.",
+  "image_prompt": "Infographic before/after split layout. Left panel dark navy, bold label 'BEFORE' with red minus icons, three 2-3 word labels: 'NO PIPELINE', 'ZERO COs', 'JUST WAITING'. Right panel cream, bold label 'AFTER' with green checkmark icons, three 2-3 word labels: 'KNOWN TO COs', 'RECOMPETES MAPPED', 'FIRST AWARD'. Center: bold horizontal arrow pointing right with 'MONTH 11' label above it. Bold headline top: 'PIPELINE IS WORK. NOT A WAIT.' Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
