@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files written to `drafts/jason/2026-12-02/`. Here's what was produced:
+
+**Post type:** `tips_list` — not used in Jason's last 3 days, not used by either Josh or William today.
+
+**Topic:** `pricing` — Jason's 1x/week priority topic; last used Nov 25 (7 days ago, outside the 5-day window). Josh used `pipeline`, William used `gsa_basics` today.
+
+**Hook:** `question` — required by cadence rule (last 3 Jason posts were all statements). Different angle from William's question ("is the schedule worth it?" vs. "do you have all five of these before submitting?").
+
+**Format:** `checklist` with `→` bullets — breaks the last 3-day streak of pure bullets by applying a checklist frame. Template: `single-06-checklist` (5 items, dark navy + cyan, Jason theme).
+
+**The five checks:** commercial price anchor → Basis of Award → Price Reduction Clause triggers → labor rate ceilings by category → competitor pricing on GSA Advantage. Ordered so the less-obvious items (PRC triggers, rate ceilings) land mid-list where readers are most engaged — the "I didn't know this" items are where Jason's myth-busting voice is sharpest.

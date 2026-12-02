@@ -1,0 +1,39 @@
+{
+  "post_type": "tips_list",
+  "topic": "pricing",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pricing Audit",
+    "module": "Module 05 · Pricing",
+    "headline_html": "Five checks before you <span class='accent'>submit.</span>",
+    "items": [
+      {
+        "title": "Commercial price anchor",
+        "sub": "GSA compares this to your Schedule price — document it or you can't defend it"
+      },
+      {
+        "title": "Basis of Award document",
+        "sub": "What the CO monitors post-award; your negotiation leverage lives here"
+      },
+      {
+        "title": "Price Reduction Clause triggers",
+        "sub": "One commercial discount can reset your entire Schedule price automatically"
+      },
+      {
+        "title": "Labor rate ceilings by category",
+        "sub": "Negotiated too low in year one — hard to fix without a costly modification"
+      },
+      {
+        "title": "Competitor pricing on GSA Advantage",
+        "sub": "It's public, it's searchable — most people on my calls have never looked"
+      }
+    ],
+    "footer_left": "Pre-Proposal Checklist",
+    "footer_right": "Page 1 of 1"
+  },
+  "image_headline": "FIVE CHECKS BEFORE YOU SUBMIT",
+  "image_prompt": "Dark navy infographic, checklist layout. Bold headline at top in white caps: 'FIVE CHECKS BEFORE YOU SUBMIT'. Left side: illustrated professional man in dark blazer holding a clipboard, reviewing a document with a focused, analytical expression, cian/teal accent lighting. Right side: five stacked checklist rows on a slightly lighter dark panel, each with a teal square checkbox icon and a 2-3 word white label: 'PRICE ANCHOR', 'BASIS OF AWARD', 'PRC TRIGGER', 'RATE CEILINGS', 'COMPETITOR RATES'. Bottom strip: charcoal banner with short callout label 'ZERO GUESSING'. No full sentences inside the layout — labels only. Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}
