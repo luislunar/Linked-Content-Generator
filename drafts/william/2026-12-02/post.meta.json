@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "gsa_basics",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "First Call Question",
+    "headline_html": "IS THE<br>SCHEDULE<br><span class='accent'>WORTH IT?</span>",
+    "sub": "Three things I try to figure out with every small business before they apply.",
+    "issue": "No. 041"
+  },
+  "image_headline": "IS THE SCHEDULE WORTH IT?",
+  "image_prompt": "Infographic alert layout, dark navy background. Bold headline top center: 'IS THE SCHEDULE WORTH IT?' in white caps. Left side: illustrated professional man in business casual on a phone call, slightly thoughtful expression, warm amber light. Right column: three stacked rows, each with a teal circular number icon — '1. RIGHT INDUSTRY', '2. LONG GAME', '3. RELATIONSHIP WORK' — labels 2-3 words max, white text on dark. Bottom strip: amber/forest-green callout banner, short label 'THE FIT MATTERS FIRST'. No full sentences — only short labels inside the layout. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}
