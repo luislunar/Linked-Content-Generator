@@ -1,23 +1,21 @@
-Two years into their GSA Schedule, a Virginia IT firm had zero federal awards to show for it.
+Nobody talks enough about where GSA pricing mistakes actually happen.
 
-When I sat down with the owner, he was frustrated. He'd done everything right on the application — competitive rates, clean compliance record, the right NAICS codes. He kept waiting for the contracts to show up.
+It's not in the proposal. It's in the application.
 
-I asked him one question: "What have you done to build your pipeline?"
+By the time most small businesses send their first quote to a federal buyer, the damage is already baked in. Here are five pricing traps I see again and again:
 
-Blank stare.
+1. Using your highest commercial rate as the GSA floor. Your GSA price gets negotiated against your best commercial discount. Start too high and the CO pushes back. Start too low and you've locked that rate in for years.
 
-Over the next 90 days, that changed:
+2. Ignoring the Basis of Award obligation. If you later discount a commercial customer below your GSA rate, you owe the government the same deal — retroactively. Most people learn this during an audit, not before one.
 
-→ They started responding to every sources sought and RFI in their NAICS codes — not to win, but to build visibility with contracting officers before any RFP existed.
-→ They attended two agency industry days and introduced themselves directly to program offices in their target market.
-→ They mapped every known recompete in their space over the next 12 months and started relationship-building months before the solicitation.
+3. Skipping the price narrative. Every rate on the Schedule needs justification. Without a solid commercial sales practices description, the contracting officer has no documented reason to approve your rates as submitted.
 
-Month 11: first award.
+4. Never updating rates after approval. Mass mod cycles let you increase rates to reflect market conditions. Most schedule holders never use them. Three years in, they're competing at prices that made sense in a different economy.
 
-The Schedule gave them access. The pipeline work is what turned that access into revenue.
+5. Treating service rates like product pricing. Products have list prices and discount logic. Services require labor categories, minimum qualifications, and blended rates — and they get evaluated completely differently.
 
-If you're holding a Schedule right now and wondering why it's quiet — the answer almost always lives in your pipeline, not your rates.
+The Schedule is only as useful as the rates you negotiate into it.
 
-What pipeline activity has actually moved the needle for you — sources sought responses, industry days, CO outreach, something else?
+What's been the trickiest part of your GSA pricing process — the initial negotiation with the CO, the Basis of Award rules, or staying competitive after approval?
 
-#govcon #gsaschedule #pipeline #federalcontracting #smallbusiness
+#govcon #gsaschedule #pricing #federalcontracting #smallbusiness

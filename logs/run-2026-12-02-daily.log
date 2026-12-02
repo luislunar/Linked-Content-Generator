@@ -1,12 +1,23 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced in `drafts/2026-12-02/`:
+Done. Here's what was produced for 2026-12-02:
 
-**Post type:** `client_story` · **Topic:** `pipeline` · **Hook:** `story` · **Template:** `single-05-beforeafter`
+**Post type:** `tips_list` — rotates away from `client_story` (12-02), `behind_scenes` (11-30), `hot_take` (11-27)
 
-**The post** opens with a story beat — a Virginia IT firm, two years in, zero awards — which satisfies the cadence rule (last 3 Josh posts all opened with statements; today must open with a question or story). It walks through the pivot: sources sought responses, industry days, recompete mapping. Month 11: first award. Closes with a specific CTA asking which pipeline activity has actually moved the needle. 213 words, within the 200–300 `client_story` range. Three `→` bullets (the allowed max for this type), which breaks the last two prose-only posts.
+**Topic:** `pricing` — not covered in the last 5 days
 
-**Decisions:**
-- `client_story` adds the 4th unique type to the 7-day window (tips_list, hot_take, behind_scenes + this)
-- `pipeline` not touched in 5+ days (last used topics: sam, certifications, teaming)
-- `story` hook pattern satisfies the must-use-question-or-story cadence rule
-- `single-05-beforeafter` chosen over `single-07-story` (which was just used 11-30) for template freshness
+**Hook:** `truth` — "Nobody talks enough about where GSA pricing mistakes actually happen. It's not in the proposal. It's in the application." — breaks from the `story` hook used yesterday
+
+**Template:** `single-06-checklist` (dark navy) — provides color contrast after two consecutive cream-bg templates
+
+**Format:** Numbered `1.`–`5.` list (not `→`) — bullet variation requirement satisfied
+
+**5 traps covered:**
+1. Wrong rate anchor (commercial rate as GSA floor)
+2. Basis of Award blindspot (retroactive price matching obligation)
+3. No price narrative (CO needs justification)
+4. Static pricing (never using mass mod cycles)
+5. Services vs. products confusion (labor categories ≠ list prices)
+
+**Word count:** 271 — within the 150–280 range for `tips_list`
+
+**CTA:** Three-pronged question (negotiation / Basis of Award rules / post-approval competitiveness) to lower the barrier to reply.

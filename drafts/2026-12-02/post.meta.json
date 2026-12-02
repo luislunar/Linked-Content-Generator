@@ -1,27 +1,39 @@
 {
-  "post_type": "client_story",
-  "topic": "pipeline",
-  "hook_pattern": "story",
-  "format": "story",
-  "template": "single-05-beforeafter",
+  "post_type": "tips_list",
+  "topic": "pricing",
+  "hook_pattern": "truth",
+  "format": "checklist",
+  "template": "single-06-checklist",
   "template_data": {
-    "section_label": "12-Month Shift",
-    "case_num": "Case · 019",
-    "headline_html": "What pipeline work <span class='accent'>actually looks like.</span>",
-    "before_items": [
-      "No sources sought responses",
-      "Zero agency relationships",
-      "Waiting for RFPs to drop"
+    "section_label": "Pricing Traps",
+    "module": "Module 07 · Pricing",
+    "headline_html": "Five rates that <span class='accent'>quietly work against</span> you.",
+    "items": [
+      {
+        "title": "Wrong rate anchor",
+        "sub": "GSA negotiates against your best commercial discount — start in the wrong place and you lock in a bad position."
+      },
+      {
+        "title": "Basis of Award blindspot",
+        "sub": "Discount a commercial client below your GSA price later and you owe the government the same deal, retroactively."
+      },
+      {
+        "title": "No price narrative",
+        "sub": "Without a commercial sales practices description, the CO has no documented reason to approve your rates as submitted."
+      },
+      {
+        "title": "Static pricing",
+        "sub": "Mass mod cycles let you update rates — most holders never use them and compete at prices set years ago."
+      },
+      {
+        "title": "Services vs. products confusion",
+        "sub": "Labor categories and blended rates play by completely different rules than list price product discounting."
+      }
     ],
-    "after_items": [
-      "COs know their name",
-      "2 recompetes on calendar",
-      "First award month 11"
-    ],
-    "footer_left": "One Real Transformation",
-    "footer_right": "Field Case Series"
+    "footer_left": "Five Pricing Traps",
+    "footer_right": "Page 1 of 1"
   },
-  "image_headline": "PIPELINE IS WORK. NOT A WAIT.",
-  "image_prompt": "Infographic before/after split layout. Left panel dark navy, bold label 'BEFORE' with red minus icons, three 2-3 word labels: 'NO PIPELINE', 'ZERO COs', 'JUST WAITING'. Right panel cream, bold label 'AFTER' with green checkmark icons, three 2-3 word labels: 'KNOWN TO COs', 'RECOMPETES MAPPED', 'FIRST AWARD'. Center: bold horizontal arrow pointing right with 'MONTH 11' label above it. Bold headline top: 'PIPELINE IS WORK. NOT A WAIT.' Footer text: 'Josh Ladick · GSA Focus'.",
+  "image_headline": "GSA PRICING MISTAKES START BEFORE THE FIRST RFQ.",
+  "image_prompt": "Infographic checklist layout. Dark navy background. Bold headline top: 'GSA PRICING MISTAKES START BEFORE THE FIRST RFQ.' with caution triangle icon. Five checklist rows with green checkmark icons, each with a short 2-3 word label: 'WRONG ANCHOR', 'BASIS OF AWARD', 'NO NARRATIVE', 'STATIC RATES', 'SERVICES vs PRODUCTS'. Right column: illustrated professional woman in blazer reviewing a rate sheet on a clipboard, expression focused. Bottom dark banner with short callout: 'FIVE TRAPS. ALL AVOIDABLE.' Footer text: 'Josh Ladick · GSA Focus'.",
   "experiment_id": null
 }
