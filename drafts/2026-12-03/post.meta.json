@@ -1,16 +1,24 @@
 {
-  "post_type": "inspiration",
-  "topic": "pricing",
-  "hook_pattern": "truth",
-  "format": "prose",
-  "template": "single-01-bold",
+  "post_type": "tips_list",
+  "topic": "vehicles",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
   "template_data": {
-    "tag": "Pricing Alert",
-    "headline_html": "THE PRICE<br>REDUCTION<br><span class='accent'>CLAUSE.</span>",
-    "sub": "Miss this term and you could owe the government a lower rate — retroactively.",
-    "issue": "Issue 032"
+    "section_label": "Vehicle Selection",
+    "module": "Module 07 · Contract Vehicles",
+    "headline_html": "Five questions before you <span class='accent'>pick a contract vehicle.</span>",
+    "items": [
+      { "title": "What work am I actually selling?", "sub": "Confirm your services actually match the vehicle's scope." },
+      { "title": "Where do my target agencies shop?", "sub": "Know which vehicles your buyers actually use to order." },
+      { "title": "Do I have the past performance?", "sub": "Newer firms often belong in MAS before competing in unrestricted pools." },
+      { "title": "Can I price to win here?", "sub": "Each vehicle has different pricing rules and audit requirements." },
+      { "title": "Who else holds this vehicle?", "sub": "Research the holder list — some vehicles are dominated by large primes." }
+    ],
+    "footer_left": "Vehicle Decision Guide",
+    "footer_right": "Page 1 of 1"
   },
-  "image_headline": "KNOW YOUR FLOOR BEFORE YOU SIGN",
-  "image_prompt": "Alert-style infographic. Dark navy background. Bold headline top: 'KNOW YOUR FLOOR BEFORE YOU SIGN' in white. Left side: illustrated professional in blazer reviewing a contract document, pen in hand, red warning icon near a clause. Right side: two stacked panels — top labeled 'GSA RATE' in green with upward arrow, bottom labeled 'BEST DISCOUNT' in red with downward arrow, dotted line between them showing relationship. Center bold callout box in white: 'PRICE REDUCTION CLAUSE'. Footer text: 'Josh Ladick · GSA Focus'.",
+  "image_headline": "FIVE QUESTIONS BEFORE YOU PICK A VEHICLE",
+  "image_prompt": "Infographic checklist layout. Dark navy background. Bold headline top: 'FIVE QUESTIONS BEFORE YOU PICK A VEHICLE' in white. Left side: illustrated professional man in business casual at a signpost fork, three signs reading 'MAS', 'SEWP', 'OASIS+'. Right side: five rows, each with green checkbox and short 2-3 word label: 'WORK TYPE', 'BUYER CHANNEL', 'PAST PERFORMANCE', 'PRICING RULES', 'HOLDER FIELD'. Coral accent bar at bottom: 'GET YOUR ENTRY POINT RIGHT'. Footer text: 'Josh Ladick · GSA Focus'.",
   "experiment_id": null
 }
