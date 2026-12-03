@@ -1,0 +1,21 @@
+{
+  "post_type": "personal_story",
+  "topic": "myths",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Note",
+    "year_client": "Real Call · Last Week",
+    "lead_html": "He opened with an apology — <em>\"we're not a tech company.\"</em>",
+    "rows": [
+      { "when": "The Opener", "what_html": "<strong>\"We probably don't qualify\"</strong> <span class='light'>— before I even said hello</span>" },
+      { "when": "The Turn", "what_html": "<strong>Hundreds of industries qualify</strong> <span class='light'>— construction, consulting, engineering, facilities</span>" },
+      { "when": "The Close", "what_html": "<strong>\"So what happens after I apply?\"</strong> <span class='light'>— same call, 25 minutes later</span>" }
+    ],
+    "closer": "THE DOOR WAS OPEN. HE JUST DIDN'T KNOW IT."
+  },
+  "image_headline": "THE DOOR WAS OPEN ALL ALONG",
+  "image_prompt": "Infographic story layout on cream/off-white background. Bold headline top in dark forest green: 'THE DOOR WAS OPEN ALL ALONG'. Left side: illustrated professional man in business casual standing at an open doorway, warm amber light streaming through. Right side: vertical journey path with 3 labeled story beats, each with a small icon — 'THE OPENER' (phone icon), 'THE TURN' (lightbulb icon), 'THE CLOSE' (forward arrow icon). One highlighted amber callout box with 2-word label: 'ALL INDUSTRIES'. Bottom: dark forest green banner. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}

@@ -1,0 +1,15 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for William today:
+
+**Post type:** `personal_story` · **Topic:** `myths` · **Hook:** `story` · **Template:** `single-07-story` (cream+serif)
+
+**The post** opens with an overheard moment — a construction company owner pre-apologizing before the call even starts because he assumed GSA Schedule was a tech-only program. William walks through the actual eligibility criteria (industry-agnostic: 2+ years, commercial revenue, pricing documentation) and closes with the pivot line: "He opened with an apology. He closed with, 'So what happens after I fill out the application?'"
+
+**Rotation decisions:**
+- `personal_story` avoids the last 3 William post types (hot_take, client_story, tips_list)
+- `myths` avoids William's last 5 topics AND Josh's pricing post today
+- `story` hook not consecutive (yesterday was `question`)
+- cream+serif card contrasts Josh's dark navy today
+- No bullets — breaks the last-3-posts-all-bullets pattern
+
+Files created: `post.md`, `post.meta.json`, `hypothesis.md`, `logs/william/run-2026-12-03.md`
