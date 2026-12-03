@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "certifications",
+  "hook_pattern": "blunt",
+  "format": "story",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "Cert Without Strategy",
+    "case_num": "Case · 019",
+    "headline_html": "What changes when the <span class='accent'>cert is deployed.</span>",
+    "before_items": [
+      "Cert with no vehicle",
+      "Bidding cold on SAM",
+      "Zero agency relationships"
+    ],
+    "after_items": [
+      "Schedule + cert stack",
+      "Agency-targeted outreach",
+      "First set-aside, month 5"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series"
+  },
+  "image_headline": "CERT WITHOUT STRATEGY GETS YOU NOTHING",
+  "image_prompt": "Split-panel infographic on cream/off-white background. Left panel dark charcoal with bold label 'NO STRATEGY' and red X icon — three short 2-3 word labels stacked: 'NO VEHICLE', 'COLD BIDS', 'NO CO TIES'. Right panel white with bold label 'WITH STRATEGY' in cyan and green checkmarks — three short labels: 'GSA + CERT', 'AGENCY OUTREACH', 'SET-ASIDE WON'. Center divider: vertical cyan line with upward arrow. Illustrated professional in business casual walking from left panel to right panel. Bold headline at top in dark charcoal: 'CERT WITHOUT STRATEGY GETS YOU NOTHING'. Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}

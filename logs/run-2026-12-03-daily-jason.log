@@ -1,0 +1,14 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-03/`:
+
+**Post type:** `client_story` — not in Jason's last 3 days, not taken by Josh or William today.
+
+**Topic:** `certifications` — Jason's emphasis list, clear of today's Josh (pricing) and William (myths).
+
+**Hook:** `blunt` — opens with the exact objection Jason hears on calls: *"We got our SDVOSB eight months ago. We haven't won a single set-aside."* Distinct from Josh's ("Nobody warns you...") and William's ("He opened with an apology."). Not a question (yesterday's hook), not myth-bust (2 days ago).
+
+**Template:** `single-05-beforeafter` — cream background, required because Jason's last 2 were dark-bg (single-06, single-01). Before: no vehicle / cold bids / zero CO ties. After: Schedule + cert stack / agency outreach / first set-aside month 5.
+
+**Central argument:** A certification is a multiplier — multiply it by zero infrastructure and you get zero contracts. The fix is adding the GSA Schedule and agency-targeted outreach, not getting a better cert.
+
+**CTA:** Specific pipeline audit question ("What does your federal pipeline look like right now, aside from the certification? Be specific.") — designed to surface real comments from cert holders stuck in the same spot.
