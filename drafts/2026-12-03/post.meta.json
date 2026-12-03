@@ -1,0 +1,16 @@
+{
+  "post_type": "inspiration",
+  "topic": "pricing",
+  "hook_pattern": "truth",
+  "format": "prose",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Pricing Alert",
+    "headline_html": "THE PRICE<br>REDUCTION<br><span class='accent'>CLAUSE.</span>",
+    "sub": "Miss this term and you could owe the government a lower rate — retroactively.",
+    "issue": "Issue 032"
+  },
+  "image_headline": "KNOW YOUR FLOOR BEFORE YOU SIGN",
+  "image_prompt": "Alert-style infographic. Dark navy background. Bold headline top: 'KNOW YOUR FLOOR BEFORE YOU SIGN' in white. Left side: illustrated professional in blazer reviewing a contract document, pen in hand, red warning icon near a clause. Right side: two stacked panels — top labeled 'GSA RATE' in green with upward arrow, bottom labeled 'BEST DISCOUNT' in red with downward arrow, dotted line between them showing relationship. Center bold callout box in white: 'PRICE REDUCTION CLAUSE'. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}

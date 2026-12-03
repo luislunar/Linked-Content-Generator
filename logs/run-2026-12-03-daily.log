@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-03/`:
+
+**Post type:** `inspiration` · **Topic:** `pricing` · **Hook:** `truth` · **Template:** `single-01-bold` (dark navy)
+
+**Why these choices:**
+- Last 3 blocked types (`client_story`, `behind_scenes`, `hot_take`) ruled out 3 of 8 options; `inspiration` adds the length contrast the cadence rules push for (115 words vs recent 168–213 avg)
+- Last 5 topics exhausted the pipeline/sam/certifications/teaming/basics cluster — `pricing` is fresh
+- Last 2 templates both cream-bg → dark navy `single-01-bold` satisfies the color-contrast rule
+- Last hook was `story` → `truth` is a clean departure
+
+**The angle:** The Price Reduction Clause — the GSA contract term that lets the government claim your best commercial discount retroactively if you give a commercial client a better rate. It's a known gotcha in the community, generates real "I learned this the hard way" comments, and is exactly the kind of non-obvious compliance trap the ICP doesn't know about until after they've already priced their Schedule.
