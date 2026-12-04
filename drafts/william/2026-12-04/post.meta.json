@@ -1,0 +1,37 @@
+{
+  "post_type": "tips_list",
+  "topic": "pipeline",
+  "hook_pattern": "truth",
+  "format": "bullets",
+  "template": "single-02-numbered",
+  "template_data": {
+    "section_label": "Pipeline Patterns",
+    "index": "Vol. 12 · Pipeline",
+    "headline_html": "Four things winners do <span class='accent'>before</span> they win.",
+    "items": [
+      {
+        "num": "01",
+        "title": "Show up early",
+        "desc": "Agency industry days, before you have anything to sell. That's where the relationships start."
+      },
+      {
+        "num": "02",
+        "title": "Build real CO relationships",
+        "desc": "Not just a SAM.gov profile. Talk to Contracting Officers before an RFQ exists."
+      },
+      {
+        "num": "03",
+        "title": "Request every debrief",
+        "desc": "Submit on recompetes even when you expect to lose. The debrief is where the real education happens."
+      },
+      {
+        "num": "04",
+        "title": "Track year-round",
+        "desc": "Active opportunity tracking, not just when revenue pressure hits. The pipeline never waits for you."
+      }
+    ]
+  },
+  "experiment_id": null,
+  "image_headline": "FOUR THINGS WINNERS DO BEFORE THEY WIN",
+  "image_prompt": "Infographic numbered list layout. Cream background with forest green and amber accents. Sora typeface. Bold section label top-left: 'PIPELINE PATTERNS'. Four stacked numbered rows (01–04) on the right side of the card, each with a short bold title and a one-line descriptor. Left side: illustrated professional man in business casual attire, reviewing an opportunity checklist on a laptop. Bottom bar in forest green with a short callout. Bold headline across the top: 'FOUR THINGS WINNERS DO BEFORE THEY WIN'. Footer text: 'William Hill · GSA Focus'."
+}
