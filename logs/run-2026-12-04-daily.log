@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-04:
+
+---
+
+**Post type:** `carousel` — qualified after 7+ days absence; myths topic is genuinely multi-part (5 slides: cover + 3 myth/reality pairs + close).
+
+**Caption (74 words):** Opens with a broad myth-bust statement to maximize curiosity pull before the slides reveal specifics. No bullets — prose throughout.
+
+**Three slides:**
+1. **The Past-Performance Lie** — zero federal history required; 2 years commercial + $25K revenue is all you need
+2. **The Cost Barrier Myth** — no application fee; grounded with the $3B GSA-to-small-biz Q3 2026 figure (USAspending.gov, no conflict with Jason/William today)
+3. **The Set-It-and-Forget-It Fallacy** — the Schedule is a vehicle, not a salesperson
+
+**Community question:** "Which myth almost stopped you?" — designed to pull personal experience stories, not opinions.
+
+**Files written:**
+- `drafts/2026-12-04/post.md`
+- `drafts/2026-12-04/post.meta.json`
+- `drafts/2026-12-04/hypothesis.md`
+- `logs/run-2026-12-04.md`

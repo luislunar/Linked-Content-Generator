@@ -1,0 +1,39 @@
+{
+  "post_type": "carousel",
+  "topic": "myths",
+  "hook_pattern": "myth-bust",
+  "format": "comparison",
+  "template": "carousel-01-myths",
+  "template_data": {
+    "cover": {
+      "top_label": "Field Guide / Vol. 12",
+      "headline_html": "3 myths that <span class='accent'>block</span> your federal entry.",
+      "edition": "Myths Edition"
+    },
+    "myths": [
+      {
+        "label": "The Past-Performance Lie",
+        "myth_text": "You need existing federal contracts before you can get a GSA Schedule.",
+        "reality_text": "GSA Schedule needs 2 years in business and $25K in commercial revenue — no federal history required. It's the bridge to your first federal contract, not a reward for already having one."
+      },
+      {
+        "label": "The Cost Barrier Myth",
+        "myth_text": "Getting on Schedule is expensive and only makes sense for big companies.",
+        "reality_text": "There's no application fee. GSA awarded $3B to small businesses in just one quarter of 2026 (USAspending.gov). The question isn't whether it's worth it — it's whether you can afford to wait."
+      },
+      {
+        "label": "The Set-It-and-Forget-It Fallacy",
+        "myth_text": "Once you're approved, federal contracts will start flowing in automatically.",
+        "reality_text": "The Schedule is a vehicle, not a salesperson. It opens the door to 20,000+ federal buyers — but you still have to market, build relationships, and respond to RFQs. Approval is the starting line."
+      }
+    ],
+    "close": {
+      "close_tag": "Your turn",
+      "close_headline": "Which myth almost stopped you?",
+      "close_question": "Drop the belief that almost kept you out of GovCon. Someone reading this needs to hear it."
+    }
+  },
+  "image_headline": "3 MYTHS THAT BLOCK FEDERAL ENTRY",
+  "image_prompt": "Five-slide carousel layout. Cover slide: dark navy background, coral accent label 'FIELD GUIDE VOL. 12', bold white headline '3 MYTHS THAT BLOCK FEDERAL ENTRY', gold strip at bottom, illustrated professional figure in suit center. Slides 2-4 myth cards: dark navy top half labeled 'THE MYTH' with red X icon, light cream bottom labeled 'THE REALITY' with green checkmark; 2-3 word myth title centered on each slide. Slide 5 close card: navy background, coral tag 'YOUR TURN', bold white question line. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
