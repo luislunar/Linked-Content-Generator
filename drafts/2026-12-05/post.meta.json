@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "sam",
+  "hook_pattern": "checklist",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "SAM.gov Audit",
+    "module": "Module 01 · Registration",
+    "headline_html": "Five SAM.gov gaps <span class='accent'>killing your eligibility.</span>",
+    "items": [
+      { "title": "Annual renewal", "sub": "Expires every 365 days — the reminder hits your spam folder" },
+      { "title": "NAICS codes", "sub": "Wrong codes mean agencies can't find you in search results" },
+      { "title": "Points of contact", "sub": "If your POC left the company, you're missing live RFQs" },
+      { "title": "CAGE code alignment", "sub": "Name or address mismatch creates flags on future awards" },
+      { "title": "Active exclusions check", "sub": "Verify you're not listed — it happens, and it's fixable" }
+    ],
+    "footer_left": "Quick Self-Audit",
+    "footer_right": "Page 1 of 1"
+  },
+  "image_headline": "SAM.GOV IS NOT A ONE-TIME TASK",
+  "image_prompt": "Infographic alert layout. Bold warning headline top: 'SAM.GOV IS NOT A ONE-TIME TASK' with checklist icon. Left column: illustrated professional man in blazer at laptop, reviewing a government portal screen with concerned look. Right column: 5 checklist rows, each with green checkmark and SHORT 2-3 word label: 'Annual Renewal', 'NAICS Codes', 'Contact Info', 'CAGE Match', 'Exclusions Check'. Bottom: dark navy banner with callout 'AUDIT YOURS TODAY'. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}

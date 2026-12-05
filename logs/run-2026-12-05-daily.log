@@ -1,0 +1,24 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files written to `drafts/2026-12-05/`. Here's the run summary:
+
+---
+
+**Josh · 2026-12-05**
+
+| Field | Value |
+|---|---|
+| `post_type` | `tips_list` |
+| `topic` | `sam` |
+| `hook_pattern` | `checklist` |
+| `format` | `checklist` |
+| `template` | `single-06-checklist` |
+| `word_count` | ~183 |
+
+**Why this combination:**
+- Last 3 Josh days used `inspiration` and `client_story` → `tips_list` was open and structure-fit for a 5-item SAM audit
+- `sam` last used 5+ days ago (1×/week target), clear of Jason (myths) and William (pipeline) today
+- `checklist` hook fresh — last hooks were `truth` (Dec 3) and `story` (Dec 2)
+- Color rule: last 2 templates both cream-bg (single-03, single-05) → dark-bg `single-06` required
+- Last 3-post average was ~164 words → no forced length direction; 183 is in the comfortable middle of the 150–280 range
+
+**The angle:** SAM.gov is treated as a one-time registration by most small businesses — but it expires annually, and stale NAICS codes, dead POC emails, CAGE mismatches, and overlooked exclusion flags can silently disqualify a company from awards it should win. The honest-check CTA ("when did you last log in?") is low-friction and high-comment-pull.
