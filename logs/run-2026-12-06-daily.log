@@ -1,0 +1,14 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-06:
+
+**Rotation rationale:**
+- Last 3 days were `inspiration` / `client_story` / `behind_scenes` — all statement-led → today required a **question** hook
+- Last 3 templates were cream-bg → today uses `single-06-checklist` (dark navy) for feed contrast
+- Topics avoided (last 5 days): pricing, pipeline, sam, certifications, teaming → picked `gsa_basics`
+- Hook pattern: `question` (unused recently; last used patterns were truth/story/alert/contrarian/blunt)
+
+**Files written:**
+- `drafts/2026-12-06/post.md` — 192 words, `tips_list` format with 5 numbered pre-application requirements, question hook + diagnostic CTA
+- `drafts/2026-12-06/post.meta.json` — `single-06-checklist` template with 5 checklist items
+- `drafts/2026-12-06/hypothesis.md` — testing question-led hooks on checklist content for comment engagement
+- `logs/run-2026-12-06.md` — structured run log for tomorrow's rotation check

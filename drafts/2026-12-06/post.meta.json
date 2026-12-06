@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "gsa_basics",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pre-Application Check",
+    "module": "Module 01 · Eligibility",
+    "headline_html": "Five boxes you must <span class='accent'>already</span> tick.",
+    "items": [
+      { "title": "Active SAM.gov registration", "sub": "Current and accurate — expired SAM kills your application" },
+      { "title": "Two years in business", "sub": "With $100K+ in commercial revenue — the federal floor" },
+      { "title": "Matching NAICS codes", "sub": "Must reflect what you actually sell, not what sounds good" },
+      { "title": "Commercial price documentation", "sub": "Invoices, rate cards — the CO will ask for these" },
+      { "title": "Three past performance references", "sub": "Federal preferred, strong commercial accepted" }
+    ],
+    "footer_left": "Pre-Application Checklist",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "5 BOXES BEFORE YOU APPLY",
+    "image_prompt": "Infographic checklist layout. Dark navy background. Bold headline top: '5 BOXES BEFORE YOU APPLY' with clipboard icon. Left side: illustrated professional woman in blazer holding clipboard reviewing a laptop screen. Right column: 5 checklist rows, each with green checkmark and 3-word label — 'SAM CURRENT', '2-YEAR REVENUE', 'RIGHT NAICS', 'PRICE DOCS', 'PAST REFS'. Bottom: dark banner with white text 'THE PREP IS THE CONTRACT'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
