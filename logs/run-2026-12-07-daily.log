@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-07/`:
+
+**Post type:** `hot_take` · **Topic:** `gsa_basics` · **Hook:** `blunt` · **Template:** `single-04-stat` (dark navy)
+
+**Why these choices:**
+- Last 3 blocked types (`inspiration`, `client_story`, `behind_scenes`) ruled out 3 options; `hot_take` last ran 11-27 (10 days ago)
+- Topic `gsa_basics` free since 11-25; avoids `pricing` (4 days) and `pipeline` (5 days)
+- `blunt` hook not used since 11-26; breaks the recent truth/story/alert streak
+- `single-04-stat` is the natural home for a data-led post and provides dark navy contrast after the cream `single-05-beforeafter` on 12-02
+
+**The angle:** Fresh Q3 2026 USAspending.gov data — $28.2B to small businesses in one quarter — reframes the ICP's core objection ("the market is locked up by big primes") without calling it a myth. DOD, VA, and HHS figures ground the opportunity in agencies the ICP recognizes. The closing pivot lands the brand message: setup is the barrier, not competition. CTA asks readers to name the specific infrastructure step they've deferred, designed to surface real friction-point comments.
