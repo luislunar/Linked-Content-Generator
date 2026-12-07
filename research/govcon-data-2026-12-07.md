@@ -1,28 +1,28 @@
-# GovCon data digest — week of 2026-11-16
+# GovCon data digest — week of 2026-12-07
 
 Federal awards to **small businesses**, Q3 2026 (source: USAspending.gov —
 cite it on any card that uses these numbers).
 
 ## Top industries (Q3 2026, small business recipients)
 
-- Other Computer Related Services: **$7.0B**
-- Commercial and Institutional Building Construction: **$4.0B**
-- Computer Systems Design Services: **$2.6B**
-- Administrative Management and General Management Consulting Services: **$2.1B**
-- Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology): **$2.1B**
-- Custom Computer Programming Services: **$2.1B**
-- Engineering Services: **$2.0B**
-- Facilities Support Services: **$1.5B**
+- Other Computer Related Services: **$7.8B**
+- Commercial and Institutional Building Construction: **$4.8B**
+- Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology): **$3.3B**
+- Engineering Services: **$3.1B**
+- Computer Systems Design Services: **$2.8B**
+- Administrative Management and General Management Consulting Services: **$2.3B**
+- Custom Computer Programming Services: **$2.3B**
+- Facilities Support Services: **$1.8B**
 
-Top-8 industries combined: **$23.4B** in one quarter.
+Top-8 industries combined: **$28.2B** in one quarter.
 
 ## Top awarding agencies (Q3 2026, small business recipients)
 
-- Department of Defense: **$7.6B**
+- Department of Defense: **$20.2B**
 - Department of Homeland Security: **$6.7B**
 - Department of Veterans Affairs: **$5.7B**
 - Department of Health and Human Services: **$5.2B**
-- Department of Agriculture: **$4.0B**
+- Department of Agriculture: **$4.1B**
 - General Services Administration: **$3.0B**
 
 ## How to use (all profiles)
