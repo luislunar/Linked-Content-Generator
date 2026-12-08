@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "compliance",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "Compliance Audit",
+    "case_num": "Case · 019",
+    "headline_html": "What changes when the <span class='accent'>Schedule runs clean.</span>",
+    "before_items": [
+      "Reps & certs overdue",
+      "Pricelist never updated",
+      "Inbox full of unread mods"
+    ],
+    "after_items": [
+      "SAM registration current",
+      "Competitive rates in market",
+      "First award, week 15"
+    ],
+    "footer_left": "One Real Wake-Up Call",
+    "footer_right": "Field Case Series"
+  },
+  "image_headline": "SCHEDULE ACTIVE. MAINTENANCE MISSING.",
+  "image_prompt": "Infographic before-after layout. Left panel dark navy, bold white label 'THE BEFORE' with red caution icon. Three short stacked labels: 'CERTS OVERDUE', 'STALE RATES', 'MODS IGNORED'. Right panel white/cream, bold label 'THE AFTER' with green checkmark icon. Three short stacked labels: 'SAM CURRENT', 'RATES UPDATED', 'FIRST AWARD'. Center: illustrated professional woman in business casual holding a clipboard and reviewing a checklist, standing at the dividing line between panels. Bold headline across top: 'SCHEDULE ACTIVE. MAINTENANCE MISSING.' Dark navy bottom banner with tagline. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}

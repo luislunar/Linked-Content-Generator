@@ -1,0 +1,16 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files are written. Here's the summary:
+
+---
+
+**William Hill — 2026-12-08**
+
+**Post type:** `client_story` | **Topic:** `compliance` | **Hook:** `story` | **Words:** ~221
+
+**The post:** Opens with a prospect who called ready to cancel her two-year-old Schedule with zero contracts. William asks to look at a few things first. They find three lapsed maintenance items in ten minutes — overdue reps & certs, never-modified pricelist, unread mass mods. The reveal: "Her Schedule wasn't failing. It was invisible." Then three bullets explaining what each item actually means. Closing arc: she didn't need to cancel, she needed a 90-minute audit. First award 15 weeks later.
+
+**Decisions:**
+- All 4 of William's priority topics (pipeline, sam, teaming, gsa_basics) were blocked (last 5 days + Josh today); `compliance` was the strongest available fit
+- `client_story` cleared the last-3-days block; `single-05-beforeafter` adds cream+navy contrast after two straight cream templates
+- `story` hook differentiates from Josh's `blunt` stat post today and from William's own `truth` hook on 12-04
+- No govcon data figure — compliance story is strongest as pure call observation
