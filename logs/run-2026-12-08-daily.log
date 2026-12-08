@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-08/`:
+
+**Post type:** `tips_list` · **Topic:** `teaming` · **Hook:** `question` · **Template:** `single-02-numbered` (cream)
+
+**Why these choices:**
+- Last 3 blocked types (`hot_take`, `inspiration`) ruled out 2 options; `tips_list` hasn't run in this recent window
+- Last 2 templates both dark navy (`single-04-stat`, `single-01-bold`) → cream `single-02-numbered` satisfies the color-contrast rule
+- Last 2 hooks were statements (`blunt`, `truth`) → `question` hook is mandatory today; "Before you sign a teaming agreement — read this" fits the pattern exactly
+- `teaming` is free (not used in last 5 days); `gsa_basics` and `pricing` both blocked
+- Jason used `$28.2B` stat today; William used `compliance` — `teaming` avoids all conflicts
+
+**The angle:** Five traps inside teaming agreements that small businesses sign without reading. Items 2 (exclusivity clauses) and 3 (past performance flowing to the prime by default) are the non-obvious ones — high comment potential from people who learned them the hard way. The CTA ("what clause did you wish you'd read?") is designed to surface real stories, not thumbs-up reactions.

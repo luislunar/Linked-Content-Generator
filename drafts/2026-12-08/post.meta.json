@@ -1,0 +1,37 @@
+{
+  "post_type": "tips_list",
+  "topic": "teaming",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-02-numbered",
+  "template_data": {
+    "section_label": "Teaming Agreements",
+    "index": "Vol. 12 · Teaming",
+    "headline_html": "Five things to know <span class='accent'>before you sign.</span>",
+    "items": [
+      {
+        "num": "01",
+        "title": "Work share percentage",
+        "desc": "SBA mandates minimum performance: 50% for services, 15% for manufacturing. No spec in the agreement means no protection."
+      },
+      {
+        "num": "02",
+        "title": "Exclusivity clauses",
+        "desc": "Some agreements bar you from bidding independently on the same opportunity. Read every restriction before you sign."
+      },
+      {
+        "num": "03",
+        "title": "Past performance credit",
+        "desc": "CPARS flows to the prime by default. Negotiate in writing to get your performance documented while you still have leverage."
+      },
+      {
+        "num": "04",
+        "title": "Review before you bid",
+        "desc": "The time to negotiate terms is before the RFQ closes — not after the prime already has leverage."
+      }
+    ]
+  },
+  "image_headline": "BEFORE YOU SIGN. READ THIS FIRST.",
+  "image_prompt": "Infographic numbered list layout on cream background. Bold dark headline at top: 'BEFORE YOU SIGN. READ THIS FIRST.' Left third: illustrated professional man in business casual seated at a desk, reviewing a multi-page contract document. Right two-thirds: four numbered rows on a white panel with dark navy numbers — '01 WORK SHARE', '02 EXCLUSIVITY', '03 CPARS CREDIT', '04 REVIEW TIMING' — each in bold 2-word labels with a thin divider line between rows. Dark navy footer banner at bottom. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
