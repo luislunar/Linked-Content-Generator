@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-08/`:
+
+**Post type:** `personal_story` · **Topic:** `teaming` · **Hook:** `contrarian` · **Template:** `single-07-story` (cream)
+
+**Why these choices:**
+- Last 3 blocked types (`hot_take`, `inspiration`, `client_story`) ruled out 3 of 8 — `personal_story` hadn't run since before 11-30
+- Last 2 templates both dark navy (`single-04-stat`, `single-01-bold`) → cream `single-07-story` satisfies the color-contrast rule
+- `teaming` is fresh — not covered in the last 5 days despite being a 1x/week target
+- `contrarian` hook not used recently; breaks the blunt/truth/story streak cleanly
+- Average word count last 3 posts: ~165 words → 232 words adds natural length variation without exceeding the type ceiling (400)
+
+**The angle:** A specific client journey (3-year-old IT firm, zero past performance → DoD sub via teaming agreement → solo prime win at month 14) reframes the most common ICP objection as a structure problem, not a credentials problem. The contrarian opener creates immediate tension; the "kept waiting for the right moment" line names the inaction the ICP lives in. CTA is calibrated to surface two distinct commenter types: those who've tried teaming, and those who didn't know the path existed.

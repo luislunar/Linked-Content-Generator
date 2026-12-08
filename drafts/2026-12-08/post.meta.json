@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "teaming",
+  "hook_pattern": "contrarian",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Year One · Client 023",
+    "lead_html": "Zero past performance. <em>First federal award in 14 months.</em>",
+    "rows": [
+      {
+        "when": "Week 01–06",
+        "what_html": "<strong>Teaming agreement structured</strong> <span class='light'>— prime brings track record, client brings technical depth</span>"
+      },
+      {
+        "when": "Month 02–08",
+        "what_html": "<strong>DoD task order delivered</strong> <span class='light'>— work theirs, revenue theirs, name on the sub-contract</span>"
+      },
+      {
+        "when": "Month 14",
+        "what_html": "<strong>Competed as prime — and won</strong> <span class='light'>— past performance earned through the work, not borrowed forever</span>"
+      }
+    ],
+    "closer": "THE PATH IN IS THROUGH SOMEONE ALREADY INSIDE.",
+    "image_headline": "NO PAST PERFORMANCE? TEAM YOUR WAY IN.",
+    "image_prompt": "Infographic story layout. Left side: illustrated timeline with 3 milestone icons labeled 'TEAMING DEAL', 'FIRST AWARD', 'PRIME WIN' connected by an upward journey path. Right side: illustrated professional in blazer shaking hands with a taller figure representing the prime contractor, both standing in front of a government building silhouette. Bold headline top: 'NO PAST PERFORMANCE? TEAM YOUR WAY IN.' One highlighted callout box with text 'THE PATH IN IS THROUGH SOMEONE ALREADY INSIDE.' Dark navy accents with cream background. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
