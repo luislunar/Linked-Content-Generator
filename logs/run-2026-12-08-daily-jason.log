@@ -1,0 +1,16 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-08/`:
+
+---
+
+**post_type:** `hot_take` | **topic:** `gsa_basics` | **hook:** `myth-bust` | **~183 words**
+
+**Post angle:** Opens by quoting the #1 objection Jason hears ("small businesses can't compete"), then immediately kills it with the Q3 2026 USAspending.gov figure ($28.2B to small businesses in one quarter). Three `→` bullets name the specific mental blockers keeping companies on the sidelines. Closes with the DoD sub-figure ($20.2B) to sharpen the point, then ends with a personal-experience question.
+
+**Rotation checks passed:**
+- Not used in Jason's last 3 runs (`milestone`, `client_story`, `tips_list` were blocked)
+- Topic `gsa_basics` clear — Jason hasn't used it in 5+ days; William is on `compliance` today, Josh has nothing
+- Hook `myth-bust` last used Dec 1 — fresh
+- Format `bullets` (→) — appropriate for the type, within ~60% usage guideline
+- Data figure ($28.2B) not used by any other profile today
+- `single-01-bold` template with full `template_data` and `image_prompt` ending in `'Jason · GSA Focus'`

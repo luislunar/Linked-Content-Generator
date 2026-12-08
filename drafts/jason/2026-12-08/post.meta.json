@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "gsa_basics",
+  "hook_pattern": "myth-bust",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Market Reality",
+    "headline_html": "$28.2B<br>LAST<br><span class='accent'>QUARTER.</span>",
+    "sub": "Small businesses received $28.2B in federal contracts — Q3 2026 alone. The barrier is paperwork, not size.",
+    "issue": "No. 041"
+  },
+  "experiment_id": "",
+  "image_headline": "$28.2B TO SMALL BUSINESSES Q3",
+  "image_prompt": "Split-panel infographic. Left panel dark charcoal, bold label 'THE MYTH' with red X icon. Three short myth labels (2-3 words each): 'Too Small', 'Need Past Perf', 'Big Primes Only'. Right panel white with cyan accent highlights, bold label 'THE REALITY' with green checkmarks. Three short reality labels: '$28.2B Q3 2026', 'Any Industry', 'Paperwork Barrier'. Center: illustrated professional man in business casual, standing confidently between panels, holding a tablet showing a rising bar chart. Bold headline across top: '$28.2B TO SMALL BUSINESSES Q3'. Bottom strip: dark navy banner with text 'Source · USAspending.gov'. Footer text: 'Jason · GSA Focus'."
+}
