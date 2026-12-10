@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "certifications",
+  "hook_pattern": "myth-bust",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Pattern I See Weekly",
+    "lead_html": "Waiting for the certification <em>before</em> engaging the federal market? That's the wrong order.",
+    "rows": [
+      {
+        "when": "The Belief",
+        "what_html": "<strong>Get certified first, then get a Schedule</strong> <span class='light'>— 1–2 years of prep before even starting</span>"
+      },
+      {
+        "when": "The Reality",
+        "what_html": "<strong>Get the Schedule first, then layer certifications</strong> <span class='light'>— certs unlock set-asides, not the door itself</span>"
+      },
+      {
+        "when": "The Result",
+        "what_html": "<strong>In the federal market faster</strong> <span class='light'>— with or without 8(a), WOSB, or SDVOSB status</span>"
+      }
+    ],
+    "closer": "THE SCHEDULE IS THE DOOR. CERTS RAISE THE CEILING.",
+    "image_headline": "CERTIFICATIONS DON'T UNLOCK THE DOOR",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional in a suit standing at a large open door labeled 'FEDERAL MARKET.' Right side: two stacked boxes, top box label 'SCHEDULE FIRST' with green checkmark, bottom box label 'CERTS LAYER ON' with upward arrow. Small cert icons labeled '8(a),' 'WOSB,' 'SDVOSB' clustered near bottom box. Bold headline top: 'WRONG ORDER. RIGHT SEQUENCE.' Light cream background throughout. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
