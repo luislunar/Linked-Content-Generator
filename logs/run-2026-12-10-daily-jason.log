@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files written. Here's the summary:
+
+**`post_type`:** `inspiration` — fits the word-count ceiling (107 words, well under the 180 required by cadence rule), cream template satisfies the dark-bg streak rule, and the type was absent from Jason's last 3 days.
+
+**`topic`:** `pipeline` — the only topic untouched by Jason in the last 5 days *and* not claimed by Josh or William today.
+
+**`hook_pattern`:** `truth` (question-led) — opens with "Are you building federal pipeline — or just refreshing SAM.gov?" satisfying the mandatory question/story opener since Jason's last 3 posts all opened with statements.
+
+**`template`:** `single-03-quote` (cream-bg) — required because the last two Jason templates were both dark-bg (`single-01`, `single-04`).
+
+**Central argument:** Most federal spend never hits open competition — it flows through sole-source, IDIQ task orders, BPAs, and set-asides. SAM.gov is the most crowded lane. Real pipeline is built 6–12 months before a solicitation goes live.

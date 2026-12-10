@@ -1,0 +1,17 @@
+{
+  "post_type": "inspiration",
+  "topic": "pipeline",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Field Note",
+    "index": "No. 030 · Pipeline",
+    "quote_html": "Federal pipeline isn't won on SAM.gov. <em>It's built before the solicitation exists.</em>",
+    "footer_left": "One Hard Truth",
+    "footer_right": "Weekly Field Notes",
+    "image_headline": "PIPELINE ISN'T WON ON SAM.GOV",
+    "image_prompt": "Pull-quote infographic layout. Cream background, dark navy serif typography. Left side: bold vertical cian/teal accent stripe running full height. Center: large serif italic pull-quote: 'PIPELINE ISN'T WON ON SAM.GOV' in dark navy, three lines. Below quote: smaller text in light gray 'Build before the solicitation exists.' Bottom left label: 'ONE HARD TRUTH' in small navy caps. Bottom right label: 'WEEKLY FIELD NOTES' in small navy caps. Right side: illustrated professional in a dark blazer reviewing a printed pipeline chart on a desk, confident expression. Minimal design, generous white space. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}
