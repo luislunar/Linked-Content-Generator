@@ -1,17 +1,13 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced for today (2026-12-10):
+Done. Here's what was produced in `drafts/2026-12-10/`:
 
-**Post type:** `personal_story` — not used in the last 3 days (tips_list → hot_take → inspiration)
-**Topic:** `certifications` — fresh, not in the last 5 days
-**Hook:** `myth-bust` — `"You need an 8(a) or WOSB before you can win federal work."` Different from yesterday's `question`
-**Template:** `single-07-story` (cream bg) — breaks two consecutive dark-bg posts in the feed
-**Word count:** 220 (within the 200–400 range)
-**Format:** prose, no bullets — alternates from yesterday's checklist format
+**Post type:** `personal_story` · **Topic:** `certifications` · **Hook:** `myth-bust` · **Template:** `single-07-story` (cream)
 
-**The idea:** Many small business owners delay their GSA Schedule application because they believe they need an 8(a), WOSB, or SDVOSB certification first. That's backwards — the Schedule is open to any qualified small business; certifications layer on top to unlock set-asides, not to open the door. The post reframes the sequence and closes with a question about which cert readers are pursuing.
+**Why these choices:**
+- Last 3 blocked types (`tips_list`, `hot_take`, `inspiration`) ruled out 3 options; `personal_story` hasn't run in the visible recent window
+- Last 5 topics exhausted teaming/gsa_basics/pricing/pipeline/sam — `certifications` is fully fresh
+- `myth-bust` hook not used in last 3 days (last run: `question`); breaks the recent statement streak cleanly
+- `single-07-story` (cream) provides visual contrast after the cream `single-02-numbered` (12-08) / dark navy `single-04-stat` (12-07) alternation; story template fits the narrative prose format
+- Length: 220 words — within 200–400 range for `personal_story`
 
-**Files written:**
-- `drafts/2026-12-10/post.md`
-- `drafts/2026-12-10/post.meta.json`
-- `drafts/2026-12-10/hypothesis.md`
-- `logs/run-2026-12-10.md`
+**The angle:** The most common certification misconception GSA Focus encounters — that small businesses need an 8(a), WOSB, or SDVOSB *before* they can touch the federal market. The post corrects the sequencing: GSA Schedule is open to any U.S. small business; certifications layer on top of it to unlock set-asides, not the other way around. The "I hear this at least once a week" framing signals authority without being preachy and invites readers who have held the same belief to self-identify in the comments. The closer ("THE SCHEDULE IS THE DOOR. CERTS RAISE THE CEILING.") is designed for high-share potential.
