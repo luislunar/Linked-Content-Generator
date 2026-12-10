@@ -1,0 +1,17 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "sam",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Field Note",
+    "index": "No. 029 · SAM.gov",
+    "quote_html": "Active <em>doesn't mean</em> optimized.",
+    "footer_left": "Discovery Call Pattern",
+    "footer_right": "Weekly Field Notes",
+    "image_headline": "ACTIVE DOESN'T MEAN OPTIMIZED",
+    "image_prompt": "Infographic checklist layout. Forest-green-and-cream palette. Light cream background with forest-green accents. Bold headline top: 'ACTIVE DOESN'T MEAN OPTIMIZED' with amber caution icon. Left side: illustrated professional in a blazer seated at a desk, reviewing a laptop screen. Right side: four rows, each with an amber warning icon and a short 2-3 word label — 'NAICS CODES,' 'BLANK NARRATIVE,' 'OLD EMAIL,' 'EXPIRY DATE.' Bottom forest-green banner with callout phrase: 'ACTIVE ≠ OPTIMIZED.' Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}

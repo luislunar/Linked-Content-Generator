@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files are written. Here's the summary of today's decisions:
+
+---
+
+**William Hill — 2026-12-10**
+
+| Field | Value | Rationale |
+|---|---|---|
+| `post_type` | `behind_scenes` | Last 3: client_story, tips_list, personal_story — all blocked |
+| `topic` | `sam` | Priority topic (1x/week); last William use 11-27; not used by Josh (certifications) or Jason today |
+| `hook_pattern` | `question` | `story` blocked (consecutive); `question` last used 12-02, most varied choice |
+| `format` | `bullets` (→) | 4 bullets; 60% target maintained |
+| `template` | `single-03-quote` | Alternative for `behind_scenes`; Josh uses `single-07-story` today, so this avoids card similarity |
+| `word_count` | 177 | Under-180 constraint (last-3 avg = 212) ✓; within 100–200 range ✓ |
+
+**Post angle:** William opens with the question he asks on every discovery call — "Is your SAM registration complete, or just active?" — then walks through the four things he checks: NAICS codes, capabilities narrative, points of contact, and expiration date. Closing pull quote: *Active doesn't mean optimized.* Community question asks which part of their profile they haven't touched since day one.
