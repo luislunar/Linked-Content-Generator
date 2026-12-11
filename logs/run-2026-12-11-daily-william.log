@@ -1,0 +1,23 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's the summary for today's William draft:
+
+---
+
+**2026-12-11 · William Hill · GSA Focus**
+
+| Field | Value |
+|---|---|
+| `post_type` | `personal_story` |
+| `topic` | `teaming` |
+| `hook_pattern` | `story` |
+| `format` | `story` (narrative, no bullets — breaks the last-4-posts bullet streak) |
+| `template` | `single-07-story` |
+| Word count | 229 |
+
+**Rotation rationale:**
+- `teaming` is William's highest-priority available topic (last used 2026-12-01, 7 run days back)
+- `personal_story` clear of last 3 William types and today's Josh type (`inspiration`)
+- `story` hook distinct from yesterday's `question` and today's Josh `truth`
+- `single-07-story` avoids William's yesterday card (`single-03-quote`) and Josh's today card (also `single-03-quote`)
+
+**The post** opens with a verbatim prospect question heard on a call ("How am I supposed to prove I can do federal work if no one will give me federal work?"), names the past performance catch-22 by name, and walks through the teaming solution in pure narrative — sub first, earn the citation, then compete solo. CTA asks what their first real conversation with a prime partner looked like.

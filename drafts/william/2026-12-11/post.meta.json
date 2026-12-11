@@ -1,0 +1,21 @@
+{
+  "post_type": "personal_story",
+  "topic": "teaming",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Call Insight · December 2026",
+    "lead_html": "From <em>\"how do I prove it without proof\"</em> to first federal award — that's the teaming story.",
+    "rows": [
+      { "when": "The Problem", "what_html": "<strong>Past performance catch-22</strong> <span class='light'>— need wins you don't have yet to get in</span>" },
+      { "when": "The Move", "what_html": "<strong>Sub on a prime's bid first</strong> <span class='light'>— earn the citation, then compete on your own</span>" },
+      { "when": "The Timing", "what_html": "<strong>Industry days, not solicitations</strong> <span class='light'>— primes build teams months before the RFQ</span>" }
+    ],
+    "closer": "THE SCHEDULE OPENS THE DOOR. TEAMING WALKS THROUGH IT.",
+    "image_headline": "TEAMING: HOW NEW SHOPS BREAK IN",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional timeline path with 3 milestone icons, each labeled with 1-2 words: 'THE CATCH-22', 'FIND A PRIME', 'EARN THE CITE'. Right side: illustrated professional in business casual standing confidently, holding a contract document. Bold headline at top: 'TEAMING: HOW NEW SHOPS BREAK IN'. Color palette: forest green primary panels with amber accent callouts, white typography. One highlighted callout box in amber: 'CITATIONS FOLLOW YOU'. Clean sans-serif typography. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
