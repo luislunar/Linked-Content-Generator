@@ -1,0 +1,17 @@
+{
+  "post_type": "inspiration",
+  "topic": "compliance",
+  "hook_pattern": "truth",
+  "format": "prose",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Hard Truth",
+    "index": "No. 031 · Compliance",
+    "quote_html": "Getting on the Schedule is not the finish line. <em>Staying on it is the real work.</em>",
+    "footer_left": "One Hard Truth",
+    "footer_right": "Weekly Field Notes",
+    "image_headline": "GETTING IN ISN'T THE FINISH LINE",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional in business suit standing at a crossroads — one sign reads 'APPROVED', other reads 'STAY COMPLIANT'. Right side dark navy panel, bold headline 'THE SCHEDULE HAS TEETH'. Three short warning labels stacked with caution icons: 'TAA Audit', 'Annual Rep', 'Price Review'. Highlighted callout box in coral: 'STAYING IN IS THE REAL WORK'. Clean sans-serif typography, navy and white color scheme with coral accent. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
