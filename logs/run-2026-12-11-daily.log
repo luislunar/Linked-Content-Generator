@@ -1,8 +1,17 @@
-# Daily run — 2026-12-11
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for today (2026-12-11):
 
-- date: 2026-12-11
-- post_type: inspiration
-- topic: compliance
-- hook_pattern: truth
-- format: prose
-- word_count: 97
+**Post type:** `inspiration` — not used in the last 3 days (tips_list → personal_story)
+**Topic:** `compliance` — fresh, not in the last 5 days
+**Hook:** `truth` — "Getting on the GSA Schedule is not the finish line. It's the starting gun." Different from yesterday's `myth-bust`
+**Template:** `single-03-quote` (cream bg) — provides visual contrast after dark-bg templates in the feed
+**Word count:** 97 (within the 50–150 range)
+**Format:** prose, no bullets — alternates from yesterday's story format
+
+**The idea:** Most small businesses invest 100+ hours getting approved for the GSA Schedule and then assume the work is done. The reality: active compliance (TAA audits, annual representations, modification deadlines, pricing re-evaluations) is required to stay on. Missing one — often because nobody told you it existed — can get the Schedule suspended or cancelled. Short, blunt truth post designed to surprise both applicants (who don't know what's coming) and existing holders (who may be letting tasks slip). Closes with an honest-check CTA asking readers what compliance task has been sitting on their list longest.
+
+**Files written:**
+- `drafts/2026-12-11/post.md`
+- `drafts/2026-12-11/post.meta.json`
+- `drafts/2026-12-11/hypothesis.md`
+- `logs/run-2026-12-11.md`
