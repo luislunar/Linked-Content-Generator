@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "vehicles",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Vehicle Selection",
+    "module": "Module 07 · Vehicles",
+    "headline_html": "Five boxes to check <span class='accent'>before</span> you add a vehicle.",
+    "items": [
+      { "title": "GSA MAS is already live", "sub": "It's the foundation — build BD process here before layering more" },
+      { "title": "Past performance on paper", "sub": "OASIS+ and CIO-SP4 require citations most new entrants don't have" },
+      { "title": "BD process is repeatable", "sub": "One federal pipeline is hard enough — two without process is chaos" },
+      { "title": "Agency concentration mapped", "sub": "SEWP V is NASA-managed; confirm your targets actually buy through it" },
+      { "title": "Certifications already in hand", "sub": "8(a) STARS III requires 8(a) status — verify before you apply" }
+    ],
+    "footer_left": "Vehicle Fit Audit",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "BEFORE YOU ADD ANOTHER VEHICLE",
+    "image_prompt": "Infographic checklist layout. Dark charcoal background with cyan accents. Bold headline at top: 'BEFORE YOU ADD ANOTHER VEHICLE' with a caution icon. Left side: illustrated professional in business suit standing at a whiteboard mapping contract vehicle icons — GSA MAS, SEWP V, OASIS+ labeled with 2-word tags. Right column: 5 checklist rows, each with a cyan checkmark and a SHORT 3-word label (no full sentences): 'MAS LIVE FIRST', 'PAST PERF DOCUMENTED', 'BD REPEATABLE', 'AGENCY LIST MAPPED', 'CERTS IN HAND'. Bottom dark banner callout: 'MORE VEHICLES ≠ MORE REVENUE'. Clean Space Grotesk typography, charcoal and white with cyan highlights. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}

@@ -1,0 +1,18 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for Jason today:
+
+**`drafts/jason/2026-12-11/`**
+
+| File | Summary |
+|---|---|
+| `post.md` | 198 words, `tips_list`, `vehicles` topic |
+| `post.meta.json` | Template: `single-06-checklist`, 5-item vehicle fit checklist |
+| `hypothesis.md` | Tests question-hook + vehicle comparison for comment engagement |
+| `logs/jason/run-2026-12-11.md` | Run logged |
+
+**Decision log:**
+- **Post type:** `tips_list` — not in Jason's last 3 days (`inspiration`, `hot_take`, `milestone`), not used by Josh or William today
+- **Topic:** `vehicles` — not used by any profile today; not in Jason's last 5 days; one of his 4 priority topics
+- **Hook:** `question` — cadence rule required it (Jason's last 3 posts all opened with statements); not used by others today
+- **Template:** `single-06-checklist` — dark navy theme matches Jason's charcoal/cyan brand (`--theme jason`)
+- **Data:** Referenced the GSA $3B figure from govcon-data-2026-12-07.md inline in post text (not as a stat-card lead), so Josh/William's figures remain available
