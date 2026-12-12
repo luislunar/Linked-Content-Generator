@@ -1,0 +1,20 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-12:
+
+---
+
+**Post type:** `client_story` — excluded types were inspiration, personal_story, tips_list (last 3 days)
+
+**Topic:** `pipeline` — not used in the last 5 visible runs
+
+**Hook:** `story` — excluded truth (yesterday); story hasn't appeared in recent rotation
+
+**Template:** `single-05-beforeafter` — cream+navy split; last 2 were both cream-bg so picking a split card adds feed contrast
+
+**Post summary:** A client with a live GSA Schedule but 18 months of zero federal revenue. The fix wasn't certifications or headcount — it was one afternoon learning to work beta.SAM.gov, sources sought notices, and Q4 spending patterns. Month 11: first award. The post ends with a specific pipeline question (finding opps vs. decoding solicitations) to spark comments from Schedule holders in the same situation.
+
+**Files written:**
+- `drafts/2026-12-12/post.md` — 207 words, prose (within 200–300 client_story range)
+- `drafts/2026-12-12/post.meta.json` — full template_data for single-05-beforeafter
+- `drafts/2026-12-12/hypothesis.md` — test rationale
+- `logs/run-2026-12-12.md` — rotation log for tomorrow's agent
