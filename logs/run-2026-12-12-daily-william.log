@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+**Post type:** `inspiration` · **Topic:** `gsa_basics` · **Hook:** `truth` · **Template:** `single-01-bold` (dark navy)
+
+**Post (141 words):** Opens with "Nobody tells first-time applicants this on the initial call" — classic truth hook in William's voice — then reframes the GSA Schedule as a hunting license, not a guarantee. Surfaces the most common first-call misconception, gives the honest answer William delivers on every discovery call, and closes with a reflective community question that opens to two cohorts (experienced practitioners and evaluating prospects).
+
+**Rotation rationale:**
+- `personal_story`, `behind_scenes`, `client_story` all blocked (last 3 William days)
+- `teaming`, `sam`, `compliance`, `pipeline`, `myths` all blocked (last 5 William runs); `pipeline` double-blocked by Josh today
+- `story` hook blocked (yesterday); `truth` adds rotation vs. Josh's `story` hook
+- 141 words satisfies the under-180 cadence mandate (last 3 avg = 209)
+- Dark navy card contrasts the last two cream templates

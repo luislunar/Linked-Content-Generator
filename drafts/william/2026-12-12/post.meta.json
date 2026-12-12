@@ -1,0 +1,16 @@
+{
+  "post_type": "inspiration",
+  "topic": "gsa_basics",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "GSA BASICS",
+    "headline_html": "ELIGIBLE<br>ISN'T THE<br><span class='accent'>SAME AS SOLD.</span>",
+    "sub": "The Schedule opens the door. Walking through it is still your job.",
+    "issue": "Issue 018"
+  },
+  "experiment_id": "",
+  "image_headline": "ELIGIBLE ISN'T THE SAME AS SOLD",
+  "image_prompt": "Infographic story layout. Dark navy background. Bold ALL CAPS headline at top: 'ELIGIBLE ISN'T THE SAME AS SOLD'. Left side: illustrated professional man in business casual standing at an open door, looking out at a long path stretching ahead. Right side: two stacked panels — top panel with green checkmark icon and short label 'HUNTING LICENSE', bottom panel with red X icon and short label 'AUTO AWARD'. Center connecting arrow pointing from left to right. Bottom dark navy banner with short punchy callout: 'THE HUNTING IS STILL ON YOU'. Color scheme: dark navy base, white text, coral/orange accent on headline. Footer text: 'William Hill · GSA Focus'."
+}
