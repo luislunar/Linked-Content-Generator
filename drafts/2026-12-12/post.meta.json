@@ -1,27 +1,16 @@
 {
-  "post_type": "client_story",
-  "topic": "pipeline",
-  "hook_pattern": "story",
-  "format": "story",
-  "template": "single-05-beforeafter",
+  "post_type": "hot_take",
+  "topic": "vehicles",
+  "hook_pattern": "question",
+  "format": "prose",
+  "template": "single-01-bold",
   "template_data": {
-    "section_label": "18-Month Wake-Up",
-    "case_num": "Case · 031",
-    "headline_html": "What changes when you <span class='accent'>stop waiting</span> for federal work.",
-    "before_items": [
-      "No federal revenue line",
-      "Waiting for RFQs to arrive",
-      "Pipeline completely dark"
-    ],
-    "after_items": [
-      "3 live opps found week 1",
-      "First award at month 11",
-      "90-day rolling pipeline"
-    ],
-    "footer_left": "One Real Transformation",
-    "footer_right": "Field Case Series",
-    "image_headline": "YOUR SCHEDULE WON'T FIND CLIENTS.",
-    "image_prompt": "Before/after split layout. Left panel dark navy, bold label 'BEFORE' at top with red icon. Three short 3-word labels stacked: 'No Revenue', 'Waiting Mode', 'Dark Pipeline'. Right panel cream/white, bold label 'AFTER' with green checkmarks. Three short labels: 'Week 1 Opps', 'Month 11 Award', 'Rolling Pipeline'. Center divider: illustrated professional in business suit at laptop, arrow pointing right from dark to light panel. Bold headline at top: 'YOUR SCHEDULE WON'T FIND CLIENTS.' Footer text: 'Josh Ladick · GSA Focus'."
+    "tag": "Vehicle Check",
+    "headline_html": "WRONG<br>VEHICLE.<br><span class='accent'>ZERO WINS.</span>",
+    "sub": "9 months applying to OASIS+. Your buyers were on GSA MAS the whole time.",
+    "issue": "Issue 019",
+    "image_headline": "WRONG VEHICLE. ZERO WINS.",
+    "image_prompt": "Infographic alert layout. Dark navy background. Bold headline top: 'WRONG VEHICLE. ZERO WINS.' with caution icon. Left column: stacked contract vehicle labels — 'OASIS+', 'SEWP', 'CIO-SP4' — each with small red X mark. Right column: 'GSA MAS' in large accent text with green checkmark, labeled 'YOUR BUYER'S DOOR'. Center bottom: illustrated professional woman in blazer at laptop reviewing award data. Dark navy footer banner with 2-word callout: 'RESEARCH FIRST'. Footer text: 'Josh Ladick · GSA Focus'."
   },
   "experiment_id": null
 }

@@ -1,19 +1,15 @@
-They had the Schedule. They had the NAICS codes. A solid capability statement. Even a few teaming conversations in progress.
+Before you spend 9 months applying to OASIS+, SEWP, or CIO-SP4 — run this one lookup first.
 
-What they didn't have after 18 months: a single federal dollar.
+Go to USAspending.gov. Filter by your NAICS code and your top three target agencies. Look at the contract IDs on recent awards. That two-letter prefix tells you which vehicle the money actually moved through.
 
-When we first talked, they assumed having a GSA Schedule meant buyers would find them. I hear this constantly. The Schedule is a contract vehicle — it lowers the barrier to buy from you, but it doesn't generate demand. That part is on you.
+Here's what I see regularly: small businesses spending months pursuing a contract vehicle that their target agencies barely use for that service category. Meanwhile, GSA MAS is quietly handling the bulk of the spend — or the agency has a local BPA nobody mentioned.
 
-We spent one afternoon walking through three things: how to search beta.SAM.gov for active solicitations in their NAICS, how to track sources sought notices before a solicitation drops (the best early-warning system in GovCon), and how to identify which contracting officers in their target agencies were actively spending in Q4.
+The vehicles aren't equal, and they're not interchangeable. Each one serves a specific buyer community, often for a specific category of spend. SEWP dominates IT hardware and certain cloud buys. OASIS+ skews toward professional services at civilian agencies. CIO-SP4 is NIH-centric. GSA MAS is the broadest door, but it's one door.
 
-That was the whole system.
+None of them are worth 9 months of your time if your buyers aren't walking through them.
 
-Month 11: first federal award.
+Before the application: 30 minutes on USAspending. After: a decision based on data, not assumptions.
 
-They didn't need a bigger team. They didn't need new certifications. They needed a repeatable process for finding work that was already moving — before it hit the street.
+Which vehicle do your target agencies actually use to buy what you sell? Have you ever looked it up?
 
-The pipeline doesn't find you. It's already flowing. You just have to know where to look.
-
-What's the hardest part of building your federal pipeline right now — finding the opportunities, decoding solicitations, or something else entirely?
-
-#govcon #gsa #federalcontracting #smallbusiness
+#govcon #gsaschedule #federalcontracting #smallbusiness
