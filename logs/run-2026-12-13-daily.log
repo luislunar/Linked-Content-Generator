@@ -1,0 +1,18 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for 2026-12-13:
+
+**Post type:** `hot_take` · **Topic:** `pricing` · **Template:** `single-01-bold` (dark navy)
+
+**The post** opens with a contrarian challenge — "You're negotiating to get approved. That's the wrong negotiation." — then explains the Basis of Award (BOA) clause trap: commercial discounts in your sales history can lock you into those rates for every federal task order, for 5 years. Pure prose, no bullets, ~198 words.
+
+**Rotation rationale:**
+- `hot_take` wasn't used in 6+ days (last: 12-07)
+- `pricing` topic hasn't appeared in 5+ days
+- `contrarian` hook breaks the story/truth/myth-bust run from the last 3 days
+- `single-01-bold` (dark navy) breaks the 3-post cream-bg streak
+
+**Files written:**
+- `drafts/2026-12-13/post.md`
+- `drafts/2026-12-13/post.meta.json`
+- `drafts/2026-12-13/hypothesis.md`
+- `logs/run-2026-12-13.md`

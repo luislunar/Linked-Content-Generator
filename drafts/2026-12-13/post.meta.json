@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "pricing",
+  "hook_pattern": "contrarian",
+  "format": "prose",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Pricing Alert",
+    "headline_html": "WRONG<br>NEGOTIATION.<br><span class='accent'>WRONG ROOM.</span>",
+    "sub": "Getting approved with bad pricing locks you into 5 years of margin loss.",
+    "issue": "Issue 022"
+  },
+  "experiment_id": null,
+  "image_headline": "WRONG NEGOTIATION. WRONG ROOM.",
+  "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'APPROVAL' with red X icon and 2-word label 'WRONG FOCUS'. Right panel white/cream, bold label 'BOA PRICING' with green upward arrow and 2-word label 'REAL PLAY'. Center: illustrated professional in business suit reviewing contract paperwork at a desk, expression shifting from puzzled to confident. Bold headline across top: 'WRONG NEGOTIATION. WRONG ROOM.' Dark navy accent bar at base. Footer text: 'Josh Ladick · GSA Focus'."
+}
