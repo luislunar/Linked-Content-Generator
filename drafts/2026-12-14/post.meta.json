@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "pricing",
+  "hook_pattern": "blunt",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pricing Mistakes",
+    "module": "Module 05 · Pricing",
+    "headline_html": "Five pricing moves that <span class='accent'>quietly</span> cost you contracts.",
+    "items": [
+      { "title": "Wrong baseline rate", "sub": "MFC rate drives GSA pricing — not your average invoice." },
+      { "title": "No EPA clause negotiated", "sub": "Inflation hits your margin for the life of the contract." },
+      { "title": "Zero competitor benchmarking", "sub": "COs compare rates on GSA Advantage. Be visible or be skipped." },
+      { "title": "Price Reduction Clause gap", "sub": "Post-award commercial discount? Government may be owed the same." },
+      { "title": "One flat rate, no tiers", "sub": "Volume tiers let you compete on large task orders without overexposure." }
+    ],
+    "footer_left": "Hard Pricing Truths",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "FIVE PRICING MISTAKES THAT COST YOU CONTRACTS",
+    "image_prompt": "Infographic checklist layout, dark navy background. Bold headline top in white: 'FIVE PRICING MISTAKES THAT COST YOU CONTRACTS'. Left side: illustrated professional man in blazer reviewing contract documents, concerned expression. Right side: 5 checklist rows with red X icons, each with a SHORT 2-3 word label — 'WRONG BASE RATE', 'NO EPA CLAUSE', 'SKIP BENCHMARKING', 'REDUCTION CLAUSE GAP', 'FLAT RATE ONLY'. Bottom dark navy banner, white callout text: 'PRICING IS YOUR FIRST MOVE'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

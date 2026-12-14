@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's a summary of today's output:
+
+---
+
+**2026-12-14 — Josh Ladick / GSA Focus**
+
+| Field | Value |
+|---|---|
+| Post type | `tips_list` |
+| Topic | `pricing` |
+| Hook | `blunt` — *"Bad GSA pricing is a gift to your competitors."* |
+| Template | `single-06-checklist` (dark navy — breaks cream streak) |
+| Format | Numbered list (no `→`) |
+| Word count | ~218 |
+
+**Five items:** Wrong baseline rate → No EPA clause → Zero competitor benchmarking → Price Reduction Clause blind spot → One flat rate with no tiers.
+
+**Rotation rationale:** `client_story` and `inspiration` were the last two types (blocked); pricing hasn't been touched in 5+ days; `blunt` replaces `story`+`truth` hooks; dark-navy template restores feed contrast after two cream cards.
+
+Files written to `drafts/2026-12-14/`: `post.md`, `post.meta.json`, `hypothesis.md`. Run logged to `logs/run-2026-12-14.md`.
