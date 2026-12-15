@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "pricing",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pricing Realities",
+    "module": "Module 05 · Pricing",
+    "headline_html": "Five pricing truths your <span class='accent'>schedule</span> can't hide.",
+    "items": [
+      { "title": "Your price is public", "sub": "Every federal buyer sees your Schedule rate — there's nowhere to hide a bad number" },
+      { "title": "Basis of Award is the anchor", "sub": "GSA benchmarks your rate against your best commercial customer — be consistent" },
+      { "title": "Low is harder to fix than high", "sub": "Economic Price Adjustments require approval; negotiating down in an award is far easier" },
+      { "title": "Build in indirect costs", "sub": "Compliance, proposals, and CO communications cost hours — price them in from day one" },
+      { "title": "First negotiation sets the bar", "sub": "What GSA accepts today shapes every future modification — get the range right now" }
+    ],
+    "footer_left": "Pricing Reality Check",
+    "footer_right": "Field Notes Series"
+  },
+  "image_headline": "YOUR GSA PRICE IS PUBLIC RECORD",
+  "image_prompt": "Infographic checklist layout. Dark navy background throughout. Bold headline at top: 'YOUR GSA PRICE IS PUBLIC RECORD' in white. Five checklist rows stacked vertically, each row has a forest-green checkmark icon on the left and a short 2-4 word label in white. Left of the rows: illustrated professional in business casual attire reviewing a laptop screen with a focused expression. Bottom: amber accent banner with the text 'PRICE IT RIGHT ONCE' in dark navy bold. Clean, structured layout with generous white space between rows. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": ""
+}

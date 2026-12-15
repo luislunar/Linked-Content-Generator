@@ -1,0 +1,14 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+**Post type:** `tips_list` · **Topic:** `pricing` · **Hook:** `story` · **Template:** `single-06-checklist` (dark navy)
+
+**Post opens with** a verbatim prospect question from a call — "If I set my GSA prices too low, can I just raise them later?" — then delivers 5 `→` bullets covering what William walks through on every pricing conversation: Schedule prices are public, Basis of Award as the anchor, the asymmetry of fixing low vs. high, hidden indirect costs, and how the first negotiation sets the benchmark for every future modification.
+
+**Why these choices:**
+- `pricing` is the only William-priority-adjacent topic not used in the last 5 days and not claimed by Josh (vehicles) today
+- `story` hook is the last of William's preferred patterns available after `truth` (consecutive block from yesterday) and `question` (same as Josh today)
+- `single-06-checklist` (dark navy) gives strong visual contrast from Josh's `single-01-bold` today and William's recent cream cards
+- 232 words, within the 150–280 range; no under-180 constraint triggered
+
+Files written: `drafts/william/2026-12-15/post.md`, `post.meta.json`, `hypothesis.md`, and `logs/william/run-2026-12-15.md`.
