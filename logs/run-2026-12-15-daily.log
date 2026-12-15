@@ -1,17 +1,28 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced for 2026-12-15:
+Today's run is already complete. All files are in place and committed. Here's the status:
 
-**Post type:** `hot_take` — not used in the last 3 days (last was Dec 7)
-**Topic:** `vehicles` — not used in the last 5 days
-**Hook:** `question` — required today; the last 3 posts (story/truth/myth-bust) all used statement openers
-**Template:** `single-01-bold` (dark navy) — correct per color contrast rule; last 2 cards were cream-bg
-**Format:** `prose` — bullets discouraged for hot_take; varied from recent story/checklist formats
-**Data:** $3B GSA → small businesses Q3 2026 (USAspending.gov) — no other profile used this figure today
+---
 
-**The take:** Most small businesses chase SEWP or OASIS+ because those vehicles get newsletter coverage, not because their buyers actually use them. GSA put $3B into small businesses in a single quarter — the Schedule is the right starting vehicle for most. The vehicle should follow the customer, not the newsletter.
+**2026-12-15 Daily Post — Already Generated & Committed**
 
-Files written:
-- `drafts/2026-12-15/post.md` (206 words)
-- `drafts/2026-12-15/post.meta.json`
-- `drafts/2026-12-15/hypothesis.md`
-- `logs/run-2026-12-15.md`
+All draft files exist in `drafts/2026-12-15/` and the run log is complete:
+
+| Field | Value |
+|---|---|
+| `post_type` | `hot_take` |
+| `topic` | `vehicles` |
+| `hook_pattern` | `question` |
+| `format` | `prose` |
+| `word_count` | 206 |
+| `template` | `single-01-bold` |
+
+**Post summary:** Challenges the newsletter-driven instinct to chase SEWP or OASIS+ before validating what vehicles target agencies actually use. Anchored with the fresh data point: GSA put $3B into small businesses in Q3 2026 alone. Closes with a community question about which vehicle readers pursued first.
+
+**Rotation check (last 3 days):**
+- 2026-12-15: `hot_take`
+- 2026-12-12: `client_story`
+- 2026-12-11: `inspiration`
+
+No repeats. Topic (`vehicles`) not used in prior 5 days. Hook (`question`) not used the day before (`story` on 12-12). All cadence rules satisfied.
+
+The post was committed as `c2f8f71 publish: 2026-12-15 daily post`. The only modified file is `logs/run-2026-12-15-daily.log`, which is the harness-managed output log — no agent action needed there.
