@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "vehicles",
+  "hook_pattern": "question",
+  "format": "prose",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Vehicle Strategy",
+    "headline_html": "SEWP OR OASIS+<br>ISN'T THE<br><span class='accent'>QUESTION.</span>",
+    "sub": "GSA put $3B into small businesses in Q3 2026 alone. The vehicle follows the customer — not the newsletter.",
+    "issue": "No. 041",
+    "image_headline": "VEHICLE FOLLOWS YOUR CUSTOMER.",
+    "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'WRONG TRACK' with red X icon. Three short 2-word labels: 'SEWP First', 'OASIS+ Hype', 'Newsletter Pick'. Right panel white, bold label 'RIGHT TRACK' with green checkmark. Three short 2-word labels: 'Find Buyer', 'Match Vehicle', 'GSA Schedule'. Center: illustrated professional in blazer studying a roadmap, one hand pointing right. Bold headline top: 'VEHICLE FOLLOWS YOUR CUSTOMER.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

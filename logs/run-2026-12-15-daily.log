@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-15:
+
+**Post type:** `hot_take` — not used in the last 3 days (last was Dec 7)
+**Topic:** `vehicles` — not used in the last 5 days
+**Hook:** `question` — required today; the last 3 posts (story/truth/myth-bust) all used statement openers
+**Template:** `single-01-bold` (dark navy) — correct per color contrast rule; last 2 cards were cream-bg
+**Format:** `prose` — bullets discouraged for hot_take; varied from recent story/checklist formats
+**Data:** $3B GSA → small businesses Q3 2026 (USAspending.gov) — no other profile used this figure today
+
+**The take:** Most small businesses chase SEWP or OASIS+ because those vehicles get newsletter coverage, not because their buyers actually use them. GSA put $3B into small businesses in a single quarter — the Schedule is the right starting vehicle for most. The vehicle should follow the customer, not the newsletter.
+
+Files written:
+- `drafts/2026-12-15/post.md` (206 words)
+- `drafts/2026-12-15/post.meta.json`
+- `drafts/2026-12-15/hypothesis.md`
+- `logs/run-2026-12-15.md`
