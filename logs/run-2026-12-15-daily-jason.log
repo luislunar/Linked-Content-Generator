@@ -1,0 +1,10 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for Jason today (2026-12-15):
+
+**Post type:** `behind_scenes` — not used in Jason's last 3 days, not used by Josh or William today  
+**Topic:** `certifications` — weighted for Jason, clear of all three profiles today  
+**Hook:** `contrarian` ("Wrong question. Here's the right one.") — Jason's preferred register, different from yesterday's `blunt` and today's `question`/`story` on other profiles  
+**Template:** `single-07-story` (cream bg) — required since Jason's last 2 were both dark-bg (`single-04-stat`, `single-06-checklist`)  
+**Data anchor:** VA's $5.7B to small businesses in Q3 2026 from today's fresh `govcon-data-2026-12-15.md` — not used by Josh (used GSA's $3B) or William (no data post today)
+
+The post reframes the classic "which cert should I get?" question into "who's buying from you?" — Jason's core deconstructive mode — then walks SDVOSB/8(a)/HUBZone/WOSB by decision logic, not alphabetically.

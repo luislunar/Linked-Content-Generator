@@ -1,0 +1,30 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "certifications",
+  "hook_pattern": "contrarian",
+  "format": "bullets",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Note",
+    "year_client": "Sales Calls · Q4 2026",
+    "lead_html": "Everyone asks which cert to get. <em>That's the wrong question.</em>",
+    "rows": [
+      {
+        "when": "SDVOSB",
+        "what_html": "<strong>VA set-asides, $5.7B/quarter</strong> <span class='light'>— highest leverage if VA is your target agency</span>"
+      },
+      {
+        "when": "8(a)",
+        "what_html": "<strong>Sole-source authority, 9-year clock</strong> <span class='light'>— best all-around ramp when you have pipeline to back it</span>"
+      },
+      {
+        "when": "HUBZone · WOSB",
+        "what_html": "<strong>Location or owner-status advantage</strong> <span class='light'>— run the eligibility check before writing either off</span>"
+      }
+    ],
+    "closer": "ONE MATCHED CERT BEATS THREE YOU IGNORE."
+  },
+  "image_headline": "WRONG CERT QUESTION. RIGHT ANSWER.",
+  "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'WRONG QUESTION' with red X icon. Two short 2-word labels in white below: 'Which Cert?' and 'Stack Them'. Right panel white/cream, bold label 'RIGHT QUESTION' with green checkmark. Two short labels below: 'Who Buys?' and 'Match Cert'. Center divider: illustrated professional in blazer standing at a whiteboard, pointing right toward the light side. Bold headline at top: 'WRONG CERT QUESTION. RIGHT ANSWER.' Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}
