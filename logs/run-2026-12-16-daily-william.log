@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+---
+
+**Topic:** `pipeline` — Sources Sought as the early-stage pipeline move  
+**Post type:** `hot_take` (not used in William's last 3 days ✓)  
+**Hook:** `question` — "The question I hear on almost every call from businesses six months into their Schedule…"  
+**Template:** `single-03-quote` (cream+serif — forced by color constraint: last 2 William cards were both dark-navy)  
+**Format:** story/narrative, no bullets  
+**Word count:** 175 (under-180 cadence constraint satisfied — last 3 avg was 200.7)
+
+**Rotation checks:**
+- Topic: pipeline last used 12-04 (8 run days ago, well outside 5-day window) ✓  
+- No topic collision with Josh (pricing) or Jason (no draft) ✓  
+- Hook `question` avoids consecutive repetition of yesterday's `story` hook ✓  
+- Template cream-bg satisfies forced cream rule after two consecutive dark-navy cards ✓
+
+**Pull quote on card:** *"The Schedule doesn't hand you leads. Your Sources Sought do."*
+
+Files written to `drafts/william/2026-12-16/`: `post.md`, `post.meta.json`, `hypothesis.md`, and `logs/william/run-2026-12-16.md`.

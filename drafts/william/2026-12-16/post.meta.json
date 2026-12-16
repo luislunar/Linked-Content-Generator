@@ -1,0 +1,17 @@
+{
+  "post_type": "hot_take",
+  "topic": "pipeline",
+  "hook_pattern": "question",
+  "format": "story",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Field Note",
+    "index": "No. 031 · Pipeline",
+    "quote_html": "The Schedule doesn't hand you leads. <em>Your Sources Sought do.</em>",
+    "footer_left": "One Pipeline Truth",
+    "footer_right": "Weekly Field Notes"
+  },
+  "image_headline": "SOURCES SOUGHT BUILDS YOUR PIPELINE",
+  "image_prompt": "Infographic story layout on a cream/off-white background. Left side: illustrated professional in business casual attire reviewing a laptop screen, with a small stack of documents nearby. Bold section label 'FIELD NOTE' at top in forest-green. Center: large pull-quote text in dark navy serif font: 'SOURCES SOUGHT BUILDS YOUR PIPELINE'. Below the quote: a simple vertical timeline with 3 milestone icons and short 2-3 word labels — 'SOURCES SOUGHT', 'CO AWARE', 'RFQ DROPS' — connected by a dotted forest-green line. Right side: clean amber accent callout box with short bold label 'SHOW UP FIRST' in dark navy. Clean, structured layout with generous whitespace. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": ""
+}
