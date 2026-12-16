@@ -1,18 +1,21 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced for 2026-12-16:
+Today's daily run for Josh Ladick is already complete. Here's the summary:
 
----
+**2026-12-16 — Run already executed and committed**
 
-**Post type:** `behind_scenes` — not used in last 3 days (hot_take / client_story / personal_story), and fits the under-180-word constraint (last 3 posts averaged ~211 words).
+- `post_type`: `behind_scenes`
+- `topic`: `pricing`
+- `hook_pattern`: `blunt`
+- `format`: `prose`
+- `word_count`: 141
+- `template`: `single-07-story`
 
-**Topic:** `pricing` — not used in last 5 days. Pairs naturally with a process-reveal format.
+**Draft files** in `drafts/2026-12-16/`:
+- `post.md` — GSA pricing audit process reveal (CSP disclosure, invoice history, MAS.gov comparison)
+- `post.meta.json` — full template data with `single-07-story` structure
+- `hypothesis.md` — testing blunt hook + behind_scenes on pricing; expects "I didn't know that" reactions and comment volume from experience-sharing CTA
+- `card.jpg` — already rendered
 
-**Hook:** `blunt` — avoids repeating `question` (Dec 15) or `story` (Dec 12). Opens with a direct correction of a common assumption.
+**Type rotation check** (last 3 days): `behind_scenes` (12/16) → `hot_take` (12/15) → `client_story` (12/12). No type repeated. ✓
 
-**Template:** `single-07-story` (cream bg) — correct template for `behind_scenes`, and contrasts with the dark navy `single-01-bold` used Dec 15.
-
-**Files created:**
-- `drafts/2026-12-16/post.md` — 141 words, 2 prose paragraphs + closing line + community question, 4 hashtags
-- `drafts/2026-12-16/post.meta.json` — `single-07-story` with 3 audit steps as rows, `closer` in ALL CAPS, image headline and prompt
-- `drafts/2026-12-16/hypothesis.md` — testing blunt process-reveal to drive saves and comments from ICP readers who haven't tracked commercial discounts
-- `logs/run-2026-12-16.md` — run record for tomorrow's rotation check
+The post and card are committed under `publish: 2026-12-16 daily post`. Nothing further to do — the publish workflow will handle LinkedIn distribution when the PR merges.
