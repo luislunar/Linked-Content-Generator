@@ -1,0 +1,21 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "pricing",
+  "hook_pattern": "blunt",
+  "format": "prose",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Inside the Audit",
+    "year_client": "Process Reveal · Pricing",
+    "lead_html": "What a real GSA pricing audit <em>actually</em> looks like.",
+    "rows": [
+      { "when": "Step 01", "what_html": "<strong>Invoice history pull</strong> <span class='light'>— the baseline most applicants underestimate</span>" },
+      { "when": "Step 02", "what_html": "<strong>CSP disclosure form</strong> <span class='light'>— every discount, documented, last 12 months</span>" },
+      { "when": "Step 03", "what_html": "<strong>MAS.gov rate comparison</strong> <span class='light'>— defend this price two years from now, not just today</span>" }
+    ],
+    "closer": "THE RIGHT PRICE PROTECTS YOU. THE WRONG ONE COSTS YOU.",
+    "image_headline": "THE CSP FORM TRACKS EVERY DISCOUNT",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional in blazer reviewing printed invoice documents at a desk, with checklist icons overhead. Bold section label 'PRICING AUDIT' in dark navy header. Three-step vertical flow with right-pointing arrows labeled: 'INVOICE PULL', 'CSP FORM', 'MAS.GOV CHECK'. Right side: clean cream panel with highlighted coral callout box: 'DEFEND THIS PRICE'. Bold headline at top: 'THE CSP FORM TRACKS EVERY DISCOUNT'. Clean sans-serif typography, navy and cream palette. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
