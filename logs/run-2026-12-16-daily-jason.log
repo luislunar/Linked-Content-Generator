@@ -1,0 +1,10 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for Jason today:
+
+**Post type:** `client_story` — not used by Jason in last 3 days, not used by Josh or William today  
+**Topic:** `teaming` — clears the 5-day rotation, avoids `pricing` (Josh) and `pipeline` (William)  
+**Hook:** `myth-bust` — Jason's preferred style; `contrarian`, `blunt`, and `question` were all used in his last 3 days  
+**Template:** `single-05-beforeafter` (Case · 043)  
+**Word count:** ~232 (within 200–300 range for `client_story`)
+
+The post kills the "no past performance = can't enter federal market" objection with a concrete 14-month teaming arc, using `→` bullets for the timeline and closing with a narrow experience-share question designed to draw comments from readers who have navigated the same barrier.

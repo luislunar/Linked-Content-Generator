@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "teaming",
+  "hook_pattern": "myth-bust",
+  "format": "comparison",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "No Past Performance",
+    "case_num": "Case · 043",
+    "headline_html": "How they won federal work with <span class='accent'>zero history.</span>",
+    "before_items": [
+      "No federal past performance",
+      "Zero federal revenue",
+      "Waiting to be ready"
+    ],
+    "after_items": [
+      "Teaming deal closed month 4",
+      "First award at month 7",
+      "Prime bid ready month 14"
+    ],
+    "footer_left": "One Real Teaming Win",
+    "footer_right": "Field Case Series",
+    "image_headline": "PAST PERFORMANCE STARTS SOMEWHERE",
+    "image_prompt": "Before/after split layout. Left panel dark navy background, bold white label 'BEFORE' at top with red X icon. Three short 2-3 word labels stacked vertically in white: 'Zero History', 'No Revenue', 'Still Waiting'. Right panel cream/off-white background, bold dark navy label 'AFTER' at top with green checkmark icons. Three short labels stacked in dark navy: 'Month 4 Team', 'Month 7 Award', 'Month 14 Prime'. Center dividing line: illustrated professional in blazer walking from the dark left panel into the light right panel, carrying a folder. Bold headline at top spanning both panels: 'PAST PERFORMANCE STARTS SOMEWHERE'. Clean sans-serif typography, navy and cream palette with cyan accent. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}
