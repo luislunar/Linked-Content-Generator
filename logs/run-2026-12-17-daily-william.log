@@ -1,0 +1,24 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+---
+
+**Post type:** `client_story` — `certifications` — `story` hook
+
+**Card:** `single-05-beforeafter` (cream+navy split)
+
+**Word count:** 213 (within 200–300 range)
+
+**Core story:** A veteran-owned business with an SDVOSB certification and an approved GSA Schedule — 18 months in, zero awards. One call question ("Are you marketing your SDVOSB status?") revealed he was competing open-market instead of routing through SDVOSB set-asides. Three changes over one quarter → first federal award.
+
+**Rotation decisions:**
+- Topic `certifications`: not in William's last 5 days; not used by Josh (`myths`) today
+- Post type `client_story`: not in William's last 3 days; Josh used `carousel` today
+- Hook `story`: William's preferred hook; yesterday was `question` (blocked from repeating)
+- Template `single-05-beforeafter`: cream+navy — varies from last 2 cards (cream+serif, then dark navy)
+
+**Files written:**
+- `drafts/william/2026-12-17/post.md`
+- `drafts/william/2026-12-17/post.meta.json`
+- `drafts/william/2026-12-17/hypothesis.md`
+- `logs/william/run-2026-12-17.md`

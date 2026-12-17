@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "certifications",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "18-Month Shift",
+    "case_num": "Case · 031",
+    "headline_html": "What changes when you <span class='accent'>use the certification.</span>",
+    "before_items": [
+      "GSA Schedule approved",
+      "Zero federal awards",
+      "Competing open market"
+    ],
+    "after_items": [
+      "Set-aside pipeline built",
+      "First award in 3 months",
+      "Cert leading every RFQ"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series"
+  },
+  "image_headline": "YOUR CERT IS DOING NOTHING",
+  "image_prompt": "Before/after split-panel infographic. Left panel dark navy, bold white label 'BEFORE' at top with red X icons, three short labels stacked: 'OPEN MARKET', 'ZERO AWARDS', 'CERT UNUSED'. Right panel cream/light, bold dark label 'AFTER' at top with green checkmark icons, three short labels stacked: 'SET-ASIDES ONLY', 'FIRST AWARD', 'CERT LEADS RFQs'. Center: illustrated professional man in business casual walking from dark panel to light panel, confident posture. Bold headline across the top: 'YOUR CERT IS DOING NOTHING'. Bottom dark navy band. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}
