@@ -1,0 +1,19 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for Jason today:
+
+---
+
+**Post type:** `hot_take` | **Topic:** `pricing` | **Hook:** `question` | **Template:** `single-01-bold`
+
+**Rotation rationale:**
+- `hot_take` avoids Jason's last 3 types (`client_story`, `behind_scenes`, `milestone`) and today's other profiles (`carousel`, `client_story`)
+- `pricing` is Jason's weighted topic; unused by any profile today and not in his last 3 runs
+- `question` hook required — last 3 Jason posts all opened with statements
+- `single-01-bold` (dark navy) satisfies the color rotation after two consecutive cream-bg templates
+- 171 words — under the 180-word ceiling triggered by last 3-day average of ~201 words
+
+**Files written:**
+- `drafts/jason/2026-12-17/post.md`
+- `drafts/jason/2026-12-17/post.meta.json`
+- `drafts/jason/2026-12-17/hypothesis.md`
+- `logs/jason/run-2026-12-17.md`

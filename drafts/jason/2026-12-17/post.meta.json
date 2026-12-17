@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "pricing",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Pricing Mistake",
+    "headline_html": "WRONG<br>PRICE.<br><span class='accent'>WRONG START.</span>",
+    "sub": "Three questions your GSA proposal probably skipped — and what they cost you.",
+    "issue": "Issue 017"
+  },
+  "image_headline": "WRONG PRICE, WRONG START",
+  "image_prompt": "Alert-style infographic. Dark navy background. Bold white headline at top: 'WRONG PRICE, WRONG START'. Center left: illustrated professional man in business casual reviewing a price proposal document on a desk, concerned expression. Right side: three stacked icon rows — red X icon with label 'LIST PRICE', red X icon with label 'NO BASIS', red X icon with label 'NO ESCALATION'. Below those: three green checkmark rows — 'ACTUAL PAID', 'BOA SET', 'MFC COVERED'. Bottom dark navy band. Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}
