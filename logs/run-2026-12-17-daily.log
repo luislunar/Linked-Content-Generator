@@ -1,0 +1,19 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-17:
+
+**Post type:** `carousel` — eligible (4+ days since last use), and `myths` is genuinely multi-part
+
+**Topic:** `myths` — the only clean option after blocking `pricing`, `vehicles`, `pipeline`, `compliance`, and `certifications` (all used in the last 5 days)
+
+**Hook:** `contrarian` — opens with three real quotes from owners who gave up, then inverts them. Avoids the two most recent patterns (`blunt`, `question`)
+
+**Three slides:**
+1. **The Past-Performance Lie** — commercial contracts qualify; no federal history needed
+2. **The Instant Revenue Myth** — the Schedule is a vehicle, not an award; BD work still required; 6–18 months to first award
+3. **The DIY Shortcut** — 100+ hours / 6–12 months average; one pricing error can kill the application
+
+**Files written:**
+- `drafts/2026-12-17/post.md` — 88-word carousel caption
+- `drafts/2026-12-17/post.meta.json` — full `carousel-01-myths` template data
+- `drafts/2026-12-17/hypothesis.md`
+- `logs/run-2026-12-17.md`

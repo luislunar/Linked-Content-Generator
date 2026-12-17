@@ -1,0 +1,39 @@
+{
+  "post_type": "carousel",
+  "topic": "myths",
+  "hook_pattern": "contrarian",
+  "format": "comparison",
+  "template": "carousel-01-myths",
+  "template_data": {
+    "cover": {
+      "top_label": "Field Guide / Vol. 04",
+      "headline_html": "3 myths that <span class='accent'>stop</span> small businesses cold.",
+      "edition": "Myths Edition"
+    },
+    "myths": [
+      {
+        "label": "The Past-Performance Lie",
+        "myth_text": "You need prior federal contracts before you can apply for a GSA Schedule.",
+        "reality_text": "Commercial past performance qualifies. If you've operated 2+ years with commercial contracts, you meet the threshold. No federal history required to apply."
+      },
+      {
+        "label": "The Instant Revenue Myth",
+        "myth_text": "Once GSA approves you, the contracts start coming in.",
+        "reality_text": "The Schedule is a vehicle, not an award. You still need BD work, a capability statement, and agency relationships. First awards typically take 6–18 months post-approval."
+      },
+      {
+        "label": "The DIY Shortcut",
+        "myth_text": "You can knock out the GSA application yourself in a few weekends.",
+        "reality_text": "The DIY path averages 100+ hours over 6–12 months. One mispriced line item or missing document can delay — or kill — your approval entirely."
+      }
+    ],
+    "close": {
+      "close_tag": "Your turn",
+      "close_headline": "Which one almost stopped you?",
+      "close_question": "Drop the myth you believed when you first started looking into federal contracting."
+    }
+  },
+  "image_headline": "3 MYTHS STOPPING YOUR FEDERAL ENTRY",
+  "image_prompt": "Carousel cover card. Dark navy background. Bold white headline at top: '3 MYTHS STOPPING YOUR FEDERAL ENTRY'. Center: three stacked rows, each with a red X icon and a 2-3 word label — 'NO PAST PERFORMANCE', 'INSTANT REVENUE', 'QUICK DIY'. Right side: illustrated professional man in business casual, arms crossed, confident expression. Dark bottom band. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
