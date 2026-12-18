@@ -1,21 +1,15 @@
-Your SAM.gov registration expired — and you didn't get a warning.
+Nobody tells you this when you're starting out in federal contracting: the best way to build past performance isn't to wait for it. It's to borrow it.
 
-That's not a hypothetical. It happens to small businesses every quarter. And when it does, you're invisible to contracting officers until it's fixed.
+I've watched small businesses stall for two, three, even four years in that impossible loop — you need past performance to win federal contracts, but you need federal contracts to get past performance. So they wait. They polish their capability statement. They update their SAM.gov profile. And they wait some more.
 
-Five SAM.gov mistakes that quietly freeze your pipeline:
+The ones who break through aren't waiting. They're calling primes.
 
-1. **Missing the renewal window.** SAM.gov registrations expire every 365 days. The system sends a reminder to whichever email you used at registration — which is often an inbox nobody checks anymore.
+Teaming is how you get in the door before you've ever held a federal contract. You find an established contractor who already has the relationships, the past performance, the security clearances. You bring something they need — a capability, a certification, a local presence — and you propose a subcontracting arrangement. You deliver the work. That delivery becomes your record.
 
-2. **Wrong or outdated NAICS codes.** Your NAICS codes determine which contracts you're eligible to bid on. If they still reflect your business from five years ago, you're probably locked out of your best opportunities right now.
+One teaming arrangement, done right, is worth two years of waiting and hoping.
 
-3. **Outdated banking information.** Federal payments route directly through SAM.gov. If your banking details are stale, delayed — or missing — payments follow award.
+The Schedule is a vehicle. Certifications are tools. But teaming is often the actual first step — especially if you're walking in without a federal resume. Past performance is a trail you build, not a door you wait behind.
 
-4. **Reps & Certs not current.** Your Representations and Certifications must accurately reflect today's business. An inconsistency is grounds for disqualification, even after award.
+What's the first teaming arrangement that opened a federal door for you — or what's the one thing holding you back from reaching out to a prime right now?
 
-5. **Letting it lapse before Q4 recompetes.** Most recompetes hit in Q4. If your SAM.gov lapses in October, you're invisible during the highest-volume contracting window of the year.
-
-SAM.gov is your federal identity. It takes 15 minutes to review — not reviewing it costs everything.
-
-When did you last log in and actually check your registration status? Be honest. 😅
-
-#govcon #samgov #federalcontracting #smallbusiness
+#govcon #teaming #federalcontracting #smallbusiness

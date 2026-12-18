@@ -1,13 +1,25 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Run complete. Here's what was generated in `drafts/2026-12-18/`:
+Done. Here's the summary for today's run:
 
-**Post type:** `tips_list` · **Topic:** `sam` · **Hook:** `alert` · **Template:** `single-06-checklist`
+---
 
-**The post** opens with the alert hook ("Your SAM.gov registration expired — and you didn't get a warning."), then lists 5 numbered SAM.gov mistakes using prose descriptions rather than `→` bullets, closing with the "Be honest 😅" community question.
+**2026-12-18 · Josh Ladick · GSA Focus**
 
-**Rotation compliance:**
-- `tips_list` not used in last 3 days (carousel / behind_scenes / hot_take) ✓
-- `sam` not used in last 5 days ✓
-- `alert` hook differs from last 2 (contrarian, blunt) ✓
-- `single-06-checklist` (dark) — last 2 templates were dark + cream, so no same-color conflict ✓
-- Numbered format (not `→`) provides bullet variation after recent prose/comparison runs ✓
+| Field | Value |
+|---|---|
+| `post_type` | `personal_story` |
+| `topic` | `teaming` |
+| `hook_pattern` | `truth` |
+| `format` | `story` (prose, no bullets) |
+| `template` | `single-03-quote` (cream/serif) |
+| `word_count` | 234 |
+
+**Hook:** "Nobody tells you this when you're starting out in federal contracting: the best way to build past performance isn't to wait for it. It's to borrow it."
+
+**Core message:** Small businesses stall in the past-performance catch-22. Teaming with an established prime as a subcontractor breaks the loop — that sub work becomes your record. The Schedule is a vehicle; teaming is the actual first step.
+
+**Closing line:** "Past performance is a trail you build, not a door you wait behind."
+
+**CTA:** Ask readers to share their first teaming win or what's blocking them from reaching out to a prime now.
+
+**Rotation rationale:** Previous 3 days used carousel/myths, behind_scenes/pricing, hot_take/vehicles — this avoids all three post types and all three recent topics. Hook rotates away from contrarian/blunt/question (last 3 days) to `truth`. Template switches from dark-bg carousel to cream `single-03-quote` for feed contrast.
