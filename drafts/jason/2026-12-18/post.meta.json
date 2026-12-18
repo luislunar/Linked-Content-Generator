@@ -1,0 +1,19 @@
+{
+  "post_type": "milestone",
+  "topic": "myths",
+  "hook_pattern": "blunt",
+  "format": "bullets",
+  "template": "single-04-stat",
+  "template_data": {
+    "section_label": "Federal Market",
+    "snapshot": "Snapshot · Q3 2026",
+    "label_above": "Federal awards to small businesses, Q3 2026",
+    "big_number_html": "$<span class='accent'>28.2B</span>",
+    "context_html": "Awarded in <strong>one quarter</strong> — IT, construction, engineering, and more. The barrier isn't your size. <em>It's your paperwork.</em>",
+    "source": "Source · USAspending.gov",
+    "by_line": "By the Numbers",
+    "image_headline": "$28.2B TO SMALL BUSINESSES ONE QUARTER",
+    "image_prompt": "Bold stat infographic. Dark navy background. Top-left small section label: 'FEDERAL MARKET'. Top-right small label: 'Snapshot · Q3 2026'. Center: massive bold number '$28.2B' with the number in bright cyan accent color. Beneath the number: short line 'ONE QUARTER · SMALL BUSINESSES ONLY'. Left side: illustrated professional man in business casual, arms crossed, confident expression. Right column: three stacked short stat rows with cyan bullet icons — '$7.8B IT SERVICES', '$4.8B CONSTRUCTION', '$3.1B ENGINEERING'. Bottom strip dark navy with text 'Source · USAspending.gov' on left, label 'BY THE NUMBERS' on right. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}

@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for Jason today:
+
+**Post type:** `milestone` · **Topic:** `myths` · **Hook:** `blunt` · **158 words**
+
+**The angle:** $28.2B awarded to small businesses in Q3 2026 alone (source: USAspending.gov) used to kill the "federal market is for the big guys" objection — Jason's core daily work. The `single-04-stat` card puts the number front and center visually, so the scroll-stop happens before the reader reads a word.
+
+**Rotation checks passed:**
+- Post type not in Jason's last 3 (`hot_take`, `client_story`, `behind_scenes`) ✓
+- Topic not used today by Josh (`sam`) or William (`compliance`) ✓
+- Hook `blunt` not in Jason's last 3 (`question`, `myth-bust`, `contrarian`) ✓
+- Dark navy card (`single-04-stat`) after two consecutive cream-bg cards ✓
+- Under 180 words (last 3 Jason avg was ~200) ✓
+- USAspending.gov credited on card ✓
+- No lead magnet CTA, no founder claims, no revenue guarantees ✓
+
+Files written to `drafts/jason/2026-12-18/` and log appended to `logs/jason/run-2026-12-18.md`.
