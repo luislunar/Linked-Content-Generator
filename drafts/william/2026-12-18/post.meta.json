@@ -1,0 +1,21 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "compliance",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Three Years · Contract 021",
+    "lead_html": "Approved in 2021. <em>Not a single contract.</em>",
+    "rows": [
+      { "when": "Year 01–02", "what_html": "<strong>Schedule approved, then set aside</strong> <span class='light'>— no mods, no outreach, no updates</span>" },
+      { "when": "Month 30", "what_html": "<strong>Call comes in: 'we have a Schedule'</strong> <span class='light'>— but no pipeline and no active pricing</span>" },
+      { "when": "Month 31+", "what_html": "<strong>Audit, re-price, re-activate</strong> <span class='light'>— the schedule was fine; the maintenance wasn't</span>" }
+    ],
+    "closer": "THE SCHEDULE ISN'T THE FINISH LINE.",
+    "image_headline": "APPROVED DOESN'T MEAN ACTIVE",
+    "image_prompt": "Infographic story layout. Cream background. Left side: illustrated vertical timeline with 3 milestone points labeled '2021', 'MONTH 30', 'MONTH 31+', connected by a dashed line. Each point has a small icon (checkmark for first, phone handset for second, wrench for third). Right side: illustrated professional man in business casual, looking at a document with a thoughtful expression. Bold headline top: 'APPROVED DOESN'T MEAN ACTIVE'. Center callout box with short phrase 'THE SCHEDULE IS A TOOL'. Bottom: forest green accent bar with short label 'SCHEDULE MAINTENANCE MATTERS'. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}

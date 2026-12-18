@@ -1,0 +1,18 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+---
+
+**post_type:** `behind_scenes`  
+**topic:** `compliance` (Schedule maintenance after approval)  
+**hook_pattern:** `truth`  
+**template:** `single-07-story` (cream + serif lead)  
+**word_count:** 166 ✓ (under 180 required by length cadence rule)
+
+**Key rotation decisions:**
+- Blocked types (last 3 days): `client_story`, `hot_take`, `tips_list` → chose `behind_scenes`
+- Blocked topics (last 5 days): `certifications`, `pipeline`, `pricing`, `gsa_basics`, `teaming` + `sam` (Josh today) → chose `compliance`
+- Blocked hook: `story` (yesterday) → chose `truth`; differentiates from Josh's `alert` hook today
+- Color: last 2 templates were both cream → `single-07-story` keeps cream but with different card geometry (story timeline vs. quote card)
+
+**Concept:** A construction owner called with a GSA Schedule from 2021 — still active, never used. The post reframes Schedule maintenance as a "tool problem" rather than a compliance failure, which should feel validating rather than scolding to dormant holders. Community question asks how long their Schedule went without activity — anchors to a named personal experience to generate two cohorts: dormant holders + pre-approval prospects recalibrating expectations.
