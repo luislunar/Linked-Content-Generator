@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Run complete. Here's what was generated in `drafts/2026-12-18/`:
+
+**Post type:** `tips_list` · **Topic:** `sam` · **Hook:** `alert` · **Template:** `single-06-checklist`
+
+**The post** opens with the alert hook ("Your SAM.gov registration expired — and you didn't get a warning."), then lists 5 numbered SAM.gov mistakes using prose descriptions rather than `→` bullets, closing with the "Be honest 😅" community question.
+
+**Rotation compliance:**
+- `tips_list` not used in last 3 days (carousel / behind_scenes / hot_take) ✓
+- `sam` not used in last 5 days ✓
+- `alert` hook differs from last 2 (contrarian, blunt) ✓
+- `single-06-checklist` (dark) — last 2 templates were dark + cream, so no same-color conflict ✓
+- Numbered format (not `→`) provides bullet variation after recent prose/comparison runs ✓

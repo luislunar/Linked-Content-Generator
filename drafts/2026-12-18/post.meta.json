@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "sam",
+  "hook_pattern": "alert",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "SAM.gov Alert",
+    "module": "Module 05 · SAM.gov",
+    "headline_html": "Five SAM.gov mistakes that <span class='accent'>freeze</span> your pipeline.",
+    "items": [
+      { "title": "Missed renewal window", "sub": "Expires every 365 days — reminder goes to a forgotten inbox" },
+      { "title": "Wrong NAICS codes", "sub": "Stale codes from setup quietly exclude your best bids" },
+      { "title": "Outdated banking info", "sub": "Old account details delay or block payment after award" },
+      { "title": "Stale Reps & Certs", "sub": "An inconsistency in compliance is grounds for disqualification" },
+      { "title": "Lapsed before Q4 recompetes", "sub": "Most recompetes drop in Q4 — you're invisible if you lapse" }
+    ],
+    "footer_left": "Quick SAM Audit",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "SAM.GOV MISTAKES THAT FREEZE YOUR PIPELINE",
+    "image_prompt": "Infographic alert layout. Bold warning headline top: 'SAM.GOV MISTAKES THAT FREEZE YOUR PIPELINE' with caution triangle icon. Left column: illustrated professional woman in blazer standing at laptop, alert symbol on screen. Right column: 5 checklist rows each with a red X icon and a short 3-word label: 'RENEWAL WINDOW', 'NAICS CODES', 'BANKING INFO', 'REPS & CERTS', 'Q4 RECOMPETES'. Bottom: dark navy banner, short callout 'STAY REGISTERED. STAY ELIGIBLE.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
