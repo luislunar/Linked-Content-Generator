@@ -1,0 +1,23 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's a summary of today's output:
+
+---
+
+**2026-12-19 · Josh Ladick · GSA Focus**
+
+| Field | Value |
+|---|---|
+| Post type | `personal_story` |
+| Topic | `teaming` |
+| Hook pattern | `story` |
+| Format | Prose (no bullets) |
+| Template | `single-07-story` (cream/serif) |
+| Word count | ~220 |
+
+**Rotation logic applied:**
+- Blocked types (last 3 days): `tips_list`, `carousel`, `behind_scenes` → picked `personal_story`
+- Hook constraint: last 3 posts all started with statements → today's hook is `story` (a named-character anecdote)
+- Blocked topics (last 5 days): `sam`, `myths`, `pricing`, `vehicles` → picked `teaming`
+- Template color: last 2 single templates were dark navy → `single-07-story` is cream, correct rotation
+
+**The post** opens with a specific Friday afternoon call — an IT firm owner told by two advisors she wasn't ready, waiting three years on bad advice. The turn: teaming agreements exist precisely for businesses with no prime history. 90 minutes of NAICS mapping, six weeks to a signed agreement. Closes with an experience-share question designed to draw out concrete personal stories in the comments.

@@ -1,0 +1,21 @@
+{
+  "post_type": "personal_story",
+  "topic": "teaming",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Pattern · 18 Years",
+    "lead_html": "Eight years commercial. <em>Zero federal history. Three years on the bench.</em>",
+    "rows": [
+      { "when": "The call", "what_html": "<strong>\"No past performance = you're not ready\"</strong> <span class='light'>— what two advisors told her</span>" },
+      { "when": "90 minutes", "what_html": "<strong>NAICS codes matched to active primes</strong> <span class='light'>— seeking exactly her capabilities</span>" },
+      { "when": "Week 6", "what_html": "<strong>Teaming agreement signed</strong> <span class='light'>— federal entry without prime history</span>" }
+    ],
+    "closer": "THE WAIT ISN'T THE BARRIER. THE STRATEGY IS."
+  },
+  "image_headline": "THE DOOR THEY SAID WAS CLOSED",
+  "image_prompt": "Infographic story layout. Left side: illustrated professional woman in blazer standing at a crossroads — one path blocked, labeled 'NO PAST PERF', other path open, labeled 'TEAMING'. Center: upward journey path with 3 milestone icons labeled 'THE CALL', '90 MIN', 'WEEK 6'. Right side: illustrated handshake icon labeled 'PRIME + SUB'. Bold headline at top: 'THE DOOR THEY SAID WAS CLOSED'. One callout box: 'WRONG PATH'. Color: dark navy header, cream body. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
