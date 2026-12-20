@@ -1,0 +1,15 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for 2026-12-20:
+
+**Post type:** `personal_story` — `certifications` topic  
+**Hook:** `story` — required by cadence rule (last 3 posts all used statement-style hooks)  
+**Template:** `single-07-story` (cream bg — contrast after the dark `single-06-checklist` on 12/18)  
+**Word count:** ~209 words
+
+**The post** opens on a real client scenario — WOSB certified, two years in, zero contracts — and the question nearly every new entrant asks: "Do I need a GSA Schedule if I have a certification?" It walks through the distinction (certs = set-aside eligibility; Schedule = purchasing vehicle), then closes with the outcome at month 14. Pure prose, no bullets, per `personal_story` structure rules.
+
+**Files written:**
+- `drafts/2026-12-20/post.md`
+- `drafts/2026-12-20/post.meta.json`
+- `drafts/2026-12-20/hypothesis.md`
+- `logs/run-2026-12-20.md`

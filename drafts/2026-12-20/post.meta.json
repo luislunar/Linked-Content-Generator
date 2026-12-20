@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "certifications",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Year Two · Client 031",
+    "lead_html": "WOSB certified. No contracts. <em>\"Do I need a GSA Schedule?\"</em>",
+    "rows": [
+      {
+        "when": "The Confusion",
+        "what_html": "<strong>Certs ≠ purchasing vehicle</strong> <span class='light'>— they open doors, not wallets</span>"
+      },
+      {
+        "when": "The Fix",
+        "what_html": "<strong>Schedule + certification together</strong> <span class='light'>— targets the lane, then drives it</span>"
+      },
+      {
+        "when": "Month 14",
+        "what_html": "<strong>First federal award</strong> <span class='light'>— cert found the set-aside, Schedule closed it</span>"
+      }
+    ],
+    "closer": "THE CERT OPENS THE DOOR. THE SCHEDULE CLOSES IT.",
+    "image_headline": "CERT OPENS DOORS. SCHEDULE CLOSES DEALS.",
+    "image_prompt": "Infographic story layout. Split into two vertical zones. Left zone dark navy, bold label 'CERTIFICATION' with open door icon, three short labels: 'Set-aside access', 'WOSB / 8(a)', 'Opens the door'. Right zone cream/white, bold label 'GSA SCHEDULE' with checkmark icon, three short labels: 'Purchasing vehicle', 'No rebid needed', 'Closes the deal'. Center: illustrated professional woman in blazer standing confidently between the two zones. Bold headline top: 'CERT OPENS DOORS. SCHEDULE CLOSES DEALS.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
