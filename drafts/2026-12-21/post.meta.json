@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "gsa_basics",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "Year One",
+    "case_num": "Case · 019",
+    "headline_html": "Eight months stuck. <span class='accent'>60 days to submit.</span>",
+    "before_items": [
+      "8 months, still not submitted",
+      "Zero federal conversations",
+      "Commercial pipeline only"
+    ],
+    "after_items": [
+      "Application in 60 days",
+      "Agency outreach incoming",
+      "Federal pipeline growing"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series",
+    "image_headline": "STRATEGY BEATS PAPERWORK",
+    "image_prompt": "Split-panel infographic. Left panel dark navy, bold 'BEFORE' label at top, three stacked 3-word items with red X icons: 'NO FEDERAL REVENUE', 'STUCK IN PAPERWORK', 'ZERO AGENCY TALKS'. Right panel cream, bold 'AFTER' label, three stacked 3-word items with green checks: 'SUBMITTED IN 60 DAYS', 'AGENCY OUTREACH', 'PIPELINE GROWING'. Center: illustrated professional woman in suit, confident stance. Bold headline top: 'STRATEGY BEATS PAPERWORK'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

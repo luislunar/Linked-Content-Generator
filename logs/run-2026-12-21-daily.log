@@ -1,0 +1,15 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Run complete. Here's what was generated in `drafts/2026-12-21/`:
+
+**Post type:** `client_story` · **Topic:** `gsa_basics` · **Hook:** `story` · **Template:** `single-05-beforeafter`
+
+**Rotation compliance:**
+- `client_story` not used in last 3 runs (tips_list / carousel / behind_scenes) ✓
+- `gsa_basics` not used in last 5 runs ✓
+- `story` hook forced by last-3-statements rule (alert / contrarian / blunt) ✓
+- `single-05-beforeafter` (cream+navy) — good contrast after recent dark-bg templates ✓
+- Prose format (no bullets) — provides variety after recent checklist/comparison runs ✓
+
+**The post** opens with a one-sentence scene setter ("She called me in October. Eight months into the GSA application — and still not submitted."), builds through the client's frustration quote, pivots to the diagnostic insight ("She didn't have a paperwork problem. She had a strategy problem."), delivers the outcome, and closes with a community question about readers' own first-realization moment.
+
+**Card:** Before/After split — `8 months, still not submitted` / `Commercial pipeline only` → `Application in 60 days` / `Federal pipeline growing` — with headline `STRATEGY BEATS PAPERWORK`.
