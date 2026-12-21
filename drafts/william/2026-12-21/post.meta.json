@@ -1,0 +1,39 @@
+{
+  "post_type": "tips_list",
+  "topic": "sam",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "SAM.gov Alert",
+    "module": "Module 05 · Registration",
+    "headline_html": "Five SAM.gov checks most <span class='accent'>owners miss.</span>",
+    "items": [
+      {
+        "title": "12-month expiration",
+        "sub": "No auto-renewal — a lapsed registration can freeze active contract payments cold."
+      },
+      {
+        "title": "NAICS code gaps",
+        "sub": "Missing codes mean missing solicitations. Worth auditing at least once a year."
+      },
+      {
+        "title": "Stale points of contact",
+        "sub": "COs won't chase a bad email. Wrong contact info costs real opportunities."
+      },
+      {
+        "title": "UEI and legal name match",
+        "sub": "Even a punctuation difference can delay your GSA application by weeks."
+      },
+      {
+        "title": "Ownership and address changes",
+        "sub": "These can trigger a full registration reset most owners don't anticipate."
+      }
+    ],
+    "footer_left": "Discovery Call Checklist",
+    "footer_right": "Every First Call",
+    "image_headline": "FIVE SAM.GOV CHECKS MOST OWNERS MISS",
+    "image_prompt": "Infographic checklist layout. Dark navy background. Bold headline top: 'FIVE SAM.GOV CHECKS MOST OWNERS MISS' with amber caution icon beside it. Left column: illustrated professional man in blazer and slacks standing beside a laptop showing a government registration portal screen, calm and attentive posture. Right column: 5 stacked checklist rows, each with an amber diamond-check icon and a SHORT 2-3 word label — '12-MONTH EXPIRY', 'NAICS GAPS', 'STALE CONTACTS', 'UEI MISMATCH', 'ENTITY RESET'. Forest green left-edge accent bar running full column height. Amber accent on headline last word and on icons. Bottom: dark navy footer bar reading 'Discovery Call Checklist'. Overall color theme: dark navy, forest green accents, amber highlights — Sora typeface. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}

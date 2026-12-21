@@ -1,0 +1,24 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+---
+
+**Post type**: `tips_list` | **Topic**: `sam` | **Hook**: `question` | **Template**: `single-06-checklist` (dark navy)
+
+**Post** (`drafts/william/2026-12-21/post.md`):
+
+Opens with the exact question William hears every discovery call — *"Do I need to maintain my SAM.gov registration after I first sign up?"* — then delivers five self-auditable items via `→` bullets:
+
+1. 12-month expiration (no auto-renewal)
+2. NAICS code gaps (invisible to relevant solicitations)
+3. Stale points of contact (COs move on fast)
+4. UEI / legal name match (punctuation mismatches delay GSA apps)
+5. Ownership / address changes trigger a registration reset
+
+Closing line: William's signature "when did you last actually log in?" beat — the pause that tells him everything. CTA asks for the specific SAM issue that caught readers off guard.
+
+**Decisions**:
+- `sam` chosen as William's priority topic (last used ~12-10, well outside 5-day window; not used by Josh or Jason today)
+- `question` hook differentiates from Josh's `story` hook today; `truth` blocked (used yesterday 12-18)
+- Dark navy card adds contrast after two consecutive cream cards (12-17 + 12-18)
+- No govcon data figure — pure call-observation framing is stronger for this topic
