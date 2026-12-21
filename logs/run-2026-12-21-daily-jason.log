@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-21/`:
+
+**Decisions made:**
+| Field | Choice | Reason |
+|---|---|---|
+| `post_type` | `behind_scenes` | Excluded: `milestone`, `hot_take`, `client_story` (last 3 Jason runs); `tips_list` (William today) |
+| `topic` | `vehicles` | Not in Jason's recent logs; not used by Josh (`gsa_basics`) or William (`sam`) today |
+| `hook_pattern` | `contrarian` | Jason's preferred; `blunt` excluded (12/18), `question` excluded (William today), `myth-bust` excluded (12/16) |
+| `template` | `single-07-story` | Cream bg — last 2 Jason templates were dark navy (`single-04`, `single-01`) |
+| Word count | 157 | Last 3 avg = 187 → cadence rule requires under 180 |
+
+**Post angle:** Jason reveals what he sees on calls every week — buyers asking about the wrong vehicle. The 3-row comparison (GSA MAS / SEWP V / CIO-SP4 + OASIS+) maps to the `single-07-story` rows with vehicle names as the "when" labels. Closing line and CTA invite readers to share their own mis-steps.
