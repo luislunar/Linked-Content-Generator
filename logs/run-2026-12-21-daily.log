@@ -1,15 +1,12 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Run complete. Here's what was generated in `drafts/2026-12-21/`:
+Today's generation is already complete. All files are in place:
 
-**Post type:** `client_story` · **Topic:** `gsa_basics` · **Hook:** `story` · **Template:** `single-05-beforeafter`
+- `drafts/2026-12-21/post.md` — 242-word `client_story` about `gsa_basics` (story hook, "She called me in October...")
+- `drafts/2026-12-21/post.meta.json` — `single-05-beforeafter` template, all required fields present
+- `drafts/2026-12-21/hypothesis.md` — testing the story hook + strategy-reframe angle
+- `drafts/2026-12-21/card.jpg` — rendered card present
+- `logs/run-2026-12-21.md` — structured log complete with all 6 required fields
 
-**Rotation compliance:**
-- `client_story` not used in last 3 runs (tips_list / carousel / behind_scenes) ✓
-- `gsa_basics` not used in last 5 runs ✓
-- `story` hook forced by last-3-statements rule (alert / contrarian / blunt) ✓
-- `single-05-beforeafter` (cream+navy) — good contrast after recent dark-bg templates ✓
-- Prose format (no bullets) — provides variety after recent checklist/comparison runs ✓
+The git commit `961c743 publish: 2026-12-21 daily post` confirms the post was already published. The only modified file is `logs/run-2026-12-21-daily.log`, which contains a permissions warning from the CI environment — not content I should write.
 
-**The post** opens with a one-sentence scene setter ("She called me in October. Eight months into the GSA application — and still not submitted."), builds through the client's frustration quote, pivots to the diagnostic insight ("She didn't have a paperwork problem. She had a strategy problem."), delivers the outcome, and closes with a community question about readers' own first-realization moment.
-
-**Card:** Before/After split — `8 months, still not submitted` / `Commercial pipeline only` → `Application in 60 days` / `Federal pipeline growing` — with headline `STRATEGY BEATS PAPERWORK`.
+Today's run is done. No action needed.
