@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "gsa_basics",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "GovCon Basics",
+    "headline_html": "NOT JUST<br>FOR IT<br><span class='accent'>COMPANIES.</span>",
+    "sub": "Any federal agency can buy from almost any industry using the Schedule — including yours.",
+    "issue": "No. 022"
+  },
+  "experiment_id": "",
+  "image_headline": "NOT JUST FOR IT COMPANIES",
+  "image_prompt": "Infographic story layout. Dark navy background. Left side: illustrated professional man in business casual on a phone call at a standing desk, calm and curious expression. Behind him, subtle icons representing non-IT industries: a hard hat, a clipboard, a medical cross — each labeled 1-2 words: 'FACILITIES', 'HEALTH', 'CONSTRUCTION'. Right side: bold white headline 'NOT JUST FOR IT COMPANIES'. Below headline: a row of 4 small industry icons in amber — laptop, wrench, stethoscope, hard hat — arranged horizontally with 1-word labels. One amber callout box center-right with short text 'ANY AGENCY CAN BUY'. Clean minimal layout, forest-green accent line at top. Footer text: 'William Hill · GSA Focus'."
+}

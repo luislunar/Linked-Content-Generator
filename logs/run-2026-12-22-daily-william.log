@@ -1,0 +1,15 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+All four files are written. Here's the summary:
+
+---
+
+**William Hill — 2026-12-22**
+
+- **post_type:** `hot_take` — not used in William's last 3 days ✓
+- **topic:** `gsa_basics` — highest-weight available priority topic; not in William's last 5 days; not used by Josh (teaming) or Jason (no draft) today ✓
+- **hook_pattern:** `story` — opens with a real call scenario; not consecutive with yesterday's `question` hook; avoids Josh's `truth` hook today ✓
+- **word count:** 169 — under the 180-word ceiling required by last-3-day avg (203.7 > 200) ✓
+- **template:** `single-01-bold` (dark navy) — strong visual contrast from William's last two cards (dark checklist → cream story) ✓
+- **format:** `→` bullets
+
+**Post angle:** A facilities management owner opens a first call with "Isn't that just for IT?" — William uses that moment to walk through what the Schedule actually is, then closes with a specific CTA inviting readers to name *their* first question about industry fit. Two expected comment cohorts: existing holders sharing their initial misconception, and evaluating prospects surfacing their current hesitation.
