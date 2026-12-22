@@ -1,0 +1,9 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-22/`:
+
+**Post type:** `personal_story` — not used in any of the last 5 logged runs  
+**Topic:** `teaming` — untouched for 5+ days  
+**Hook:** `truth` — "Nobody talks enough about…" — fresh rotation after story/alert/contrarian  
+**Template:** `single-07-story` (cream-bg, contrasts with the dark-bg `single-06-checklist` from 12/18)
+
+**The post** follows a 251-word narrative arc: a consulting firm paralyzed by the past-performance catch-22 → teaming agreement with an established prime → first federal award at month 6 → independent pursuit capability at month 18. No bullets — pure prose paragraphs, as required for `personal_story`. Community question asks for a specific blocker (finding the prime, structuring the agreement, or other), which should produce more replies than a generic opinion prompt.

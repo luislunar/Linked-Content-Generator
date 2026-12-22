@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "teaming",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Year Three · Pattern 018",
+    "lead_html": "They had the expertise. <em>Nobody told them teaming was the door.</em>",
+    "rows": [
+      {
+        "when": "Month 01",
+        "what_html": "<strong>Commercial revenue, zero federal history</strong> <span class='light'>— convinced the past-performance catch-22 had no exit</span>"
+      },
+      {
+        "when": "Month 02",
+        "what_html": "<strong>Teaming agreement with established prime</strong> <span class='light'>— brought expertise, borrowed past performance, won real work</span>"
+      },
+      {
+        "when": "Month 18",
+        "what_html": "<strong>Independent pursuit capability</strong> <span class='light'>— enough federal history to stand alone and pursue directly</span>"
+      }
+    ],
+    "closer": "THE PAST PERFORMANCE WALL IS A DOOR.",
+    "image_headline": "THE PAST PERFORMANCE WALL IS A DOOR.",
+    "image_prompt": "Infographic story layout. Left side: illustrated vertical timeline with three milestone nodes labeled 'No History', 'Teaming', 'First Award' connected by an upward path. Right side: illustrated professional in business casual standing confidently in front of an open doorway, light flooding in. Bold headline at top: 'THE PAST PERFORMANCE WALL IS A DOOR.' One highlighted callout box center-right with short phrase: 'Find the prime.' Dark navy accents on headline and callout. Cream background overall. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
