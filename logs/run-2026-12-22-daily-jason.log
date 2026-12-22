@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-22:
+
+**`drafts/jason/2026-12-22/`**
+
+| File | Summary |
+|---|---|
+| `post.md` | 195-word myth-bust on certifications — "5 things your cert doesn't do" — anchored with the VA $5.7B stat, closing with a specific action question |
+| `post.meta.json` | `tips_list` / `single-06-checklist` / `myth-bust` / charcoal + cyan Jason theme |
+| `hypothesis.md` | Tests whether "named objection + negative checklist" improves comment rate vs generic cert posts |
+| `logs/jason/run-2026-12-22.md` | Run logged |
+
+**Rotation checks passed:**
+- Post type (`tips_list`) not used in Jason's last 3 days ✓
+- Topic (`certifications`) not used by Josh (`teaming`) or William (`gsa_basics`) today ✓
+- Hook (`myth-bust`) different from yesterday's (`contrarian`) ✓
+- VA $5.7B data used in post body only — not duplicating any figure another profile used today ✓

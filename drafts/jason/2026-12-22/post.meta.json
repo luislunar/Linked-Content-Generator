@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "certifications",
+  "hook_pattern": "myth-bust",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Cert Reality Check",
+    "module": "Module 05 · Certifications",
+    "headline_html": "Five things your cert <span class='accent'>doesn't</span> do.",
+    "items": [
+      { "title": "Find your buyers", "sub": "No cert maps you to agencies with active set-asides in your NAICS" },
+      { "title": "Market your Schedule", "sub": "Contracting officers won't know you exist unless you tell them" },
+      { "title": "Price you to win", "sub": "Set-aside doesn't eliminate competition — rate still matters" },
+      { "title": "Chase sources sought", "sub": "Pre-RFP positioning is still on you" },
+      { "title": "Build the relationships", "sub": "The short list gets built before the solicitation drops" }
+    ],
+    "footer_left": "What Certs Don't Do",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "FIVE THINGS YOUR CERT DOESN'T DO",
+    "image_prompt": "Dark charcoal checklist infographic. Five horizontal rows, each with a circular red X icon on the left and a short 2-3 word white label to the right: 'FIND BUYERS', 'MARKET YOU', 'PRICE TO WIN', 'CHASE RFIS', 'BUILD RELATIONSHIPS'. Bold white headline at top: 'FIVE THINGS YOUR CERT DOESN'T DO' with a cyan underline accent. Left column: illustrated professional man in business casual standing at a desk, arms crossed, expression matter-of-fact. Right column: five checklist rows stacked vertically against dark charcoal background. Bottom row: dark charcoal banner with one-line callout in cyan: 'THE CERT IS THE TICKET.' Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}
