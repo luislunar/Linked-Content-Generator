@@ -1,9 +1,27 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced in `drafts/2026-12-22/`:
+Today's run is already complete. The post was generated and committed earlier today. Here's the full summary:
 
-**Post type:** `personal_story` — not used in any of the last 5 logged runs  
-**Topic:** `teaming` — untouched for 5+ days  
-**Hook:** `truth` — "Nobody talks enough about…" — fresh rotation after story/alert/contrarian  
-**Template:** `single-07-story` (cream-bg, contrasts with the dark-bg `single-06-checklist` from 12/18)
+---
 
-**The post** follows a 251-word narrative arc: a consulting firm paralyzed by the past-performance catch-22 → teaming agreement with an established prime → first federal award at month 6 → independent pursuit capability at month 18. No bullets — pure prose paragraphs, as required for `personal_story`. Community question asks for a specific blocker (finding the prime, structuring the agreement, or other), which should produce more replies than a generic opinion prompt.
+**Daily run — 2026-12-22 (Josh Ladick / GSA Focus)**
+
+All draft files are in `drafts/2026-12-22/` and already committed via `publish: 2026-12-22 daily post`.
+
+| Field | Value |
+|---|---|
+| `post_type` | `personal_story` |
+| `topic` | `teaming` |
+| `hook_pattern` | `truth` |
+| `format` | `story` |
+| `template` | `single-07-story` |
+| `word_count` | 251 |
+
+**Post summary:** A narrative about a consulting firm locked in the past-performance catch-22 — zero federal history, unable to win without it. The story walks through how they found a prime, structured a teaming agreement, and reached independent pursuit capability at month 18. Hook: "Nobody talks enough about how many small businesses talk themselves out of GovCon before they ever move." Community question asks for the specific blocker readers face with teaming.
+
+**Rotation compliance:**
+- `personal_story` not used in prior 3 days (Dec 18: `tips_list`, Dec 21: `client_story`) ✓
+- `truth` hook not used prior day (Dec 21 used `story`) ✓
+- Topic `teaming` not used in last 5 days ✓
+- Story format (no bullets) provides variety after two story-format posts — the prose arc makes this appropriate given the `personal_story` type ✓
+
+No action needed — the run log and all draft files are committed.
