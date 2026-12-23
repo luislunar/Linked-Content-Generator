@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "teaming",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "Entry Point",
+    "case_num": "Case · 043",
+    "headline_html": "What changes when you <span class='accent'>team right.</span>",
+    "before_items": [
+      "No federal revenue",
+      "No past performance",
+      "Solo path only"
+    ],
+    "after_items": [
+      "Prime's history unlocks bids",
+      "Capability is the leverage",
+      "Year 1 looks possible"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series",
+    "image_headline": "FIND THE RIGHT PARTNER FIRST",
+    "image_prompt": "Split-panel infographic. Left panel dark navy labeled 'BEFORE' in bold white at top-left with a red downward arrow. Three short stacked labels in white: 'NO PAST PERF.' / 'SOLO ONLY' / 'NO FEDERAL REV.' Right panel white/cream labeled 'AFTER' in bold green at top-right with a green upward arrow. Three short labels each with a green checkmark: 'PRIME OPENS DOORS' / 'CAPABILITY WINS' / 'YEAR 1 POSSIBLE'. Center: illustrated professional man in business casual turning from the dark left side toward the bright right side, holding a folder. Bold headline at top: 'FIND THE RIGHT PARTNER FIRST'. Bottom narrow amber stripe with short callout: 'YOUR CAPABILITY IS YOUR LEVERAGE'. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
