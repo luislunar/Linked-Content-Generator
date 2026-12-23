@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "pricing",
+  "hook_pattern": "contrarian",
+  "format": "prose",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Pricing Reality",
+    "headline_html": "TOO LOW<br>IS JUST AS<br><span class='accent'>DANGEROUS.</span>",
+    "sub": "Your GSA rate compared to your Basis of Award tells a story. Make sure it's the right one.",
+    "issue": "No. 029",
+    "image_headline": "TOO LOW IS JUST AS DANGEROUS",
+    "image_prompt": "Contrarian infographic layout. Dark navy background. Bold white headline at top: 'TOO LOW IS JUST AS DANGEROUS'. Left side: illustrated professional man in business casual at a standing desk, holding two price tags — one labeled 'TOO LOW' with a red down arrow, one labeled 'DEFENSIBLE' with a green checkmark. Right side: two callout rows stacked vertically: 'RAISES FLAGS' with a red X icon, 'SIGNALS QUALITY' with a green check icon. Bold amber horizontal divider in center. Bottom: dark navy banner with short callout in amber: 'FAIR RATE. WINNING POSITION.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

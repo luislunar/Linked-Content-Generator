@@ -1,0 +1,23 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's a summary of today's output:
+
+---
+
+**2026-12-23 — Josh Ladick / GSA Focus**
+
+**Type:** `hot_take` | **Topic:** `pricing` | **Hook:** `contrarian` | **Template:** `single-01-bold` (dark navy)
+
+**Post angle:** The counterintuitive pricing trap — most small businesses obsess over whether their GSA rate is *too high*, when the real danger is pricing *too low*. A suspiciously low rate compared to the Basis of Award raises credibility flags with COs during price comparison.
+
+**Cadence rules satisfied:**
+- Not personal_story or client_story (last 3 days)
+- Dark-bg template (last 2 were cream)
+- 155 words (last 3 avg'd >200, so under-180 required)
+- Contrarian hook (not truth or story from prior 2 days)
+- Pricing topic not used in 5+ days
+
+**Files written:**
+- `drafts/2026-12-23/post.md`
+- `drafts/2026-12-23/post.meta.json`
+- `drafts/2026-12-23/hypothesis.md`
+- `logs/run-2026-12-23.md`
