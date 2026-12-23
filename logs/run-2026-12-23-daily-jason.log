@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-23/`:
+
+**post_type:** `personal_story` | **topic:** `pipeline` | **hook_pattern:** `story` | **template:** `single-07-story`
+
+**Why these choices:**
+- Last 3 Jason hooks were all statements (contrarian, myth-bust, blunt) → cadence rule forced a question or story hook today
+- `pipeline` avoids all collision: not used by Josh (pricing) or William (teaming) today, and not in Jason's last 5 days
+- `personal_story` avoids Jason's last 3 types (`behind_scenes`, `tips_list`, `milestone`) and isn't used by any profile today
+- 270 words adds length variety after three posts averaging ~170 words
+
+**The post** leads with a sales-call scene — three companies, all with active Schedules, none with a pipeline — then breaks down the four actions that separate GSA holders who win from those who wait. The closer and community question are both sharp and specific to Jason's sales-rep voice.

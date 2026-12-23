@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "pipeline",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Sales Pattern",
+    "year_client": "The Pipeline Gap · Every Week",
+    "lead_html": "They had the Schedule for 14 months. <em>No one had built the pipeline.</em>",
+    "rows": [
+      {
+        "when": "Sources sought",
+        "what_html": "<strong>Respond to every notice in your NAICS</strong> <span class='light'>— not just the ones that look like a perfect fit</span>"
+      },
+      {
+        "when": "Industry days",
+        "what_html": "<strong>Show up before the solicitation drops</strong> <span class='light'>— the short list builds in that quiet window</span>"
+      },
+      {
+        "when": "Recompete tracking",
+        "what_html": "<strong>Find expiring contracts 18 months out</strong> <span class='light'>— the best pipeline is work already running</span>"
+      }
+    ],
+    "closer": "THE SCHEDULE IS ACCESS. PIPELINE IS THE JOB.",
+    "image_headline": "THE SCHEDULE IS ACCESS. PIPELINE IS THE JOB.",
+    "image_prompt": "Infographic story layout. Dark charcoal background. Bold white headline at top: 'THE SCHEDULE IS ACCESS. PIPELINE IS THE JOB.' with 'PIPELINE IS THE JOB' in cyan. Left side: illustrated professional man in business casual standing at a whiteboard, pointing to a simple three-step chart, analytical expression. Right side: vertical three-node timeline path in cyan — short white caps labels beside each node: 'SOURCES SOUGHT', 'INDUSTRY DAYS', 'RECOMPETES'. Thin cyan lines connecting nodes upward. One highlighted callout box in cyan outline at bottom center: 'BUILD THE PIPELINE'. Clean minimal layout, Space Grotesk typeface, charcoal background with cyan accents throughout. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}
