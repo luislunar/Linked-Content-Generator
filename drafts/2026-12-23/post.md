@@ -1,15 +1,13 @@
-The question small businesses ask about their GSA price: "Is it too high?"
+"You need a certification to win federal contracts."
 
-The question they should be asking: "Is it too low?"
+I hear this weekly. It's not true.
 
-I've seen this play out more times than I'd like. A small business earns their Schedule, a contracting officer runs a price comparison — and they lose. Not because they were overpriced. Because their rate looked suspiciously low.
+A GSA Schedule gets you in front of 70,000+ federal buyers without 8(a), WOSB, or SDVOSB status. Certifications multiply access — they don't create it.
 
-Here's what's happening: your GSA rate gets compared to your Basis of Award — the commercial price you cited during your application. When there's a dramatic gap between the two, COs notice. It raises questions about pricing consistency and credibility. Neither is a conversation you want mid-procurement.
+Get the Schedule. Get moving. Add certifications when the timing makes strategic sense for your business.
 
-GSA pricing isn't a race to zero. It's a framework. A defensible rate protects your margins today and leaves room for modifications for years to come.
+Don't let the wrong starting line slow you down.
 
-Price it like you mean it.
+What certification do you think you need first — and what made it feel like a prerequisite?
 
-What's the biggest pricing mistake you've seen a small business make on their GSA Schedule?
-
-#govcon #gsaschedule #federalpricing #smallbusiness
+#govcon #gsaschedule #certifications #smallbusiness

@@ -1,23 +1,12 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's a summary of today's output:
+Done. Here's what was generated for 2026-12-23:
 
----
+**Post type:** `inspiration` — chosen because the last 3 posts averaged 228 words (rule: must be under 180 today), and hot_take/personal_story/client_story were blocked from the rotation.
 
-**2026-12-23 — Josh Ladick / GSA Focus**
+**Topic:** `certifications` — not used in the last 5 days; timely for year-end when small businesses are evaluating their GovCon strategy for the new year.
 
-**Type:** `hot_take` | **Topic:** `pricing` | **Hook:** `contrarian` | **Template:** `single-01-bold` (dark navy)
+**Hook:** `myth-bust` — avoids the last 3 days' patterns (contrarian, truth, story). Opens with the myth in quotes, corrects it immediately.
 
-**Post angle:** The counterintuitive pricing trap — most small businesses obsess over whether their GSA rate is *too high*, when the real danger is pricing *too low*. A suspiciously low rate compared to the Basis of Award raises credibility flags with COs during price comparison.
+**Key idea:** Certifications (8(a), WOSB, SDVOSB) are multipliers, not prerequisites. The GSA Schedule is the first vehicle — it opens access to 70,000+ federal buyers with no cert required. Get the Schedule first, add certs strategically.
 
-**Cadence rules satisfied:**
-- Not personal_story or client_story (last 3 days)
-- Dark-bg template (last 2 were cream)
-- 155 words (last 3 avg'd >200, so under-180 required)
-- Contrarian hook (not truth or story from prior 2 days)
-- Pricing topic not used in 5+ days
-
-**Files written:**
-- `drafts/2026-12-23/post.md`
-- `drafts/2026-12-23/post.meta.json`
-- `drafts/2026-12-23/hypothesis.md`
-- `logs/run-2026-12-23.md`
+**Template:** `single-03-quote` (cream + serif) — first-choice for `inspiration`; also provides color contrast relief after the dark navy `single-01-bold` used yesterday.

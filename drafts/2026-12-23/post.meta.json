@@ -1,16 +1,17 @@
 {
-  "post_type": "hot_take",
-  "topic": "pricing",
-  "hook_pattern": "contrarian",
+  "post_type": "inspiration",
+  "topic": "certifications",
+  "hook_pattern": "myth-bust",
   "format": "prose",
-  "template": "single-01-bold",
+  "template": "single-03-quote",
   "template_data": {
-    "tag": "Pricing Reality",
-    "headline_html": "TOO LOW<br>IS JUST AS<br><span class='accent'>DANGEROUS.</span>",
-    "sub": "Your GSA rate compared to your Basis of Award tells a story. Make sure it's the right one.",
-    "issue": "No. 029",
-    "image_headline": "TOO LOW IS JUST AS DANGEROUS",
-    "image_prompt": "Contrarian infographic layout. Dark navy background. Bold white headline at top: 'TOO LOW IS JUST AS DANGEROUS'. Left side: illustrated professional man in business casual at a standing desk, holding two price tags — one labeled 'TOO LOW' with a red down arrow, one labeled 'DEFENSIBLE' with a green checkmark. Right side: two callout rows stacked vertically: 'RAISES FLAGS' with a red X icon, 'SIGNALS QUALITY' with a green check icon. Bold amber horizontal divider in center. Bottom: dark navy banner with short callout in amber: 'FAIR RATE. WINNING POSITION.' Footer text: 'Josh Ladick · GSA Focus'."
+    "section_label": "Field Note",
+    "index": "No. 030 · Certifications",
+    "quote_html": "Certifications multiply access — <em>the Schedule creates it.</em>",
+    "footer_left": "One Hard Truth",
+    "footer_right": "Weekly Field Notes",
+    "image_headline": "CERT MULTIPLIES. SCHEDULE CREATES.",
+    "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'THE MYTH' with red X icon, two short myth labels: 'CERT FIRST', 'NO ACCESS'. Right panel white/cream, bold label 'THE REALITY' with green checkmarks, two short reality labels: 'SCHEDULE OPENS', 'CERT AMPLIFIES'. Center: illustrated professional man in business suit walking from dark side to light side. Bold headline at top: 'CERT MULTIPLIES. SCHEDULE CREATES.' Footer text: 'Josh Ladick · GSA Focus'."
   },
   "experiment_id": null
 }
