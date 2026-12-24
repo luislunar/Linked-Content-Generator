@@ -1,0 +1,30 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "pipeline",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Month 18 · Client 024",
+    "lead_html": "Eighteen months on the Schedule. <em>Zero federal contracts.</em>",
+    "rows": [
+      {
+        "when": "The call",
+        "what_html": "<strong>\"Am I missing something?\"</strong> <span class='light'>— the question behind the question is always pipeline</span>"
+      },
+      {
+        "when": "The gap",
+        "what_html": "<strong>Waiting on RFQs</strong> <span class='light'>— watching the inbox instead of building before the opportunity posts</span>"
+      },
+      {
+        "when": "The shift",
+        "what_html": "<strong>Sources sought. Recompetes. Agency intros.</strong> <span class='light'>— pipeline built months before the solicitation drops</span>"
+      }
+    ],
+    "closer": "THE SCHEDULE GETS YOU IN. PIPELINE KEEPS YOU THERE.",
+    "image_headline": "SCHEDULE ACTIVE. PIPELINE EMPTY.",
+    "image_prompt": "Infographic story layout. Cream off-white background. Bold dark navy headline at top: 'SCHEDULE ACTIVE. PIPELINE EMPTY.' Left side: illustrated professional man in business casual on a phone call, notebook open, looking thoughtful. Right side: illustrated vertical timeline with 3 milestone icons labeled 'THE CALL' / 'THE GAP' / 'THE SHIFT' — each with a 2-3 word dark navy caption. One highlighted callout box in amber accent color: 'BUILD BEFORE IT POSTS'. Bottom: dark navy pull-quote strip reading 'The Schedule gets you in. Pipeline keeps you there.' Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
