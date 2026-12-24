@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's a summary of today's Jason draft:
+
+**`drafts/jason/2026-12-24/`**
+
+| Field | Value |
+|---|---|
+| post_type | `milestone` |
+| topic | `myths` |
+| hook_pattern | `blunt` |
+| template | `single-04-stat` |
+| word count | ~152 (under 180 — cadence rule met) |
+
+**Rotation checks passed:**
+- `milestone` not used in Jason's last 3 days (`personal_story`, `tips_list`, `behind_scenes`) ✓
+- `myths` not used by Josh (`certifications`) or William (`pipeline`) today ✓
+- `blunt` hook differs from yesterday's `story` ✓
+- Q3 2026 data ($32.5B) not used by any other profile today ✓
+- `single-04-stat` is dark navy — fits color contrast rotation ✓
+
+**The angle:** Jason kills the "GovCon is for IT/big companies" objection with the Q3 2026 small-business spending breakdown ($6B construction, $3.9B R&D, $3.7B engineering, $2.5B consulting). CTA asks readers to name their industry — low friction, high specificity, designed to pull comments.

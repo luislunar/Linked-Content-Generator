@@ -1,0 +1,19 @@
+{
+  "post_type": "milestone",
+  "topic": "myths",
+  "hook_pattern": "blunt",
+  "format": "bullets",
+  "template": "single-04-stat",
+  "template_data": {
+    "section_label": "Federal Market",
+    "snapshot": "Q3 2026 · Small Business",
+    "label_above": "Federal awards to small businesses, Q3 2026",
+    "big_number_html": "$<span class='accent'>32.5B</span>",
+    "context_html": "In <strong>one quarter</strong> — construction, engineering, R&D, consulting. Not just IT.",
+    "source": "Source · USAspending.gov",
+    "by_line": "By the Numbers"
+  },
+  "experiment_id": "",
+  "image_headline": "SMALL BUSINESSES PULLED $32.5B",
+  "image_prompt": "Bold stat infographic layout. Dark navy background. Top short label 'FEDERAL MARKET' in small caps. Centered oversized number '$32.5B' in white with cian accent glow. Below the number: short context label 'ONE QUARTER · SMALL BUSINESSES'. Left column: four short stacked industry labels with right-arrow icons — 'CONSTRUCTION $6B', 'R&D $3.9B', 'ENGINEERING $3.7B', 'CONSULTING $2.5B'. Right side: illustrated professional in dark blazer reviewing upward-trending bar chart on a tablet, confident stance. Bottom dark banner callout: 'THE MARKET IS REAL'. Footer text: 'Jason · GSA Focus'."
+}
