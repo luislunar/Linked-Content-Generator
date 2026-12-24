@@ -1,0 +1,18 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's the summary for today's Josh run:
+
+**Post type:** `inspiration` — chosen because the last 3 days used `hot_take`, `personal_story`, `client_story`, and the word-count rule required under 180 words.
+
+**Topic:** `certifications` — the last 5 days covered `pricing`, `teaming`, `gsa_basics`, `sam`, `myths`, leaving certifications, vehicles, compliance, and pipeline available.
+
+**Hook / format:** `blunt` opener in prose — `contrarian` was yesterday so it was blocked; `story` was two days ago; `blunt` fits the certification truth well and hasn't appeared recently.
+
+**Template:** `single-03-quote` (cream + serif) — contrasts with yesterday's dark `single-01-bold`.
+
+**Core insight:** "Getting certified is not the same as getting paid" — positions certifications as an access tool, not a revenue guarantee, which is both compliant with editorial rules and genuinely surprising to the ICP who expects the work to come automatically.
+
+Files written:
+- `drafts/2026-12-24/post.md` (115 words)
+- `drafts/2026-12-24/post.meta.json`
+- `drafts/2026-12-24/hypothesis.md`
+- `logs/run-2026-12-24.md`

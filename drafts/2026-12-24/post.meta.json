@@ -1,0 +1,17 @@
+{
+  "post_type": "inspiration",
+  "topic": "certifications",
+  "hook_pattern": "blunt",
+  "format": "prose",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Field Note",
+    "index": "No. 041 · Certifications",
+    "quote_html": "The certification opens the door.<br><em>You still have to walk through it.</em>",
+    "footer_left": "One Hard Truth",
+    "footer_right": "Weekly Field Notes",
+    "image_headline": "CERTIFIED DOESN'T MEAN PAID",
+    "image_prompt": "Infographic story layout. Cream off-white background. Bold dark navy headline at top: 'CERTIFIED DOESN'T MEAN PAID'. Center: illustrated professional woman in blazer standing at an open doorway, one foot stepping through, hand resting on the door frame, confident expression. Left of the door: dark navy badge icon labeled 'CERTIFIED'. Right of the door: bright open space with label 'OPPORTUNITY' and a forward arrow. Three short labels stacked below in a column — 'SOURCES SOUGHT' / 'AGENCY TIES' / 'RIGHT VEHICLES' — each with a small right-facing arrow icon. Bottom serif pull-quote in navy: 'The door opens. Walk through it.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
