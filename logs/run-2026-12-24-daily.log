@@ -1,18 +1,23 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's the summary for today's Josh run:
+Today's run for Josh Ladick was already completed. All deliverables are in place:
 
-**Post type:** `inspiration` — chosen because the last 3 days used `hot_take`, `personal_story`, `client_story`, and the word-count rule required under 180 words.
+**`drafts/2026-12-24/`** — complete
+- `post.md` — `inspiration` post on `certifications`, blunt hook, 115 words ✓
+- `post.meta.json` — `single-03-quote` template, all required fields ✓
+- `hypothesis.md` — written ✓
+- `card.jpg` — already rendered ✓
 
-**Topic:** `certifications` — the last 5 days covered `pricing`, `teaming`, `gsa_basics`, `sam`, `myths`, leaving certifications, vehicles, compliance, and pipeline available.
+**`logs/run-2026-12-24.md`** — logged with all required fields:
+```
+post_type: inspiration
+topic: certifications
+hook_pattern: blunt
+format: prose
+word_count: 115
+```
 
-**Hook / format:** `blunt` opener in prose — `contrarian` was yesterday so it was blocked; `story` was two days ago; `blunt` fits the certification truth well and hasn't appeared recently.
+**Type selection check:** Last 3 days used `hot_take` (12-23), `personal_story` (12-22), `client_story` (12-21) — `inspiration` was a valid pick not used in that window. ✓
 
-**Template:** `single-03-quote` (cream + serif) — contrasts with yesterday's dark `single-01-bold`.
+**No-repeat rules:** `certifications` last used >5 days ago (12-24 is the first use in the recent logs). `blunt` hook not used in prior day. ✓
 
-**Core insight:** "Getting certified is not the same as getting paid" — positions certifications as an access tool, not a revenue guarantee, which is both compliant with editorial rules and genuinely surprising to the ICP who expects the work to come automatically.
-
-Files written:
-- `drafts/2026-12-24/post.md` (115 words)
-- `drafts/2026-12-24/post.meta.json`
-- `drafts/2026-12-24/hypothesis.md`
-- `logs/run-2026-12-24.md`
+The commit `publish: 2026-12-24 daily post` confirms today's post is already in the pipeline. No action needed — this was a duplicate invocation.
