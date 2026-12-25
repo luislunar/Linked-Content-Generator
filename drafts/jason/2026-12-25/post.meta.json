@@ -1,0 +1,17 @@
+{
+  "post_type": "hot_take",
+  "topic": "pricing",
+  "hook_pattern": "contrarian",
+  "format": "comparison",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Pricing Reality",
+    "index": "No. 031 · Pricing",
+    "quote_html": "Public pricing isn't your enemy. <em>Bad pricing is.</em>",
+    "footer_left": "Hard Pricing Truth",
+    "footer_right": "Field Notes · Jason",
+    "image_headline": "BAD PRICING IS YOUR REAL ENEMY",
+    "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'THE FEAR' with red X icon. Three short myth labels (2-3 words each): 'PUBLIC RATES', 'EXPOSED PRICING', 'COMPETITION SEES'. Right panel white/light, bold label 'THE REAL RISK' with amber warning icon. Three short reality labels (2-3 words each): 'LOCKED IN LOW', 'ZERO MARGIN', 'NO EXIT'. Center: illustrated professional in business casual standing between the panels, arms crossed, looking analytical. Bold headline top: 'BAD PRICING IS YOUR REAL ENEMY'. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}

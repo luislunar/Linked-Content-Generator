@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-25:
+
+---
+
+**Post type:** `hot_take` | **Topic:** `pricing` | **Hook:** `contrarian`
+
+The post opens by flipping the common fear (public GSA price lists) on its head — the real danger is underpricing to win, not exposure. Three bullets spell out the locked-in consequences (no renegotiation, no margin recovery), and the closing line delivers the punchline: *"Public pricing isn't your enemy. Bad pricing is."*
+
+**Rotation checks passed:**
+- No type repeats from Jason's last 3 days (`tips_list`, `personal_story`, `milestone`)
+- Topic `pricing` not used by Josh (`pipeline`) or William (`certifications`) today
+- Hook `contrarian` not used by Jason yesterday (`blunt`) or today's other posts
+- Word count: 141 — under the 180 ceiling required after averaging 206 over the last 3 days
+- Template `single-03-quote` (cream) contrasts yesterday's dark `single-04-stat` card
+
+**Files written:**
+- `drafts/jason/2026-12-25/post.md`
+- `drafts/jason/2026-12-25/post.meta.json`
+- `drafts/jason/2026-12-25/hypothesis.md`
+- `logs/jason/run-2026-12-25.md`
