@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "pipeline",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pipeline Moves",
+    "module": "Module 05 · Year-End",
+    "headline_html": "Five moves before <span class='accent'>January hits.</span>",
+    "items": [
+      { "title": "Review Q3–Q4 agency awards", "sub": "USASpending.gov — who spent and what recompetes in 2027" },
+      { "title": "Search Sources Sought now", "sub": "Pre-solicitation signals on SAM.gov before formal posting" },
+      { "title": "Map your top 3 agencies", "sub": "Find the small business liaison. Email in January, not June." },
+      { "title": "Check SAM.gov expiration", "sub": "A lapsed registration locks you out. Renewals take time." },
+      { "title": "Connect with prime contractors", "sub": "Best teaming starts before the opportunity is posted." }
+    ],
+    "footer_left": "Year-End Checklist",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "5 PIPELINE MOVES BEFORE JANUARY",
+    "image_prompt": "Infographic checklist layout. Bold headline top: '5 PIPELINE MOVES BEFORE JANUARY' with calendar icon. Left side: illustrated professional in business casual reviewing a laptop with a federal agency seal on screen. Right side: 5 checklist rows, each with a green checkmark and a 2-3 word label: 'AWARD REVIEW', 'SOURCES SOUGHT', 'AGENCY MAP', 'SAM CHECK', 'PRIME CONNECT'. Bottom: dark navy banner with short callout 'START NOW'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
