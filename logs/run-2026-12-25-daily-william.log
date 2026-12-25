@@ -1,0 +1,23 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William Hill today:
+
+---
+
+**2026-12-25 · William Hill · `drafts/william/2026-12-25/`**
+
+| Field | Value |
+|---|---|
+| `post_type` | milestone |
+| `topic` | certifications |
+| `hook_pattern` | truth |
+| `format` | bullets (→) |
+| `template` | single-01-bold (dark navy) |
+| `word_count` | ~198 |
+
+**Key decisions:**
+- **Post type:** milestone — only available options were inspiration, carousel, personal_story, milestone (behind_scenes/client_story/hot_take blocked from last 3 days; tips_list avoided since Josh uses it today)
+- **Topic:** certifications — all four William priority topics are blocked (pipeline ×2: William yesterday + Josh today; teaming, gsa_basics, sam from prior William days); certifications last used 12-17, well outside the 5-day window
+- **Hook:** truth — story is blocked (consecutive from 12-24); truth differentiates from Josh's question hook today
+- **Template:** single-01-bold (dark navy) — forced by color constraint; last two William templates were both cream (single-07-story and single-05-beforeafter)
+
+**Post angle:** William's call-observation framing — the businesses that treated cert and Schedule as parallel (not sequential) tracks are heading into January with structurally different pipeline access than those who waited. CTA targets two comment cohorts: certified holders sharing what opened up, and prospects who didn't know the conversations belong together.

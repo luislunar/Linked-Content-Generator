@@ -1,0 +1,16 @@
+{
+  "post_type": "milestone",
+  "topic": "certifications",
+  "hook_pattern": "truth",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Cert Milestone",
+    "headline_html": "WHAT YOUR<br>CERT<br><span class='accent'>ACTUALLY UNLOCKS</span>",
+    "sub": "Move on certifications and open doors that full-and-open competition locks shut.",
+    "issue": "No. 029 · Certifications",
+    "image_headline": "WHAT YOUR CERT ACTUALLY UNLOCKS",
+    "image_prompt": "Infographic milestone layout. Dark navy background. Bold headline top: 'WHAT YOUR CERT ACTUALLY UNLOCKS' with a small certification badge icon. Left side: illustrated professional in business casual holding a key, standing next to a door with a federal agency seal. Right side: 4 short label rows with amber checkmark icons — 'SET-ASIDE ACCESS', 'SOLE-SOURCE PATH', 'TEAMING LEVERAGE', 'AGENCY PRIORITY'. Thin amber divider line down the center. Bottom callout box in forest green: 'CERT + SCHEDULE: ONE CONVERSATION'. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
