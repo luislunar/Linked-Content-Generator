@@ -1,0 +1,16 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for 2026-12-26:
+
+**Post type:** `behind_scenes` — not used in last 3 days (tips_list / inspiration / hot_take).  
+**Topic:** `compliance` — fresh (last used >5 days ago).  
+**Hook:** `alert` — not used in last 2 days (question / blunt).  
+**Template:** `single-07-story` (cream bg) — correct for behind_scenes, breaks the dark-navy streak.  
+**Word count:** ~162 — within the 100–200 range.
+
+**Post angle:** Year-end compliance sweep — reveals the internal 3-step process (SAM.gov expiration check, mass mod review, 90-day flag list) with specific, credible details (3 clients didn't know their SAM was expiring; 2 had unaccepted mass mods). Timed perfectly for December 26 when GSA holders should be checking January expiration dates.
+
+**Files written:**
+- `drafts/2026-12-26/post.md`
+- `drafts/2026-12-26/post.meta.json`
+- `drafts/2026-12-26/hypothesis.md`
+- `logs/run-2026-12-26.md`

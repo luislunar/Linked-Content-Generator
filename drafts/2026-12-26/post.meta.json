@@ -1,0 +1,30 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "compliance",
+  "hook_pattern": "alert",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "December · Year-End Sweep",
+    "lead_html": "What we look for in every client's GSA portfolio before December 31.",
+    "rows": [
+      {
+        "when": "Step 01",
+        "what_html": "<strong>SAM.gov expiration check</strong> <span class='light'>— lapsed = frozen payments on live awards</span>"
+      },
+      {
+        "when": "Step 02",
+        "what_html": "<strong>Mass mod review</strong> <span class='light'>— unaccepted mods put the contract out of compliance</span>"
+      },
+      {
+        "when": "Step 03",
+        "what_html": "<strong>90-day flag list</strong> <span class='light'>— anything expiring soon lands in a shared tracker</span>"
+      }
+    ],
+    "closer": "THE SCHEDULE ISN'T FIRE-AND-FORGET.",
+    "image_headline": "THE SCHEDULE ISN'T FIRE-AND-FORGET",
+    "image_prompt": "Infographic story layout. Left side: illustrated professional in blazer reviewing a laptop screen. Center: vertical timeline with 3 steps, labeled 'SAM CHECK', 'MASS MODS', '90-DAY FLAG' — each 2-word label only. Right: dark navy alert banner with bold label 'LAPSED = FROZEN'. Bold headline top: 'THE SCHEDULE ISN'T FIRE-AND-FORGET'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
