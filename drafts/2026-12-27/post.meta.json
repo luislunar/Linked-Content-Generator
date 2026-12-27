@@ -1,0 +1,21 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "compliance",
+  "hook_pattern": "alert",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Audit Process",
+    "year_client": "Maintenance · Pattern 018",
+    "lead_html": "Opening eMod before anything else — here's why.",
+    "rows": [
+      { "when": "Step 01", "what_html": "<strong>Pull the mod log</strong> <span class='light'>— 12 months of mass mod acceptances</span>" },
+      { "when": "Step 02", "what_html": "<strong>Flag blind acceptances</strong> <span class='light'>— the ones clicked without reading</span>" },
+      { "when": "Step 03", "what_html": "<strong>Cross-check TAA clauses</strong> <span class='light'>— where most compliance gaps appear</span>" }
+    ],
+    "closer": "THE MOD LOG TELLS YOU EVERYTHING."
+  },
+  "image_headline": "THE MOD LOG IS YOUR HEALTH CHECK",
+  "image_prompt": "Infographic story layout. Left side: illustrated professional man in business casual seated at laptop showing a compliance dashboard labeled 'EMOD LOG.' Right side: 3-step vertical timeline with milestone icons labeled 'PULL LOG,' 'FLAG GAPS,' 'CROSS-CHECK.' Bold headline top: 'THE MOD LOG IS YOUR HEALTH CHECK.' Coral callout box with 2-word label 'TAA CLAUSE.' Dark navy footer. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}

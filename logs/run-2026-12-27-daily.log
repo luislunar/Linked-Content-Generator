@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for 2026-12-27:
+
+**Type:** `behind_scenes` — not used in the last 3 days (or visibly recent)  
+**Topic:** `compliance` — fresh (last 5 days covered pipeline, certifications, pricing, teaming, gsa_basics)  
+**Hook:** `alert` — not used recently; opens with the specific tool name (eMod modification log) rather than a general warning  
+**Format:** prose/story, no bullets — contrasts with the last two posts (checklist, prose-inspiration)  
+**Template:** `single-07-story` (cream background) — good feed contrast after the last dark template  
+**Word count:** 183 — within the 100–200 behind_scenes range
+
+**Core idea:** Josh walks through his first move on every compliance audit — pulling the eMod modification log. The post names a specific pattern (clients blindly accepting mass mods) and a specific compliance gap (Trade Agreements Act clause changes) to drive recognition and comments from readers who've been there.
+
+Files written:
+- `drafts/2026-12-27/post.md`
+- `drafts/2026-12-27/post.meta.json`
+- `drafts/2026-12-27/hypothesis.md`
+- `logs/run-2026-12-27.md`
