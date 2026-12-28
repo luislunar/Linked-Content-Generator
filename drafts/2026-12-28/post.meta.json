@@ -1,0 +1,19 @@
+{
+  "post_type": "milestone",
+  "topic": "gsa_basics",
+  "hook_pattern": "story",
+  "format": "prose",
+  "template": "single-04-stat",
+  "template_data": {
+    "section_label": "Federal Market",
+    "snapshot": "Snapshot · Q3 2026",
+    "label_above": "DoD awards to small businesses, Q3 2026",
+    "big_number_html": "$<span class='accent'>38.7B</span>",
+    "context_html": "In a single quarter. Top-8 industries added <strong>$36.1B more</strong> — IT, construction, engineering, consulting. The market was never the problem.",
+    "source": "Source · USAspending.gov",
+    "by_line": "By the Numbers",
+    "image_headline": "THE MARKET WAS NEVER THE PROBLEM.",
+    "image_prompt": "Infographic stat layout. Dark navy background. Bold headline top: 'THE MARKET WAS NEVER THE PROBLEM.' in large white type. Center: illustrated professional in blazer standing beside a large glowing accent figure '$38.7B'. Three short 2-word callout labels nearby: 'DoD Only', 'Q3 2026', 'Small Biz'. Ascending bar chart element in background, bars labeled with 1-word industry names: 'IT', 'Construction', 'Engineering'. Bottom dark navy banner with short callout: 'BARRIER: THE PAPERWORK'. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}

@@ -1,0 +1,15 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Run complete. Here's what was produced in `drafts/2026-12-28/`:
+
+**Post type:** `milestone` — year-end reflection, fits December 28 perfectly  
+**Topic:** `gsa_basics` (last used Dec 21 — clear)  
+**Hook:** `story` — opens with 18 years of personal experience before pivoting to data  
+**Template:** `single-04-stat` (dark navy) — anchored on the DoD $38.7B stat from today's govcon-data digest  
+**Format:** `prose` — three paragraphs, no bullets per milestone structure
+
+**Rotation compliance:**
+- No repeat of last 3 types (tips_list / inspiration / hot_take) ✓
+- Hook not repeated from last 3 days (question / blunt / contrarian) ✓
+- Topic not used in last 5 days ✓
+- Length (155 words) within milestone range (150–250) ✓
+- Stat credited to USAspending.gov; no other profile used this figure today ✓
