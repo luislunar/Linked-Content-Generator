@@ -1,19 +1,19 @@
 {
-  "post_type": "milestone",
-  "topic": "gsa_basics",
-  "hook_pattern": "story",
-  "format": "prose",
-  "template": "single-04-stat",
+  "post_type": "client_story",
+  "topic": "teaming",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-05-beforeafter",
   "template_data": {
-    "section_label": "Federal Market",
-    "snapshot": "Snapshot · Q3 2026",
-    "label_above": "DoD awards to small businesses, Q3 2026",
-    "big_number_html": "$<span class='accent'>38.7B</span>",
-    "context_html": "In a single quarter. Top-8 industries added <strong>$36.1B more</strong> — IT, construction, engineering, consulting. The market was never the problem.",
-    "source": "Source · USAspending.gov",
-    "by_line": "By the Numbers",
-    "image_headline": "THE MARKET WAS NEVER THE PROBLEM.",
-    "image_prompt": "Infographic stat layout. Dark navy background. Bold headline top: 'THE MARKET WAS NEVER THE PROBLEM.' in large white type. Center: illustrated professional in blazer standing beside a large glowing accent figure '$38.7B'. Three short 2-word callout labels nearby: 'DoD Only', 'Q3 2026', 'Small Biz'. Ascending bar chart element in background, bars labeled with 1-word industry names: 'IT', 'Construction', 'Engineering'. Bottom dark navy banner with short callout: 'BARRIER: THE PAPERWORK'. Footer text: 'Josh Ladick · GSA Focus'."
+    "section_label": "14-Month Pivot",
+    "case_num": "Case · 031",
+    "headline_html": "No federal history. <span class='accent'>Still won.</span>",
+    "before_items": ["Zero federal past performance", "Catch-22 blocking every bid", "Commercial revenue only"],
+    "after_items": ["Teaming award at month 14", "DoD past performance built", "Federal pipeline now active"],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series",
+    "image_headline": "NO HISTORY. STILL WON.",
+    "image_prompt": "Before/after split infographic. Left panel dark navy, bold label 'BEFORE' with red minus icon. Three short 3-word labels: 'No Past Perf', 'Catch-22 Blocked', 'Commercial Only'. Right panel cream/white, bold label 'AFTER' with green checkmarks. Three short 3-word labels: 'Teaming Award', 'DoD History', 'Pipeline Active'. Center: illustrated professional in business attire stepping from dark to light. Bold headline top: 'NO HISTORY. STILL WON.' Footer text: 'Josh Ladick · GSA Focus'."
   },
   "experiment_id": null
 }
