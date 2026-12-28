@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-28/`:
+
+**Rotation choices:**
+| Dimension | Choice | Why |
+|---|---|---|
+| `post_type` | `client_story` | Avoids Jason's last 3 (hot_take, milestone, personal_story) and today's others (milestone, tips_list) |
+| `topic` | `vehicles` | Jason's high-priority comparative angle; 7 days since last used; not taken by Josh or William today |
+| `hook_pattern` | `myth-bust` | Jason's preferred; avoids last 3 (contrarian, blunt, story) and today's others (story, question) |
+| `template` | `single-05-beforeafter` (cream) | Satisfies color-contrast rule — last 2 Jason templates were both dark-bg |
+| `format` | `comparison` | Natural fit for vehicle breakdown |
+
+**Post summary:** Busts the myth that IT small businesses need SEWP V. Walks through a real client call — $5M IT company with 3 simultaneous vehicle applications — showing why SEWP V (requires invitation) and CIO-SP4 (intense competition) were wrong for their situation. Closing: paused two, focused on GSA MAS → Schedule approved month 11, first task order month 14. Community question asks readers which vehicle they're on and whether their BD capacity actually matches the workload.

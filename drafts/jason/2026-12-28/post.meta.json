@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "vehicles",
+  "hook_pattern": "myth-bust",
+  "format": "comparison",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "Vehicle Selection",
+    "case_num": "Case · 031",
+    "headline_html": "Three applications. <span class='accent'>One</span> that worked.",
+    "before_items": [
+      "3 vehicle apps, 0 federal history",
+      "SEWP V: no agency invite",
+      "Team capacity: 1 part-time"
+    ],
+    "after_items": [
+      "1 vehicle, full focus",
+      "Schedule approved, mo. 11",
+      "First award at month 14"
+    ],
+    "footer_left": "One Real Pivot",
+    "footer_right": "Field Case Series"
+  },
+  "experiment_id": "",
+  "image_headline": "STOP CHASING THREE VEHICLES",
+  "image_prompt": "Split-panel infographic, cream background with dark navy accents. Left panel labeled 'THE SPREAD' — three icons representing different contract vehicles with scattered arrows pointing in three directions, short labels only: 'SEWP V', 'CIO-SP4', 'GSA MAS'. Center: illustrated professional in blazer, arms outstretched trying to reach all three paths, looking overwhelmed. Right panel dark navy labeled 'THE FOCUS' — single bold arrow pointing forward, one large shield icon, label 'GSA MAS'. Bold ALL CAPS headline at top: 'STOP CHASING THREE VEHICLES'. Bottom dark navy banner. Footer text: 'Jason · GSA Focus'."
+}
