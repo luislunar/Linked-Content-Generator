@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Today's William Hill post is written and logged. Here's what was produced in `drafts/william/2026-12-28/`:
+
+**post_type:** `tips_list` **|** **topic:** `pricing` **|** **hook:** `question` **|** **template:** `single-02-numbered` (cream)
+
+**Post summary:** Opens with the Basis of Award question — the most common first-call knowledge gap William encounters — then delivers 4 concrete pricing mistakes in `→` bullet format: Basis of Award exposure, pricing too high, pricing too low, ancillaries buried in base rate. Closes with the reframe that upfront negotiation is the only real leverage point, then a specific CTA question about what pricing question prospects wish they'd had answered.
+
+**Rotation rationale:**
+- Topic `pricing` not used by William in 5+ days, not used by Josh or Jason today
+- Hook `question` not consecutive (last: truth on 12-25)
+- Template cream background contrasts Josh's dark navy today and William's dark navy on 12-25
+- No govcon data figures used — Josh already used the two headline figures; pricing works better as a first-principles tip list

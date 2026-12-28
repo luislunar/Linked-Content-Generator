@@ -1,0 +1,37 @@
+{
+  "post_type": "tips_list",
+  "topic": "pricing",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-02-numbered",
+  "template_data": {
+    "section_label": "Pricing Mistakes",
+    "index": "Vol. 01 · Pricing",
+    "headline_html": "Four pricing mistakes <span class='accent'>hiding</span> in your first GSA application.",
+    "items": [
+      {
+        "num": "01",
+        "title": "Basis of Award exposure",
+        "desc": "Your GSA rate becomes your commercial benchmark. A better deal for a future client can trigger an automatic price reduction obligation."
+      },
+      {
+        "num": "02",
+        "title": "Priced too high to compete",
+        "desc": "COs compare all Schedule holders. Rate your services above market and your listing disappears from every shortlist."
+      },
+      {
+        "num": "03",
+        "title": "Priced too low to sustain",
+        "desc": "Lock in a rate below your real cost structure and you're stuck with it for years — modifications take months of back-and-forth."
+      },
+      {
+        "num": "04",
+        "title": "Ancillaries buried in base rate",
+        "desc": "Travel, installation, and shipping need separate line items. Wrapping them into your base rate removes pricing flexibility later."
+      }
+    ],
+    "image_headline": "FOUR GSA PRICING MISTAKES TO KNOW",
+    "image_prompt": "Infographic numbered-list layout. Cream background with amber accent tones. Bold headline top: 'FOUR GSA PRICING MISTAKES TO KNOW' in dark navy type. Left side: illustrated professional in business casual seated at a desk, reviewing a pricing document on a laptop with a thoughtful expression. Right side: four numbered rows (01–04) separated by thin dividers, each with a short 2-3 word label in dark navy: '01 Basis of Award', '02 Too High', '03 Too Low', '04 Ancillary Lines'. Small amber warning icon beside each row. Bottom cream banner with short punchy phrase in navy: 'LEVERAGE IS UPFRONT'. Clean, editorial layout with generous whitespace. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
