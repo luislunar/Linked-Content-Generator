@@ -1,0 +1,17 @@
+{
+  "post_type": "hot_take",
+  "topic": "certifications",
+  "hook_pattern": "contrarian",
+  "format": "prose",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "Field Note",
+    "index": "No. 029 · Certifications",
+    "quote_html": "The cert is the key. <em>The Schedule is the door.</em>",
+    "footer_left": "One Hard Truth",
+    "footer_right": "Weekly Field Notes"
+  },
+  "image_headline": "BUILD THE DOOR FIRST.",
+  "image_prompt": "Split-panel infographic. Left panel dark navy, bold label 'THE KEY' with a certification badge icon and short label '8(a) CERT'. Right panel white/cream, bold label 'THE DOOR' with a GSA Schedule document icon and short label 'GSA SCHEDULE'. Center: illustrated professional in business suit walking from left panel into right panel through an open doorway. Bold headline across the top: 'BUILD THE DOOR FIRST.' Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}

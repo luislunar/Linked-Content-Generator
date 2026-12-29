@@ -1,0 +1,17 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-29/`:
+
+**Post type:** `hot_take` — not used in last 3 days (milestone/tips_list)
+**Topic:** `certifications` — not used in last 5 days
+**Hook:** `contrarian` — "Wrong order." — breaks from the recent story/question run
+**Template:** `single-03-quote` (cream-bg) — required by cadence rule: last 2 templates both dark-bg (single-04-stat, single-06-checklist)
+**Format:** prose — no bullets, per hot_take guidance
+
+**Rotation compliance:**
+- No repeat of last 3 types (milestone, tips_list) ✓
+- Hook differs from last 2 days (story, question) ✓
+- Topic not used in last 5 days (gsa_basics, pipeline) ✓
+- Length 237 words — within hot_take range (150–300) ✓
+- Cream-bg template breaks dark-bg streak ✓
+
+**Central idea:** Most small businesses sequence certifications before contract vehicles — a costly backwards order. The cert is the key; the GSA Schedule is the door. Build the door first. The key/door metaphor is punchy, shareable, and directly addresses a pain point the ICP recognizes once named.
