@@ -1,17 +1,16 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced in `drafts/2026-12-29/`:
+Today's run for Josh Ladick is already complete. Here's a summary of what was produced:
 
-**Post type:** `hot_take` — not used in last 3 days (milestone/tips_list)
-**Topic:** `certifications` — not used in last 5 days
-**Hook:** `contrarian` — "Wrong order." — breaks from the recent story/question run
-**Template:** `single-03-quote` (cream-bg) — required by cadence rule: last 2 templates both dark-bg (single-04-stat, single-06-checklist)
-**Format:** prose — no bullets, per hot_take guidance
+**Post type:** `hot_take` · **Topic:** `certifications` · **Hook:** `contrarian`
 
-**Rotation compliance:**
-- No repeat of last 3 types (milestone, tips_list) ✓
-- Hook differs from last 2 days (story, question) ✓
-- Topic not used in last 5 days (gsa_basics, pipeline) ✓
-- Length 237 words — within hot_take range (150–300) ✓
-- Cream-bg template breaks dark-bg streak ✓
+**Post (`drafts/2026-12-29/post.md`):** Opens with "Wrong order." — a two-word contrarian hook. Prose format walking through the key insight: certifications (8a, WOSB, SDVOSB) unlock set-aside access, but the award still needs to flow through a contract vehicle like a GSA Schedule. Without the vehicle, a program manager who wants to give you a set-aside has to run a full open competition. The metaphor: *"The certification is the key. The Schedule is the door."* Ends with a specific community question about what cert the reader is pursuing and whether they already have a vehicle in place.
 
-**Central idea:** Most small businesses sequence certifications before contract vehicles — a costly backwards order. The cert is the key; the GSA Schedule is the door. Build the door first. The key/door metaphor is punchy, shareable, and directly addresses a pain point the ICP recognizes once named.
+**Card template:** `single-03-quote` — pull-quote card with *"The cert is the key. The Schedule is the door."*
+
+**Cadence check:**
+- Last 3 days: `milestone` (12-28), `tips_list` (12-25), `inspiration` (12-24) — `hot_take` not repeated
+- Topic `certifications` last used 12-24 (5 days ago — just within the 5-day rotation rule)
+- Hook `contrarian` not used yesterday (yesterday was `story`)
+- Word count: 237 — within the 150–300 range for `hot_take`
+
+All draft files and the run log are in place.
