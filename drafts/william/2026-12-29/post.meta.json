@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "sam",
+  "hook_pattern": "story",
+  "format": "bullets",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "SAM.gov Wake-Up",
+    "case_num": "Case · 031",
+    "headline_html": "What changes when your <span class='accent'>SAM is clean.</span>",
+    "before_items": [
+      "Registration expired silently",
+      "Wrong NAICS codes filed",
+      "Invisible to buyers"
+    ],
+    "after_items": [
+      "Renewed, active, compliant",
+      "Codes match real services",
+      "Responding to live RFQs"
+    ],
+    "footer_left": "One Real Fix",
+    "footer_right": "Field Case Series"
+  },
+  "image_headline": "CLEAN SAM. OPEN PIPELINE.",
+  "image_prompt": "Infographic before-after layout. Left panel dark navy, bold label 'THE BEFORE' with red warning icon. Three short stacked labels: 'SAM EXPIRED', 'WRONG NAICS', 'INVISIBLE'. Right panel white/cream, bold label 'THE AFTER' with green checkmarks. Three short stacked labels: 'RENEWED', 'CODES ALIGNED', 'RFQS LANDING'. Center: illustrated professional woman in hard hat holding a clipboard, standing at the boundary between dark and light panels. Bold headline across the top: 'CLEAN SAM. OPEN PIPELINE.' Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}

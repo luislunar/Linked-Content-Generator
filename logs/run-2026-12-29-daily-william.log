@@ -1,0 +1,21 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was written for William today:
+
+---
+
+**Post type:** `client_story` | **Topic:** `sam` | **Hook:** `story` | **Template:** `single-05-beforeafter`
+
+**Post summary:** William opens with a call quote from a Virginia roofing contractor who assumed their SAM.gov was current — it had lapsed six months earlier with wrong NAICS codes and stale reps/certs. Three bullets walk through what was fixed (renewal → NAICS correction → updated certs). Closing: *"The pipeline doesn't start when the Schedule lands. It starts when your SAM is clean."*
+
+**Selection rationale:**
+- Blocked post_types (last 3 days): tips_list, milestone, behind_scenes — `client_story` is clear
+- SAM last used 12-21, outside the 5-day block; Josh used `certifications`/`hot_take` today — no conflict
+- `story` hook not used since 12-24 (not consecutive); `question` blocked (used yesterday)
+- 201 words, within the 200–300 range; no under-180 constraint applies
+- `single-05-beforeafter` (cream) differs from Josh's `single-03-quote` (cream+serif) today
+
+Files created:
+- `drafts/william/2026-12-29/post.md`
+- `drafts/william/2026-12-29/post.meta.json`
+- `drafts/william/2026-12-29/hypothesis.md`
+- `logs/william/run-2026-12-29.md`
