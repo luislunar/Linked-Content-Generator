@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-29/`:
+
+---
+
+**Rotation decisions:**
+- `post_type: tips_list` — not in Jason's last 3 days; not used by Josh or William today
+- `topic: teaming` — not in Jason's last 5 days; `certifications`/`sam`/`vehicles`/`pricing` all blocked
+- `hook_pattern: blunt` — Jason-preferred; not used by Josh (`contrarian`) or William (`story`) today
+- `template: single-06-checklist` — dark navy, contrasts with yesterday's cream `single-05-beforeafter`
+
+**Post summary:**
+Opens with the classic past-performance loop ("can't win without it, can't get it without winning"), names teaming as the exit, then delivers a five-item pre-teaming readiness checklist: active SAM, two-year floor, specific NAICS scope, a cert or differentiator, and a signed NDA before the real conversation. Closes with a pointed CTA that only people with real teaming experience can answer, designed to pull quality comments over volume.

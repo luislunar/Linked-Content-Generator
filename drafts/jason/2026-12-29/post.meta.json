@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "teaming",
+  "hook_pattern": "blunt",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Teaming Checklist",
+    "module": "Module 05 · Teaming",
+    "headline_html": "Five things you need <span class='accent'>before</span> approaching a prime.",
+    "items": [
+      { "title": "Active SAM registration", "sub": "A lapsed profile ends the conversation before it starts" },
+      { "title": "Two years in business", "sub": "Most primes won't sign a teaming agreement with a startup" },
+      { "title": "A specific NAICS scope", "sub": "\"We do IT\" loses — cleared personnel and a code wins" },
+      { "title": "A cert or hard differentiator", "sub": "Without one, you compete on price against primes with relationships" },
+      { "title": "A signed NDA first", "sub": "Primes share bid strategy — protect the relationship from day one" }
+    ],
+    "footer_left": "Pre-Teaming Audit",
+    "footer_right": "Page 1 of 1"
+  },
+  "image_headline": "SHOW UP READY TO TEAM",
+  "image_prompt": "Infographic checklist layout. Dark navy background with cyan accent tones. Bold headline top: 'SHOW UP READY TO TEAM.' in large white type. Left side: illustrated professional in business casual standing confidently, holding a clipboard. Right side: five checklist rows with cyan checkmark icons, each with a short 2-3 word label in white: '01 SAM Active', '02 Two-Year Floor', '03 NAICS Defined', '04 Cert or Edge', '05 NDA Signed'. Bottom dark navy banner with short callout phrase: 'ENTHUSIASM IS NOT A PITCH'. Clean, editorial layout with generous whitespace. Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}
