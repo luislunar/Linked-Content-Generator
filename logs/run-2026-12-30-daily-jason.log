@@ -1,0 +1,25 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's the summary for today's Jason post:
+
+---
+
+**2026-12-30 · Jason**
+
+| Field | Value |
+|---|---|
+| `post_type` | `behind_scenes` |
+| `topic` | `certifications` |
+| `hook_pattern` | `contrarian` |
+| `template` | `single-07-story` |
+| `word_count` | ~158 |
+
+**Hook:** "Should I get certified?" — Wrong question.
+
+**Angle:** Jason's sales-floor pattern: half the companies he evaluates already hold certifications they've never activated. The post reframes the conversation from *which cert to pursue* to *how to use the ones you have* — with three concrete moves (set-aside shortlisting, HUBZone + GSA Schedule pairing, SDVOSB + 8(a) stacking).
+
+**Rotation checks passed:**
+- No type repeat from last 3 days (`tips_list`, `client_story`, `hot_take`)
+- No topic overlap with Josh (`sam`) or William (`gsa_basics`) today
+- Hook `contrarian` last used by Jason Dec 25 (5 days ago) — clean
+- Under 180 words (last-3 avg was 182)
+- Cream `single-07-story` template breaks recent dark-bg pattern

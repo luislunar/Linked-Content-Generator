@@ -1,0 +1,30 @@
+{
+  "post_type": "behind_scenes",
+  "topic": "certifications",
+  "hook_pattern": "contrarian",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Sales Floor",
+    "year_client": "Pattern · Q4 2026",
+    "lead_html": "Every week I hear the same question. <em>It's the wrong one.</em>",
+    "rows": [
+      {
+        "when": "What they ask",
+        "what_html": "<strong>\"Which cert should I get?\"</strong> <span class='light'>— meanwhile their WOSB or SDVOSB sits completely unused</span>"
+      },
+      {
+        "when": "What actually works",
+        "what_html": "<strong>Activation beats accumulation</strong> <span class='light'>— pairing HUBZone + GSA Schedule opens task order access</span>"
+      },
+      {
+        "when": "The move nobody makes",
+        "what_html": "<strong>Stack eligible designations</strong> <span class='light'>— SDVOSB + 8(a) together is legal, most never try it</span>"
+      }
+    ],
+    "closer": "THE CERT IS THE DOOR. YOU STILL HAVE TO WALK THROUGH IT."
+  },
+  "image_headline": "THE CERT EARNS NOTHING WITHOUT A PLAN",
+  "image_prompt": "Infographic story layout. Cream background with dark navy accents. Left side: vertical 3-step timeline with milestone nodes, each labeled short 2-3 words: 'CERT ACQUIRED', 'PLAN MISSING', 'REVENUE ZERO'. Arrow at bottom pointing right toward a bright cian highlighted zone. Right side: illustrated professional man in dark blazer standing confidently, arms crossed, slight knowing expression. Bold headline top in dark navy caps: 'THE CERT EARNS NOTHING WITHOUT A PLAN'. Small cian accent callout box center: 'PLAN > CERT'. Clean editorial layout with generous whitespace. Footer text: 'Jason · GSA Focus'.",
+  "experiment_id": null
+}
