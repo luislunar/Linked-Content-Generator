@@ -1,0 +1,17 @@
+{
+  "post_type": "inspiration",
+  "topic": "sam",
+  "hook_pattern": "blunt",
+  "format": "prose",
+  "template": "single-03-quote",
+  "template_data": {
+    "section_label": "SAM Alert",
+    "index": "No. 031 · SAM.gov",
+    "quote_html": "SAM.gov doesn't send reminders<br>when it <span class='accent'>expires.</span>",
+    "footer_left": "Year-End Reminder",
+    "footer_right": "Weekly Field Notes"
+  },
+  "image_headline": "SAM.GOV EXPIRES WITHOUT WARNING",
+  "image_prompt": "Infographic alert layout. Bold warning headline top: 'SAM.GOV EXPIRES WITHOUT WARNING' with caution triangle icon. Left side: illustrated professional man in blazer staring at laptop screen with alarmed expression. Right side: three callout alert boxes with short 2-word labels: 'NO REMINDER', 'NO GRACE PERIOD', 'PAYMENTS FROZEN'. Bottom dark navy banner with short phrase: 'CHECK YOUR DATE'. Footer text: 'Josh Ladick · GSA Focus'.",
+  "experiment_id": null
+}
