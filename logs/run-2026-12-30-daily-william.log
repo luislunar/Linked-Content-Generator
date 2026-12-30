@@ -1,0 +1,19 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/william/2026-12-30/`:
+
+---
+
+**Post type:** `hot_take` · **Topic:** `gsa_basics` · **Hook:** `question`  
+**Template:** `single-01-bold` (dark navy) · **Words:** 174
+
+**Rotation logic:**
+- Blocked post_types (last 3 William days): client_story, tips_list, milestone — plus inspiration (Josh today)
+- Blocked topics (last 5 William days): sam, pricing, certifications, pipeline, teaming — plus sam (Josh today)
+- `gsa_basics` is a William priority topic, unused in 5+ days, and clear of Josh/Jason today
+- Under-180 mandate triggered (last 3 avg = 205 words) → `hot_take` at 174 words ✓
+- Dark-bg template (`single-01-bold`) breaks the two-cream streak in William's feed
+- Hook `question` — not consecutive (story was 12-29), not blunt (Josh today)
+
+**Core insight:** The #1 misconception William hears on first calls — "once I have the Schedule, the contracts just come in." The business-license analogy ("it doesn't bring customers to your door, but without it you can't sell to most of them") is William's standard first-call reframe, delivered in his warm, conversational voice.
+
+**CTA:** Asks for a specific misconception the reader held or still hears — lower barrier than an open experience-share, expected to draw both current holders and prospects in discovery.

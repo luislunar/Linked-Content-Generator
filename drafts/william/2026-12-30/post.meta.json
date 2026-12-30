@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "gsa_basics",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "First Call Truth",
+    "headline_html": "THE SCHEDULE<br>OPENS<br><span class='accent'>THE ROOM.</span>",
+    "sub": "It doesn't fill it. The selling still happens after approval.",
+    "issue": "Issue 017"
+  },
+  "image_headline": "THE SCHEDULE OPENS THE ROOM",
+  "image_prompt": "Infographic story layout. Dark navy background. Bold headline top: 'THE SCHEDULE OPENS THE ROOM.' in large white type. Center left: illustrated professional woman in blazer standing in front of a half-open door with hand on the handle, expression confident. Right of door: warm amber-lit interior zone labeled 'IN THE ROOM' in small white caps. Left of door: darker exterior zone labeled 'OUTSIDE'. Short amber callout box beside interior zone: 'WORK STARTS HERE'. Bottom dark navy banner with short phrase: 'LICENSE ≠ LEADS'. Clean editorial layout with generous whitespace. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}
