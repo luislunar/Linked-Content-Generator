@@ -1,17 +1,34 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was generated for 2026-12-30:
+Today's run has already been completed successfully. All draft files are in place. Here's the summary:
 
-**Post type:** `inspiration` — `sam` topic — `blunt` hook — `single-03-quote` template (cream bg)
+---
 
-**Why these choices:**
-- Last 3 days were `hot_take`, `milestone`, `tips_list` → needed a fresh type
-- Last 2 templates were dark-bg → required cream today
-- Last 3 posts averaged 204 words → needed < 180 (landed at 111)
-- `blunt` hook varies from yesterday's `contrarian` and day-before `story`
-- December 30 timing makes a SAM.gov expiration alert genuinely relevant — it's the most common year-end operational oversight in GovCon
+**Daily run — 2026-12-30 (Josh Ladick · GSA Focus)**
 
-**Files written:**
-- `drafts/2026-12-30/post.md` — 111-word prose post
-- `drafts/2026-12-30/post.meta.json` — full template data for `single-03-quote`
-- `drafts/2026-12-30/hypothesis.md` — experiment rationale
-- `logs/run-2026-12-30.md` — rotation record for tomorrow's agent
+**Post type:** `inspiration` — chosen because the last 3 days used `hot_take` (12/29) and `milestone` (12/28); inspiration hadn't run in 3+ days and fit a short, punchy year-end reminder perfectly.
+
+**Topic:** `sam` — timely year-end urgency (SAM.gov registrations expire annually with no notification; December 30 is a natural checkpoint).
+
+**Hook pattern:** `blunt` — opens with a hard fact to create immediate tension, varied from yesterday's `contrarian`.
+
+**Template:** `single-03-quote` (cream background) — breaks the dark-bg streak from recent posts.
+
+**Word count:** ~111 words (within 50–150 range for `inspiration`).
+
+---
+
+**What the post does:**
+
+Reminds GovCon professionals that SAM.gov doesn't send expiration alerts — a real, recurring trap that hits contractors around year-end. Closes with a practical community question ("What's the one administrative thing you're checking before year-end?") that invites concrete, varied answers.
+
+---
+
+**Files produced:**
+
+- `drafts/2026-12-30/post.md` ✓
+- `drafts/2026-12-30/post.meta.json` ✓
+- `drafts/2026-12-30/hypothesis.md` ✓
+- `drafts/2026-12-30/card.jpg` ✓ (rendered by render-card.py)
+- `logs/run-2026-12-30.md` ✓
+
+The publish workflow will handle the LinkedIn post when the PR merges.
