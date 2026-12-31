@@ -1,0 +1,18 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced for William today:
+
+---
+
+**2026-12-31 · William Hill**
+
+**Post type:** `personal_story` | **Topic:** `teaming` | **Hook:** `story` | **Format:** story (no bullets) | **Template:** `single-07-story` (cream+serif)
+
+**Post** (`drafts/william/2026-12-31/post.md`):
+Opens with a first-call story — a cleaning company owner who assumed she couldn't apply without federal history. The core reveal: past performance is on the prime, not on her. Teaming agreements close that gap; every sub contract she completes builds her own record for the next bid. Closes with "You don't need a perfect record — you need one willing prime" and a CTA asking what belief almost stopped them from calling.
+
+**Key decisions:**
+- Teaming is William's priority topic and was last used 12-23 (outside the 5-day block window)
+- Story hook differentiates from Josh's question (pipeline) and William's own question (yesterday)
+- Story format (no →bullets) rotates away from William's last 3 posts, all of which used bullets
+- Cream template (`single-07-story`) contrasts with William's dark navy yesterday and Josh's dark navy today
+- Word count: 211 words (within 200–400 range; no under-180 constraint since 3-day avg = 196.67)

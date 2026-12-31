@@ -1,0 +1,30 @@
+{
+  "post_type": "personal_story",
+  "topic": "teaming",
+  "hook_pattern": "story",
+  "format": "story",
+  "template": "single-07-story",
+  "template_data": {
+    "section_label": "Field Report",
+    "year_client": "Pattern · Q4 2026",
+    "lead_html": "Two years on the sidelines. <em>The door was open the whole time.</em>",
+    "rows": [
+      {
+        "when": "The barrier",
+        "what_html": "<strong>\"No past performance\"</strong> <span class='light'>— the reason most small businesses never make the first call</span>"
+      },
+      {
+        "when": "The reality",
+        "what_html": "<strong>Past performance is on the prime</strong> <span class='light'>— teaming agreements exist exactly for this gap</span>"
+      },
+      {
+        "when": "The move",
+        "what_html": "<strong>Sub first, build your record</strong> <span class='light'>— every completed sub contract counts toward your own history</span>"
+      }
+    ],
+    "closer": "YOU DON'T NEED HISTORY. YOU NEED ONE PRIME."
+  },
+  "image_headline": "THE DOOR WAS OPEN",
+  "image_prompt": "Infographic story layout. Cream background with dark forest green accents. Left side: illustrated vertical journey path with 3 milestone nodes, each labeled with short 2-3 word labels: 'THE BARRIER', 'THE REALITY', 'THE MOVE'. Arrow at bottom of path pointing toward an open doorway. Right side: illustrated professional woman in blazer standing confidently in front of an open door, looking forward. Bold headline at top in dark navy: 'THE DOOR WAS OPEN THE WHOLE TIME'. Small amber accent callout box with short punchy phrase: 'SUB FIRST. BUILD YOUR RECORD.' Clean editorial layout with generous whitespace. Footer text: 'William Hill · GSA Focus'.",
+  "experiment_id": null
+}
