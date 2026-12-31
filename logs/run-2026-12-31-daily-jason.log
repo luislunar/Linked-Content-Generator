@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/jason/2026-12-31/`:
+
+**Post type:** `milestone` / **Topic:** `myths` / **Hook:** `myth-bust` / **Template:** `single-04-stat`
+
+**The angle:** Jason busts the "we're too small for federal contracts" objection — the one he hears on half his calls — with a single Q3 2026 DoD number: $38.7B awarded to small businesses in one quarter from one agency (source: USAspending.gov). No other profile used this figure today.
+
+**Rotation checks passed:**
+- Post type (`milestone`) not in Jason's last 3 days or today's other posts
+- Topic (`myths`) not used by Josh (`pipeline`) or William (`teaming`) today, and not in Jason's last 5 days
+- Hook (`myth-bust`) not used yesterday (`contrarian`) and not by Josh (`question`) or William (`story`) today
+- Word count: 162 — within `milestone` target of 150–250

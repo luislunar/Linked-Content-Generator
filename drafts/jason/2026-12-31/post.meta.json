@@ -1,0 +1,19 @@
+{
+  "post_type": "milestone",
+  "topic": "myths",
+  "hook_pattern": "myth-bust",
+  "format": "bullets",
+  "template": "single-04-stat",
+  "template_data": {
+    "section_label": "Small Business Reality",
+    "snapshot": "Snapshot · Q3 2026",
+    "label_above": "DoD awards to small businesses, Q3 2026",
+    "big_number_html": "$<span class='accent'>38.7B</span>",
+    "context_html": "One agency. One quarter. <strong>Small businesses collected it</strong> — IT firms, consultants, engineers. Size isn't the barrier.",
+    "source": "Source · USAspending.gov",
+    "by_line": "By the Numbers",
+    "image_headline": "THE MONEY IS ALREADY THERE",
+    "image_prompt": "Bold infographic stat layout. Dark navy background. Small coral pill label top-left: 'THE MYTH'. Center: massive white bold number '$38.7B' with cyan accent. Directly below: short white label 'DOD · Q3 2026'. Left of number: illustrated professional man in business casual at a laptop, looking skeptical then surprised. Right of number: green upward arrow icon. Bottom dark navy banner with white callout text: 'SIZE ISN'T THE BARRIER'. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": ""
+}
