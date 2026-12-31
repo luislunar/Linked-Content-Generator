@@ -1,0 +1,13 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was produced in `drafts/2026-12-31/`:
+
+**Post type:** `tips_list` · **Topic:** `pipeline` · **Template:** `single-06-checklist`
+
+**Rotation rationale:**
+- `tips_list` not used in last 3 days (milestone → hot_take → inspiration)
+- `pipeline` topic not used recently (last 3: gsa_basics, certifications, sam)
+- `question` hook breaks the statement streak from last 3 days
+- Numbered format breaks the all-prose streak from last 3 days
+- Dark navy template follows a cream template (single-03-quote yesterday)
+
+**Post summary:** Year-end Q1 readiness hook — 5 specific federal BD moves (target agencies, Sources Sought, FY2027 recompetes, industry day, capability statement refresh) framed around the insight that the GSA Schedule opens the door but doesn't build the pipeline. Community question asks readers to share their #1 Q1 BD priority.

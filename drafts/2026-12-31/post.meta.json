@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "pipeline",
+  "hook_pattern": "question",
+  "format": "checklist",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pipeline Prep",
+    "module": "Module 05 · Pipeline",
+    "headline_html": "Five moves to make <span class='accent'>before</span> Q1 locks in.",
+    "items": [
+      { "title": "Pick 3 target agencies", "sub": "Specific beats broad — know who buys what you sell" },
+      { "title": "Subscribe to Sources Sought", "sub": "SAM.gov notices signal what agencies are planning to buy" },
+      { "title": "Map FY2027 recompetes", "sub": "Contracts ending this fiscal year are your warmest opportunities" },
+      { "title": "Register for an industry day", "sub": "One event builds more relationship capital than months of cold email" },
+      { "title": "Refresh your capability statement", "sub": "Over 6 months old means the impression you're making is too" }
+    ],
+    "footer_left": "Federal BD Checklist",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "5 PIPELINE MOVES BEFORE Q1",
+    "image_prompt": "Infographic checklist layout. Dark navy background. Bold headline top: '5 PIPELINE MOVES BEFORE Q1' with calendar icon. Five checklist rows, each with green checkmark and 3-word label: 'TARGET AGENCIES', 'SOURCES SOUGHT', 'RECOMPETES', 'INDUSTRY DAY', 'CAP STATEMENT'. Right side: illustrated professional woman in blazer at desk reviewing documents on laptop. Dark bottom banner with short callout phrase. Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
