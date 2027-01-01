@@ -1,0 +1,16 @@
+{
+  "post_type": "hot_take",
+  "topic": "vehicles",
+  "hook_pattern": "checklist",
+  "format": "checklist",
+  "template": "single-01-bold",
+  "template_data": {
+    "tag": "Vehicle Check",
+    "headline_html": "WRONG<br>VEHICLE.<br><span class='accent'>12 MONTHS GONE.</span>",
+    "sub": "Most small businesses pick GSA MAS by default — without checking if their buyers actually use it.",
+    "issue": "Issue 2027-01",
+    "image_headline": "WRONG VEHICLE. WRONG LANE. FIX IT.",
+    "image_prompt": "Infographic checklist layout on dark charcoal background. Bold warning headline at top: 'WRONG VEHICLE. WRONG LANE. FIX IT.' with a cyan caution icon. Left column: illustrated professional man in blazer holding a tablet showing a data screen, analytical expression, looking confident. Right column: 5 rows each with a cyan checkmark icon and a short 2-3 word label in white text — 'IT? Try SEWP', 'Services? OASIS+', '8(a)? STARS III', 'No History? Team In', 'Verify Buyers First'. Bottom dark charcoal banner with short cyan callout: 'DEFAULT ≠ OPTIMAL'. Charcoal and cyan accent colors, Space Grotesk typography, clean and analytical feel. Footer text: 'Jason · GSA Focus'."
+  },
+  "experiment_id": null
+}

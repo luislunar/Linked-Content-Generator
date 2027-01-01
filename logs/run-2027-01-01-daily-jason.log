@@ -1,0 +1,12 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated in `drafts/jason/2027-01-01/`:
+
+**post.md** — `hot_take`, `vehicles`, 177 words  
+Hook: "Contract vehicle health check. Here's what most small businesses skip before building their federal pipeline for 2027."  
+Body: A 5-item checklist (SEWP / OASIS+ / GSA Advantage / 8(a) STARS III / teaming) framed around verifying your buyers before you commit to a vehicle. Closing punch: "The Schedule isn't wrong. It's just the default."  
+CTA: Asks which vehicle they're prioritizing in 2027 and whether they verified their buyers actually use it.
+
+**Uniqueness checks passed:**
+- Topic `vehicles` — not used by Josh (pricing), William (pipeline), or Jason's last 3 days (myths, certifications, teaming)
+- Post type `hot_take` — not used by any profile today, not in Jason's last 3 (milestone, behind_scenes, tips_list)
+- Hook `checklist` — Jason preferred hook, rotated clear of last 3 (myth-bust, contrarian, blunt)
