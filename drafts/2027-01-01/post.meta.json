@@ -1,0 +1,27 @@
+{
+  "post_type": "client_story",
+  "topic": "pricing",
+  "hook_pattern": "truth",
+  "format": "story",
+  "template": "single-05-beforeafter",
+  "template_data": {
+    "section_label": "18-Month Wake-Up Call",
+    "case_num": "Case · 031",
+    "headline_html": "Why their Schedule <span class='accent'>never paid off.</span>",
+    "before_items": [
+      "Zero awards, 18 months in",
+      "Base rates negotiated too thin",
+      "No margin for CO discounts"
+    ],
+    "after_items": [
+      "Modification filed and approved",
+      "Two RFQs answered with margin",
+      "First federal award month 8"
+    ],
+    "footer_left": "One Real Transformation",
+    "footer_right": "Field Case Series",
+    "image_headline": "APPROVED SCHEDULE. ZERO WINS. HERE'S WHY.",
+    "image_prompt": "Before-after split infographic. Left panel cream/light background, bold label 'BEFORE' with red X icon. Three short 3-word labels stacked: 'Rates Too Thin', 'No Discount Room', 'Zero Awards'. Right panel dark navy background, bold label 'AFTER' in white with green checkmark. Three short 3-word labels: 'Rates Rebuilt', 'Margin Restored', 'First Award'. Center dividing line with illustrated professional man in blazer reviewing contract documents. Bold headline at top: 'APPROVED SCHEDULE. ZERO WINS. HERE'S WHY.' Footer text: 'Josh Ladick · GSA Focus'."
+  },
+  "experiment_id": null
+}
