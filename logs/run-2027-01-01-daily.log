@@ -1,16 +1,9 @@
 Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
-Done. Here's what was produced in `drafts/2027-01-01/`:
+Today's daily run for Josh Ladick is complete. The draft was already generated and committed — the CI log now reflects the confirmed completion.
 
----
-
-**Post type:** `client_story` / **Topic:** `pricing` / **Hook:** `truth` / **Template:** `single-05-beforeafter`
-
-**The angle:** A technology consulting firm with a GSA Schedule approved and 18 months of zero awards. Root cause: during the application they negotiated their base rates too low, leaving no margin to offer the CO discounts agencies routinely request in RFQs. GSA Focus filed a modification to rebuild their Basis of Award. Result: two RFQs answered within 3 months, first federal award in month 8.
-
-**Rotation checks:**
-- Post type (`client_story`) not used in Josh's last 3 days (tips_list, inspiration, hot_take)
-- Topic (`pricing`) not used by Josh in last 5 days, and not duplicated by Jason (myths) or William (teaming) today
-- Hook (`truth`) not used by Josh yesterday (question) or in last 3 days (question, blunt, contrarian)
-- Format: full prose / no bullets — differentiates from yesterday's checklist post
-- Template `single-05-beforeafter` is cream background, contrasting yesterday's dark navy (`single-06-checklist`)
-- Word count: 231 — within `client_story` target of 200–300
+**Today's post summary:**
+- **Type:** `client_story` — a tech firm on Schedule for 18 months, zero awards, pricing was the culprit
+- **Hook:** "Nobody talks enough about the small business that got its GSA Schedule approved — and still never won a contract."
+- **Topic:** Pricing (Basis of Award, price modifications, margin for CO discounts)
+- **Card:** Before/After split — `single-05-beforeafter` template
+- **CTA:** "If you've been on Schedule for 12+ months with no wins, when did you last look hard at your pricing structure?"
