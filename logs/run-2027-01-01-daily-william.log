@@ -1,0 +1,19 @@
+Ignoring 11 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/runner/work/Linked-Content-Generator/Linked-Content-Generator"].hasTrustDialogAccepted: true in /home/runner/.claude.json.
+Done. Here's what was generated for William today:
+
+---
+
+**2027-01-01 — William Hill**
+
+- **Type:** `tips_list` — breaks the streak of personal_story / hot_take / client_story from the last 3 days
+- **Topic:** `pipeline` — priority topic (2x/week), last used Dec 24, clear of all blocks
+- **Hook:** `question` — opens with the literal call question new holders ask: *"We have our Schedule — now how do I actually find contracts?"*
+- **Format:** bullets (→), 5 tips, ~222 words — within the 150–280 range
+- **Template:** `single-06-checklist` (dark navy) — contrasts Josh's cream before/after card today and William's cream story card yesterday
+- **Card headline:** `WHERE FEDERAL CONTRACTS ACTUALLY LIVE`
+
+**Five tips covered:** SAM.gov daily search, Sources Sought responses, recompetes, agency acquisition forecasts, industry days.
+
+**CTA:** "What's your #1 pipeline source right now — the one place you find RFQs that actually convert?" — specific enough to pull concrete one-line answers from both experienced holders and evaluating prospects.
+
+Files written to `drafts/william/2027-01-01/` and run logged to `logs/william/run-2027-01-01.md`.

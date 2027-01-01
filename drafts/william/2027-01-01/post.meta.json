@@ -1,0 +1,24 @@
+{
+  "post_type": "tips_list",
+  "topic": "pipeline",
+  "hook_pattern": "question",
+  "format": "bullets",
+  "template": "single-06-checklist",
+  "template_data": {
+    "section_label": "Pipeline Basics",
+    "module": "Module 01 · Pipeline",
+    "headline_html": "Five places to <span class='accent'>actually find</span> federal contracts.",
+    "items": [
+      { "title": "SAM.gov opportunities daily", "sub": "Filter by NAICS — set up a saved search so postings hit your inbox" },
+      { "title": "Sources Sought notices", "sub": "Respond before the RFQ drops — that's how COs learn your name early" },
+      { "title": "Recompetes in your NAICS", "sub": "Find expiring contracts in your space and be ready when they come back" },
+      { "title": "Agency acquisition forecasts", "sub": "Every major agency publishes upcoming buys — most small businesses never look" },
+      { "title": "Industry days", "sub": "Attend even without a bid — hallway conversations open doors" }
+    ],
+    "footer_left": "Pipeline Starter",
+    "footer_right": "Page 1 of 1",
+    "image_headline": "WHERE FEDERAL CONTRACTS ACTUALLY LIVE",
+    "image_prompt": "Infographic checklist layout on dark navy background. Bold headline at top: 'WHERE FEDERAL CONTRACTS ACTUALLY LIVE' with a green checkmark icon. Left side: illustrated professional man in blazer holding a tablet, looking focused and confident. Right side: 5 checklist rows, each with a green checkmark icon and a short 2-3 word label in white text: 'SAM.gov Daily', 'Sources Sought', 'Recompete Watch', 'Agency Forecast', 'Industry Days'. Bottom dark banner with short amber callout: 'BUILD THE HABIT'. Forest green and amber accent colors. Footer text: 'William Hill · GSA Focus'."
+  },
+  "experiment_id": null
+}
